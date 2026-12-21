@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,MKA10CT001,"GEN BearTemp (D-end)",°C
+01WEA94976,MKA20CT001,"GEN BearTemp (N-end)",°C
+01WEA94976,ANA042,"PIT 2 Conv Temp",°C
+01WEA94976,MDK10CT001,"GBX OilTemp Sump",°C
+01WEA94976,ANA044,"GBX OilPress Pmp",bar
+01WEA94976,CFC20CT001,"CCM Temp Topbox",°C
+01WEA94976,ANA046,"GEN WindingTemp 3",°C
+01WEA94976,UMC10CY001,"VIB NacAccSideSide",cm/s^2
+01WEA94976,UMC10CY002,"VIB NacAcc ForeAft",cm/s^2
+01WEA94976,MDL20CG001,"YAW Nacelle position actual",°
+01WEA94976,ANA050,"CCM Temp BotBox CtrlFld",°C
+01WEA94976,ANA051,"Internal_ANA051",Number
+01WEA94976,ANA052,"ROTB Temp",°C
+01WEA94976,ANA053,"VIB NacAccSideSide 30s RMS",cm/s^2
+01WEA94976,ANA054,"PIT 1 Statusword",Number
+01WEA94976,ANA055,"PIT 2 Statusword",Number
+01WEA94976,ANA056,"PIT 3 Statusword",Number
+01WEA94976,ANA057,"PIT 1 Warnword",Number
+01WEA94976,ANA058,"PIT 2 Warnword",Number
+01WEA94976,ANA059,"PIT 3 Warnword",Number
+01WEA94976,ANA060,"PIT 1 Pitchangle Blade Encoder",°
+01WEA94976,MDL20FG011,"YAW Cable twist actual",°
+01WEA94976,ANA062,"PIT 1 Motor Temp Winding Side",°C
+01WEA94976,ANA063,"PIT 2 Motor Temp Winding Side",°C
+01WEA94976,ANA064,"PIT 3 Motor Temp Winding Side",°C
+01WEA94976,ANA065,"PIT 2 Pitchangle Blade Encoder",°
+01WEA94976,ANA066,"PIT 3 Pitchangle Blade Encoder",°
+01WEA94976,ANA067,"MET AirPress Outside",hPa
+01WEA94976,ANA068,"PIT 1 Pitchangle Motor Encoder",°
+01WEA94976,ANA069,"PIT 2 Pitchangle Motor Encoder",°
+01WEA94976,ANA070,"PIT 3 Pitchangle Motor Encoder",°
+01WEA94976,ANA071,"VIB NacAccForeAft 30s RMS",cm/s^2
+01WEA94976,ANA072,"PIT 1 Pitchangle Setpoint",°
+01WEA94976,ANA073,"PIT 2 Pitchangle Setpoint",°
+01WEA94976,ANA074,"PIT 3 Pitchangle Setpoint",°
+01WEA94976,ANA075,"Internal_ANA075",Number
+01WEA94976,ANA076,"SCA Analog Multiplex CH1",Number
+01WEA94976,ANA077,"CTRL Pitchspeed Setpoint",°/s
+01WEA94976,ANA078,"TSC Pitchangle MinReferenceVal w/o lim",°

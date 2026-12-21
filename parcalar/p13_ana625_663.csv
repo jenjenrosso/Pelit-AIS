@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA625,"PIT 3 Motor encoder calculated offset",Number
+01WEA94976,ANA626,"PIT 1 Blade encoder offset",°
+01WEA94976,ANA627,"PIT 2 Blade encoder offset",°
+01WEA94976,ANA628,"PIT 3 Blade encoder offset",°
+01WEA94976,ANA629,"PIT 1 Terminal mirror V0",V
+01WEA94976,ANA630,"PIT 2 Terminal mirror V0",V
+01WEA94976,ANA631,"PIT 3 Terminal mirror V0",V
+01WEA94976,ANA632,"PIT 1 Terminal mirror V1",V
+01WEA94976,ANA633,"PIT 2 Terminal mirror V1",V
+01WEA94976,ANA634,"PIT 3 Terminal mirror V1",V
+01WEA94976,ANA635,"PIT 1 Accu temperature (PitchOne)",°C
+01WEA94976,ANA636,"PIT 2 Accu temperature (PitchOne)",°C
+01WEA94976,ANA637,"PIT 3 Accu temperature (PitchOne)",°C
+01WEA94976,ANA638,"PIT 1 Terminal mirror T2",°C
+01WEA94976,ANA639,"PIT 2 Terminal mirror T2",°C
+01WEA94976,ANA640,"PIT 3 Terminal mirror T2",°C
+01WEA94976,ANA641,"PIT 1 Terminal mirror T4",°C
+01WEA94976,ANA642,"PIT 1 BremsChopper Integrator",%
+01WEA94976,ANA643,"PIT 2 BremsChopper Integrator",%
+01WEA94976,ANA644,"PIT 3 BremsChopper Integrator",%
+01WEA94976,ANA645,"PIT 1 Tower damp state",Number
+01WEA94976,ANA646,"PIT 2 Tower damp state",Number
+01WEA94976,ANA647,"PIT 3 Tower damp state",Number
+01WEA94976,ANA648,"PIT 1 SIS Accu temperature",°C
+01WEA94976,ANA649,"PIT 2 SIS Accu temperature",°C
+01WEA94976,ANA650,"PIT 3 SIS Accu temperature",°C
+01WEA94976,ANA651,"MCV Switching Frequency LSC",Hz
+01WEA94976,ANA652,"MCV Switching Frequency MSC",Hz
+01WEA94976,ANA653,"MCV Temperature IGBT LSC",°C
+01WEA94976,ANA654,"MCV Temperature IGBT MSC",°C
+01WEA94976,ANA655,"MCV Total ReactivePower MSC",kvar
+01WEA94976,ANA656,"MCV Total ActivePower MSC",kW
+01WEA94976,ANA657,"MCV Available ActivePower Stator",kW
+01WEA94976,ANA658,"Internal_ANA658",Number
+01WEA94976,ANA659,"Internal_ANA659",Number
+01WEA94976,ANA660,"OLM Maximum active power at reactive power prio",kW
+01WEA94976,ANA661,"OLM Maximum continuous active power",kW
+01WEA94976,ANA662,"OLM Maximum grid reactive power at reactive power prio",kvar
+01WEA94976,ANA663,"OLM Minimum grid reactive power at reactive power p",kvar

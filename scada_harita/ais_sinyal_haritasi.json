@@ -1,0 +1,42 @@
+{
+  "Tech. -> AIS": [],
+  "Tech. -> Digital I/O -> Bottombox": {
+    "screenshot": "tech_dio_1_bottombox.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> Digital I/O -> Topbox (DI)": {
+    "screenshot": "tech_dio_2_topbox_di.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> Digital I/O -> Topbox (DO)": {
+    "screenshot": "tech_dio_3_topbox_do.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> Digital I/O -> Topbox (SIS)": {
+    "screenshot": "tech_dio_4_topbox_sis.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> Digital I/O -> Pitch Hub": {
+    "screenshot": "tech_dio_5_pitch_hub.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> Digital I/O -> WSM": {
+    "screenshot": "tech_dio_6_wsm.png",
+    "total_lines": 0,
+    "ice_ais_hits": []
+  },
+  "Tech. -> RBL": {
+    "screenshot": "tech_rbl.png",
+    "lines_preview": []
+  },
+  "Tech. -> VIB": {
+    "screenshot": "tech_vib.png",
+    "lines_preview": []
+  },
+  "Tech. -> Analog I/O (AIS/Ice/Sensor Map)": {}
+}

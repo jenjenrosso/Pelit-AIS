@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA118,"PIT 2 Box Temp",°C
+01WEA94976,ANA119,"PIT 3 Box Temp",°C
+01WEA94976,ANA120,"PIT 1 Motor RPM",rpm
+01WEA94976,ANA121,"PIT 2 Motor RPM",rpm
+01WEA94976,ANA122,"PIT 3 Motor RPM",rpm
+01WEA94976,ANA123,"PIT 1 DC Link Voltage",V
+01WEA94976,ANA124,"PIT 2 DC Link Voltage",V
+01WEA94976,ANA125,"PIT 3 DC Link Voltage",V
+01WEA94976,ANA126,"PIT 1 Motor Current",A
+01WEA94976,ANA127,"PIT 2 Motor Current",A
+01WEA94976,ANA128,"PIT 3 Motor Current",A
+01WEA94976,ANA129,"PIT 1 ControlWord",Hex
+01WEA94976,ANA130,"PIT 2 ControlWord",Hex
+01WEA94976,ANA131,"PIT 3 ControlWord",Hex
+01WEA94976,ANA132,"PIT 1 Accu Voltage",V
+01WEA94976,ANA133,"PIT 2 Accu Voltage",V
+01WEA94976,ANA134,"PIT 3 Accu Voltage",V
+01WEA94976,ANA135,"FCIF ActPwr limitCWE",kW
+01WEA94976,ANA136,"MCV ActivePower Setpoint",kW
+01WEA94976,ANA137,"FCIF Reactive Power Setpoint",kvar
+01WEA94976,ANA138,"QCTL Phi Setpoint to Main Converter",°
+01WEA94976,ANA139,"QCTL Reactive Power Setpoint to Main Converter",kvar
+01WEA94976,ANA140,"QCTL CosPhi Setpoint to Main Converter",Number
+01WEA94976,ANA141,"TSC CutIn duration",Number
+01WEA94976,ANA142,"PIT 1 Accu temperature (PM2plus)",°C
+01WEA94976,ANA143,"PIT 2 Accu temperature (PM2plus)",°C
+01WEA94976,ANA144,"PIT 3 Accu temperature (PM2plus)",°C
+01WEA94976,ANA145,"PIT ALU pause counter",h
+01WEA94976,ANA146,"THM GridActivePower avail w/o lim",kW
+01WEA94976,ANA147,"PIT 1 BatMan accu sum cell voltages",V
+01WEA94976,ANA148,"PIT 2 BatMan accu sum cell voltages",V
+01WEA94976,ANA149,"PIT 3 BatMan accu sum cell voltages",V
+01WEA94976,ANA150,"PIT 1 Error Code",Number
+01WEA94976,ANA151,"PIT 2 Error Code",Number
+01WEA94976,ANA152,"PIT 3 Error Code",Number
+01WEA94976,ANA153,"Internal_ANA153",Number
+01WEA94976,ANA154,"VIB BladeAngleTorsionNaturalFreq",m°
+01WEA94976,ANA155,"VIB BladeMomentTorsionNaturalFreq",kNm
+01WEA94976,ANA156,"PIT 1 Pitchspeed Setpoint",°/s

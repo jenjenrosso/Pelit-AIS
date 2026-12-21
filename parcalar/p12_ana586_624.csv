@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA586,"RBL blade 1 sensor 2 wavelength without base offset",pm
+01WEA94976,ANA587,"RBL blade 1 sensor 3 wavelength without base offset",pm
+01WEA94976,ANA588,"RBL blade 1 sensor 4 wavelength without base offset",pm
+01WEA94976,ANA589,"RBL blade 2 sensor 1 wavelength without base offset",pm
+01WEA94976,ANA590,"RBL blade 2 sensor 2 wavelength without base offset",pm
+01WEA94976,ANA591,"RBL blade 2 sensor 3 wavelength without base offset",pm
+01WEA94976,ANA592,"RBL blade 2 sensor 4 wavelength without base offset",pm
+01WEA94976,ANA593,"RBL blade 3 sensor 1 wavelength without base offset",pm
+01WEA94976,ANA594,"RBL blade 3 sensor 2 wavelength without base offset",pm
+01WEA94976,ANA595,"RBL blade 3 sensor 3 wavelength without base offset",pm
+01WEA94976,ANA596,"RBL blade 3 sensor 4 wavelength without base offset",pm
+01WEA94976,ANA597,"RBL bending moment blade 1 (flapwise) gravity comp",kNm
+01WEA94976,ANA598,"RBL bending moment blade 1 (edgewise) gravity comp",kNm
+01WEA94976,ANA599,"RBL bending moment blade 2 (flapwise) gravity comp",kNm
+01WEA94976,ANA600,"RBL bending moment blade 2 (edgewise) gravity comp",kNm
+01WEA94976,ANA601,"RBL bending moment blade 3 (flapwise) gravity comp",kNm
+01WEA94976,ANA602,"RBL bending moment blade 3 (edgewise) gravity comp",kNm
+01WEA94976,ANA603,"RBL Bending Moment Blade X unequal Y Diff/Tol",Number
+01WEA94976,ANA604,"RBL Blade 1 Bending Moment Flapwise Difference",Number
+01WEA94976,ANA605,"RBL Blade 1 Bending Moment Edgewise Difference",Number
+01WEA94976,ANA606,"RBL Blade 2 Bending Moment Flapwise Difference",Number
+01WEA94976,ANA607,"RBL Blade 2 Bending Moment Edgewise Difference",Number
+01WEA94976,ANA608,"RBL Blade 3 Bending Moment Flapwise Difference",Number
+01WEA94976,ANA609,"RBL Blade 3 Bending Moment Edgewise Difference",Number
+01WEA94976,ANA610,"DTR Rotor Acceleration",U/min/s
+01WEA94976,ANA611,"DTR Generator Acceleration",U/min/s
+01WEA94976,ANA612,"DTR Generator Position",°
+01WEA94976,ANA613,"DTR Time Stamp",Number
+01WEA94976,ANA614,"DTR Rotor Position Offset",°
+01WEA94976,ANA615,"DTR Reference Point Calibration Distance Rotor Positio",°
+01WEA94976,ANA616,"Internal_ANA616",Number
+01WEA94976,ANA617,"PIT 1 Terminal Mirror TO",°C
+01WEA94976,ANA618,"PIT 2 Terminal Mirror TO",°C
+01WEA94976,ANA619,"PIT 3 Terminal Mirror TO",°C
+01WEA94976,ANA620,"PIT 1 Commutation angle offset",°
+01WEA94976,ANA621,"PIT 2 Commutation angle offset",°
+01WEA94976,ANA622,"PIT 3 Commutation angle offset",°
+01WEA94976,ANA623,"PIT 1 Motor Encoder calculated offset",Number
+01WEA94976,ANA624,"PIT 2 Motor encoder calculated offset",Number

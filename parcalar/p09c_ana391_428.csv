@@ -1,0 +1,39 @@
+unit,id,name,si_unit
+01WEA94976,ANA391,"YAW Speed Actual Enc",°/s
+01WEA94976,ANA392,"YAW Acc SP",°/s²
+01WEA94976,ANA393,"Internal_ANA393",Number
+01WEA94976,ANA394,"Internal_ANA394",Number
+01WEA94976,ANA395,"YAW Axis Release",Hex
+01WEA94976,ANA396,"YAW Cable Twist stop position",°
+01WEA94976,ANA397,"YAW Error State",Number
+01WEA94976,ANA398,"YAW Warning Location",Hex
+01WEA94976,ANA399,"YAW Error Location",Hex
+01WEA94976,ANA400,"YAW Active Axes",Hex
+01WEA94976,ANA401,"YAW MotBrk Feedback",Hex
+01WEA94976,ANA402,"YAW Torque all axes",kNm
+01WEA94976,ANA403,"YAW System Overload Factor",Number
+01WEA94976,ANA404,"YAW Tension Torque all axes",Nm
+01WEA94976,ANA405,"YAW Speed SP (FbYCV)",°/s
+01WEA94976,ANA406,"YAW 1 Motor Temp Actual",°C
+01WEA94976,ANA407,"YAW 2 Motor Temp Actual",°C
+01WEA94976,ANA408,"YAW 3 Speed SP",rpm
+01WEA94976,ANA409,"YAW 3 Motor Temp Actual",°C
+01WEA94976,ANA410,"YAW 4 Speed SP",rpm
+01WEA94976,ANA411,"YAW 4 Motor Temp Actual",°C
+01WEA94976,ANA412,"YAW 5 Torque Actual",Nm
+01WEA94976,ANA413,"YAW 5 Torque SP",Nm
+01WEA94976,ANA414,"YAW 5 Speed Actual",rpm
+01WEA94976,ANA415,"YAW 5 Speed SP",rpm
+01WEA94976,ANA416,"YAW 5 Motor Current Actual",A
+01WEA94976,ANA417,"YAW 5 Motor Temp Actual",°C
+01WEA94976,ANA418,"YAW 6 Torque Actual",Nm
+01WEA94976,ANA419,"YAW 6 Torque SP",Nm
+01WEA94976,ANA420,"YAW 6 Speed Actual",rpm
+01WEA94976,ANA421,"YAW 6 Speed SP",rpm
+01WEA94976,ANA422,"YAW 6 Motor Current Actual",A
+01WEA94976,ANA423,"YAW 6 Motor Temp Actual",°C
+01WEA94976,ANA424,"PIT 1 Ultrapac Estimator State of Charge",%
+01WEA94976,ANA425,"PIT 2 Ultrapac Estimator State of Charge",%
+01WEA94976,ANA426,"PIT 3 Ultrapac Estimator State of Charge",%
+01WEA94976,ANA427,"PIT 1 Ultrapac Estimator State of Health",%
+01WEA94976,ANA428,"PIT 2 Ultrapac Estimator State of Health",%

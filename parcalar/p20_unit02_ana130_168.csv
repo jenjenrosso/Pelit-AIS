@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+02WEA94977,ANA130,"PIT 2 ControlWord",Hex
+02WEA94977,ANA131,"PIT 3 ControlWord",Hex
+02WEA94977,ANA132,"PIT 1 Accu Voltage",V
+02WEA94977,ANA133,"PIT 2 Accu Voltage",V
+02WEA94977,ANA134,"PIT 3 Accu Voltage",V
+02WEA94977,ANA135,"FCIF ActPwr limitCWE",kW
+02WEA94977,ANA136,"MCV ActivePower Setpoint",kW
+02WEA94977,ANA137,"FCIF Reactive Power Setpoint",kvar
+02WEA94977,ANA138,"QCTL Phi Setpoint to Main Converter",°
+02WEA94977,ANA139,"QCTL Reactive Power Setpoint to Main Converter",kvar
+02WEA94977,ANA140,"QCTL CosPhi Setpoint to Main Converter",Number
+02WEA94977,ANA141,"TSC CutIn duration",Number
+02WEA94977,ANA142,"PIT 1 Accu temperature (PM2plus)",°C
+02WEA94977,ANA143,"PIT 2 Accu temperature (PM2plus)",°C
+02WEA94977,ANA144,"PIT 3 Accu temperature (PM2plus)",°C
+02WEA94977,ANA145,"PIT ALU pause counter",h
+02WEA94977,ANA146,"THM GridActivePower avail w/o lim",kW
+02WEA94977,ANA147,"PIT 1 BatMan accu sum cell voltages",V
+02WEA94977,ANA148,"PIT 2 BatMan accu sum cell voltages",V
+02WEA94977,ANA149,"PIT 3 BatMan accu sum cell voltages",V
+02WEA94977,ANA150,"PIT 1 Error Code",Number
+02WEA94977,ANA151,"PIT 2 Error Code",Number
+02WEA94977,ANA152,"PIT 3 Error Code",Number
+02WEA94977,ANA153,"Internal_ANA153",Number
+02WEA94977,ANA154,"VIB BladeAngleTorsionNaturalFreq",m°
+02WEA94977,ANA155,"VIB BladeMomentTorsionNaturalFreq",kNm
+02WEA94977,ANA156,"PIT 1 Pitchspeed Setpoint",°/s
+02WEA94977,ANA157,"PIT 2 Pitchspeed Setpoint",°/s
+02WEA94977,ANA158,"PIT 3 Pitchspeed Setpoint",°/s
+02WEA94977,ANA159,"PIT 1 Pitchspeed Motor Encoder",°/s
+02WEA94977,ANA160,"PIT 2 Pitchspeed Motor Encoder",°/s
+02WEA94977,ANA161,"PIT 3 Pitchspeed Motor Encoder",°/s
+02WEA94977,ANA162,"PIT 1 Motor Torque",Nm
+02WEA94977,ANA163,"PIT 2 Motor Torque",Nm
+02WEA94977,ANA164,"PIT 3 Motor Torque",Nm
+02WEA94977,ANA165,"PIT 1 DC Link Current",A
+02WEA94977,ANA166,"PIT 2 DC Link Current",A
+02WEA94977,ANA167,"PIT 3 DC Link Current",A
+02WEA94977,ANA168,"PIT 1 PwrSupply Voltage",V

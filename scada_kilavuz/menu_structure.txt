@@ -1,0 +1,8 @@
+- `01_start_login.png` — Start - Login
+- `02_farm.png` — Farm
+- `03_group.png` — Group
+  - İçerik özeti: 
+- `04_logs.png` — Logs
+  - İçerik özeti: 
+- `05_reports.png` — Reports
+  - İçerik özeti: 

@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA703,"PLC TOC-DLL 10ms Execution-Time",Number
+01WEA94976,ANA704,"PLC CPU Load Core 1",%
+01WEA94976,ANA705,"PLC CPU Load Core 2",%
+01WEA94976,ANA706,"PLC TOC-DLL 10ms Division by Zero",Number
+01WEA94976,ANA707,"PLC TOC-DLL 40ms DiagCode",Number
+01WEA94976,ANA708,"PLC TOC-DLL 40ms AddDiagCode High",Number
+01WEA94976,ANA709,"PLC TOC-DLL 40ms AddDiagCode Low",Number
+01WEA94976,ANA710,"PLC TOC-DLL 40ms Execution-Time",Number
+01WEA94976,ANA711,"PLC Safety PLC CPU Load",%
+01WEA94976,ANA712,"PLC TOC-DLL 82s DiagCode",Number
+01WEA94976,ANA713,"PLC TOC-DLL 82s AddDiagCode High",Number
+01WEA94976,ANA714,"PLC TOC-DLL 82s AddDiagCode Low",Number
+01WEA94976,ANA715,"PLC TOC-DLL 82s Execution-Time",Number
+01WEA94976,ANA716,"PLC Safety Cycle Time Actual",Number
+01WEA94976,ANA717,"Internal_ANA717",Number
+01WEA94976,ANA718,"Internal_ANA718",Number
+01WEA94976,ANA719,"Internal_ANA719",Number
+01WEA94976,ANA720,"CCO Vent Operation Mode",Number
+01WEA94976,ANA721,"CCO Vent Counter Cold",Number
+01WEA94976,ANA722,"CCO Vent Counter Hot",Number
+01WEA94976,ANA723,"Internal_ANA723",Number
+01WEA94976,ANA724,"Internal_ANA724",Number
+01WEA94976,ANA725,"THM Diagnosis Temperature Measurement Failure Sign",Number
+01WEA94976,ANA726,"Internal_ANA726",Number
+01WEA94976,ANA727,"Internal_ANA727",Number
+01WEA94976,ANA728,"THM 1P Rotor Imbalance Moment Cosine",Number
+01WEA94976,ANA729,"THM 1P Rotor Imbalance Moment Sine",Number
+01WEA94976,ANA730,"RBL OfSTempComp temperature measured",°C
+01WEA94976,ANA731,"RBL OfSTempComp blade 1 sensor 1 offset measured",pm
+01WEA94976,ANA732,"RBL OfSTempComp blade 1 sensor 2 offset measured",pm
+01WEA94976,ANA733,"RBL OfSTempComp blade 1 sensor 3 offset measured",pm
+01WEA94976,ANA734,"RBL OfSTempComp blade 1 sensor 4 offset measured",pm
+01WEA94976,ANA735,"RBL OfSTempComp blade 2 sensor 1 offset measured",pm
+01WEA94976,ANA736,"RBL OfSTempComp blade 2 sensor 2 offset measured",pm
+01WEA94976,ANA737,"RBL OfSTempComp blade 2 sensor 3 offset measured",pm
+01WEA94976,ANA738,"RBL OfSTempComp blade 2 sensor 4 offset measured",pm
+01WEA94976,ANA739,"RBL OfSTempComp blade 3 sensor 1 offset measured",pm
+01WEA94976,ANA740,"RBL OfSTempComp blade 3 sensor 2 offset measured",pm
+01WEA94976,ANA741,"RBL OfSTempComp blade 3 sensor 3 offset measured",pm

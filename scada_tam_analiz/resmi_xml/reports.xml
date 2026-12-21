@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8"?>
+  <reports xmlns:common="http://www.nordex-online.com/nc2/config/common/1.0" xmlns:client-rep="http://www.nordex-online.com/nc2/config/client-report/1.0">
+      <report display="displayTable" displayChoice="false" displayName="Turbine Performance Report" id="WEAPerformancePitch" period="true" periodDays="true" periodLength="false" portal="true" requestType="performance" table="WEAPerfReport" toDate="true">
+        <dataRequest>
+          <kksList>
+            <kks>AVAIL</kks>
+            <kks>RUNTIME</kks>
+            <kks>PARK_BEGIN</kks>
+            <kks>PARK_END</kks>
+            <kks>TIMER01</kks>
+            <kks>TIMER02</kks>
+            <kks>TIMER03</kks>
+            <kks>TIMER04</kks>
+            <kks>TIMER05</kks>
+            <kks>TIMER06</kks>
+            <kks>TIMER07</kks>
+            <kks>TIMER08</kks>
+            <kks>TIMER09</kks>
+            <kks>TIMER10</kks>
+            <kks>TIMER14</kks>
+            <kks>TIMER15</kks>
+            <kks>COUNT03</kks>
+            <kks>COUNT04</kks>
+            <kks>COUNT05</kks>
+            <kks>COUNT06</kks>
+            <kks>COUNT07</kks>
+            <kks>COUNT08</kks>
+			<kks>COUNT09</kks>
+            <kks>COUNT16</kks>
+            <kks>COUNT17</kks>
+            <kks>COUNT18</kks>
+            <kks>COUNT19</kks>
+            <kks>COUNT20</kks>
+            <kks>COUNT21</kks>
+            <kks>COUNT22</kks>
+            <kks>COUNT23</kks>
+            <kks>BHA10FE012.av</kks>
+            <kks>CAPACITY</kks>
+            <kks>MDL10FS001.av</kks>
+            <kks>MDL10FS001.max</kks>
+          </kksList>
+        </dataRequest>
+        <dataInit>
+
+      function n(nu) {var x = parseInt(nu, 10); return isNaN(x) ? 0 : x;}
+      function f(nu) {var x = parseFloat(nu); return isNaN(x) ? 0 : x;}	
+      
+      data.sub = new Object();
+      data.total = new Object();
+      var sub = data.sub;
+      var total = data.total;
+      var c = 0;
+      sub.dateFrom = options.fromDate.getTime();
+      sub.dateTo = options.toDate.getTime();
+      sub.dataAvail = (data.AVAIL.subTotal / data.RUNTIME.subTotal) * 100;
+      sub.relToOper = data.TIMER14.subTotal;     
+      sub.notToOper = data.TIMER15.subTotal;     
+      sub.inOper = data.TIMER07.subTotal;     
+      sub.normalOper = data.TIMER02.subTotal;
+      sub.powerReduced = data.TIMER03.subTotal;
+
+      sub.importedEnergy = n(data.COUNT16.subTotal) + n(data.COUNT17.subTotal);
+      var expEnergy = n(data.COUNT20.subTotal) + n(data.COUNT21.subTotal);
+      sub.exportedEnergy = expEnergy;
+
+      sub.netProdEnergy = (expEnergy - sub.importedEnergy);
+      sub.reactivePower = n(data.COUNT22.subTotal) + n(data.COUNT23.subTotal) - (n(data.COUNT18.subTotal) + n(data.COUNT19.subTotal)); 
+      sub.averageActivePower = data.BHA10FE012.av.subTotal;
+
+
+      sub.windspeedLimitsPercent = (data.TIMER06.subTotal / data.TIMER01.subTotal) * 100;
+
+      sub.maxGustWindspeed = f(data.MDL10FS001.max.subTotal);
+      sub.meanWindspeed = f(data.MDL10FS001.av.subTotal);
+      sub.windspeedLimitsTime = data.TIMER06.subTotal;
+      
+      sub.startsCompleted = data.COUNT03.subTotal;
+      sub.stopsEnvironment = data.COUNT05.subTotal;
+      sub.stopsCommanded = data.COUNT04.subTotal;
+      sub.stopsMachineFault = data.COUNT06.subTotal;
+      sub.stopsGridFault = data.COUNT07.subTotal;
+	  sub.stopsControlRelated = data.COUNT08.subTotal;
+	  sub.stopsCweFastReduction = data.COUNT09.subTotal;
+
+      sub.environCondTimer = data.TIMER10.subTotal;
+      sub.maintenanceTimer = data.TIMER04.subTotal;
+      sub.machineFaultTimer = data.TIMER09.subTotal;
+      sub.gridFaultTimer = data.TIMER08.subTotal;
+
+      sub.totalTimer = data.TIMER01.subTotal;
+      
+      total.dateFrom = n(data.PARK_BEGIN.total) * 1000;
+      total.dateTo = n(data.PARK_END.total) * 1000;
+      total.dataAvail = (data.AVAIL.total / data.RUNTIME.total) * 100;
+      total.relToOper = data.TIMER14.total;     
+      total.notToOper = data.TIMER15.total;     
+      total.inOper = data.TIMER07.total;     
+      total.normalOper = data.TIMER02.total;
+      total.powerReduced = data.TIMER03.total;
+
+      total.importedEnergy = n(data.COUNT16.total) + n(data.COUNT17.total);
+      var expEnergy = n(data.COUNT20.total) + n(data.COUNT21.total);
+      total.exportedEnergy = expEnergy;
+
+      total.netProdEnergy = (expEnergy - total.importedEnergy);
+      total.reactivePower = n(data.COUNT22.total) + n(data.COUNT23.total) - (n(data.COUNT18.total) + n(data.COUNT19.total)); 
+      total.averageActivePower = data.BHA10FE012.av.total;
+
+      total.windspeedLimitsPercent = (data.TIMER06.total / data.TIMER01.total) * 100;
+
+      total.maxGustWindspeed = f(data.MDL10FS001.max.total);
+      total.meanWindspeed = f(data.MDL10FS001.av.total);
+      total.windspeedLimitsTime = data.TIMER06.total;
+      
+      total.startsCompleted = data.COUNT03.total;
+      total.stopsEnvironment = data.COUNT05.total;
+      total.stopsCommanded = data.COUNT04.total;
+      total.stopsMachineFault = data.COUNT06.total;
+      total.stopsGridFault = data.COUNT07.total;
+	  total.stopsControlRelated = data.COUNT08.total;
+	  total.stopsCweFastReduction = data.COUNT09.total;
+
+      total.environCondTimer = data.TIMER10.total;
+      total.maintenanceTimer = data.TIMER04.total;
+      total.machineFaultTimer = data.TIMER09.total;
+      total.gridFaultTimer = data.TIMER08.total;
+
+      total.totalTimer = data.TIMER01.total;
+
+   </dataInit>
+        <head>
+          <tr>
+            <th align="center" valign="top">Description</th>
+            <th align="center" valign="top">Subtotal</th>
+            <th align="center" valign="top">Total</th>
+          </tr>
+        </head>
+        <body>
+          <tr type="Header">Turbine</tr>
+          <tr data="dateFrom" type="Date">From</tr>
+          <tr data="dateTo" type="Date">To</tr>
+          <tr data="dataAvail" type="Percent">Availability of turbine Data</tr>
+          <tr type="Header">Operation</tr>
+          <tr data="relToOper" type="Hours">Released to operation</tr>
+          <tr data="notToOper" type="Hours">Not Released to operation</tr>
+          <tr data="inOper" type="Hours">In operation</tr>
+          <tr data="normalOper" type="Hours">Normal operation</tr>
+          <tr data="powerReduced" type="Hours">Other Power Mode</tr>
+          
+          <tr type="Header">Production</tr>
+          <tr data="exportedEnergy" type="kWh">Exported energy</tr>
+          <tr data="reactivePower" type="kVArh">Reactive kVArh</tr>
+          <tr data="averageActivePower" type="kW">Average active power</tr>
+          
+          <tr type="Header">Reliability</tr>
+          <tr data="windspeedLimitsPercent" type="Percent">Time within wind speed limits</tr>
+          
+          <tr type="Header">Meteorology</tr>
+          <tr data="maxGustWindspeed" type="WindSpeed">Max gust wind speed</tr>
+          <tr data="meanWindspeed" type="WindSpeed">Mean wind speed</tr>
+          <tr data="windspeedLimitsTime" type="Hours">Time within wind speed limits</tr>
+          <tr type="Header">Transitions</tr>
+          <tr data="startsCompleted" type="Count">Starts completed</tr>
+          <tr data="stopsEnvironment" type="Count">Stops - environmental</tr>
+          <tr data="stopsCommanded" type="Count">Stops - commanded</tr>
+          <tr data="stopsMachineFault" type="Count">Stops - machine fault</tr>
+          <tr data="stopsGridFault" type="Count">Stops - grid fault</tr>
+
+          <tr data="stopsControlRelated" type="Count">Stops control related</tr>
+          <tr data="stopsCweFastReduction" type="Count">CWE fast reduction</tr>
+
+
+          <tr type="Header">Outage Times</tr>
+          <tr data="environCondTimer" type="Hours">Environmental conditions</tr>
+          <tr data="maintenanceTimer" type="Hours">Service</tr>
+          <tr data="machineFaultTimer" type="Hours">Machine fault</tr>
+          <tr data="gridFaultTimer" type="Hours">Grid fault</tr>
+          <tr type="Header">Total Hours</tr>
+          <tr data="totalTimer" type="Hours">Total hours</tr>
+        </body>
+      </report>
+      <report displayChoice="true" displayName="Active Power Statistics (production)" generator="false" id="productionActivePitch" period="true" requestType="timeSeries" sample="false">
+		<dataRequest>
+			<kksList>
+				<kks>COUNT20</kks>
+				<kks>COUNT21</kks>
+			</kksList>
+		</dataRequest>
+        <graphCalc>
+			options.pen = "GTotal";
+			options.endUnprecise = false;
+			range.maxY = 15000;
+			range.minY = 0;
+    
+		</graphCalc>
+        <dataCalc>
+			if (options.periodType == "dateIntervalYearly") {
+				row.date = options._startYear + i;
+			} else {
+				row.date = i + 1;
+			}
+			row.GExpAct = row.COUNT20 + row.COUNT21;
+			row.GTotal = row.GExpAct;
+		</dataCalc>
+        <formatX>
+			if (this._options.periodType == "dateIntervalYearly") {
+				return this._options._startYear + i;
+			}
+			return i + 1;
+		</formatX>
+        <cols>
+          <col align="right" id="date" width="40"/>
+          <col align="right" id="GExpAct" width="70"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center">
+              <br/>
+            </th>
+            <th align="center" colspan="2">G [kWh]</th>
+          </tr>
+          <tr>
+            <th align="center" calc="true" id="dateStr">%periodName%</th>
+            <th align="center">Sup</th>
+          </tr>
+        </head>
+
+	  </report>
+
+      <report display="dual" displayChoice="true" displayName="Reactive Power Statistics" generator="false" id="productionReactivePitch" period="true" requestType="timeSeries" sample="false">
+		<dataRequest>
+			<kksList>
+				<kks>COUNT22</kks>
+				<kks>COUNT18</kks>
+				<kks>COUNT23</kks>
+				<kks>COUNT19</kks>
+			</kksList>
+		</dataRequest>
+	  <graphCalc>
+     options.pen = "GTotal";
+     options.endUnprecise = false;
+     range.maxY = 2000;
+     range.minY = 0;
+   </graphCalc>
+        <dataCalc>
+     if (options.periodType == "dateIntervalYearly") {
+         row.date = options._startYear + i;
+     } else {
+         row.date = i + 1;
+     }
+     row.GExpReact = row.COUNT22 + row.COUNT23; 
+     row.GImpReact = row.COUNT18 + row.COUNT19; 
+     row.GTotal    = row.GExpReact  - row.GImpReact;
+   </dataCalc>
+        <formatX>
+      if (this._options.periodType == "dateIntervalYearly") {
+          return this._options._startYear + i;
+      }
+      return i + 1;
+   </formatX>
+        <cols>
+          <col align="right" id="date" width="40"/>
+          <col align="right" id="GExpReact" width="45"/>
+          <col align="right" id="GImpReact" width="40"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center">
+              <br/>
+            </th>
+            <th align="center" colspan="2">G [kVArh]</th>
+          </tr>
+          <tr>
+            <th align="center" calc="true" id="dateStr">%periodName%</th>
+            <th align="center">Sup</th>
+            <th align="center">Con</th>
+          </tr>
+        </head>
+      </report>
+      <report display="dual" displayChoice="true" displayName="Availability Statistics" generator="false" id="availabilityPitch" period="true" requestType="timeSeries" rightAxis="true" sample="false">
+		<dataRequest>
+			<kksList>
+				<kks>TIMER02</kks>
+				<kks>TIMER03</kks>
+				<kks>TIMER01</kks>
+				<kks>TIMER21</kks>
+				<kks>TIMER05</kks>
+			</kksList>
+		</dataRequest>
+
+	  <graphCalc>
+     options.pen = options.generator + "Op";
+     options.endUnprecise = false;
+     options.asLine = false;
+     options.penColor = "#00c0ff";
+
+     var max = 0;
+     switch (options.periodType) {
+	 case "dateIntervalDaily":
+		max = 24;
+		options.headerInfo.availPeriod = "Operation [hours]";
+		for (var i = 0; i &lt; data.length;i++) {
+			var value = data[i][options.pen];
+			if (value &gt; max * 3600) {
+				max = Math.ceil(value / 3600);
+			}
+		}
+		 break;
+	 case "dateIntervalMonthly":
+		 options.headerInfo.availPeriod = "Operation [days]";
+		 max = 32;
+		 break;
+	 case "dateIntervalYearly":
+		 options.headerInfo.availPeriod = "Operation [days]";
+		 max = 400;
+		 break;
+	 }
+
+     options._max = max;
+     range.maxY = options._max;
+	
+   </graphCalc>
+        <graphCalc>
+     options.pen = "OKNorm";
+     range.maxY = options._max;
+     options.asLine = true;
+     options.penColor = "#ffff80";
+     options.endUnprecise = false;
+   </graphCalc>
+        <formatX>
+      if (this._options.periodType == "dateIntervalYearly") {
+          return this._options._startYear + i;
+      }
+      return i + 1;
+   </formatX>
+        <dataCalc>
+     if (options.periodType == "dateIntervalYearly") {
+         row.date = options._startYear + i;
+     } else {
+         row.date = i + 1;
+     }
+
+     var seconds = 0;
+     switch (options.periodType) {
+	 case "dateIntervalDaily":
+		 seconds = 3600;
+		 break;
+	 case "dateIntervalMonthly":
+		 var dateFrom = new Date(options.fromYear, i);
+		 var dateTo   = new Date(options.fromYear, i+1);
+		 var days = ((dateTo - dateFrom) / 1000)/(3600*24);
+		 seconds = 3600 * 24;
+		 break;
+	 case "dateIntervalYearly":
+		 var dateFrom = new Date(2000 + options._startYear + i, 0);
+		 var dateTo   = new Date(2001 + options._startYear + i, 0);
+		 var days = ((dateTo - dateFrom) / 1000)/(3600*24);
+		 seconds = 3600 * 24;
+		 break;
+      }
+
+     row.G1Op = row.TIMER02 / seconds;
+	 row.G2Op = row.TIMER03 / seconds;
+     row.PLCRun = row.TIMER01 / seconds;
+     row.FMC = row.TIMER21 / seconds;
+     row.OK = row.TIMER05 / seconds;
+     row.GOp = row.G1Op + row.G2Op; 
+
+     var avail;
+     if (row.PLCRun == 0) {
+		 avail = 0;
+     } else {
+		 avail = row.OK / row.PLCRun;
+     }
+
+     row.OKNorm = options._max * avail;
+
+/*     row.G1OpNorm = (row.G1Op / max) * 24; */
+     row.avail = parseInt(avail * 10000) / 100;
+
+   </dataCalc>
+        <cols>
+          <col align="right" id="date" width="40"/>
+          <col align="right" decimals="1" id="GOp" width="35"/>
+          <col align="right" decimals="1" id="PLCRun" width="40"/>
+          <col align="right" decimals="1" id="FMC" width="35"/>
+          <col align="right" decimals="1" id="OK" width="35"/>
+          <col align="right" decimals="1" id="avail" width="40"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center">
+              <br/>
+            </th>
+            <th align="center" colspan="4">%availPeriod%</th>
+            <th align="center" colspan="1">Avail.</th>
+          </tr>
+          <tr>
+            <th align="center" calc="true" id="dateStr">%periodName%</th>
+            <th align="center">G</th>
+            <th align="center">Rated</th>
+            <th align="center">FMC</th>
+            <th align="center">OK</th>
+            <th align="center">[%]</th>
+          </tr>
+        </head>
+      </report>
+      <report displayChoice="true" displayName="P-V Diagram" generator="false" id="powerCurvePitch" period="true" periodDays="true" toDate="true" periodLength="false" showAllOrInterval="true" power="true" requestType="distribution" resetOffset="1" sample="true">
+        <dataInit>
+
+      switch(options.power) {
+      case "P":
+      options.headerInfo.header1 = "Power";      
+      options.headerInfo.header2 = "kW";      
+      break;
+      case "S":
+      options.headerInfo.header1 = "Speed";      
+      options.headerInfo.header2 = "rpm";
+      break;
+      case "A":
+      options.headerInfo.header1= "Angle";      
+      options.headerInfo.header2 = "°";
+      break;
+      }
+	  if (options.timeScale == "ts30Sec") {
+          options.timeScaleFactor = 120;
+      }
+      else {
+          options.timeScaleFactor = 6;
+      }
+   </dataInit>
+        <graphCalc>
+     options.skipOddX = "true";
+     options.pen = "averageOutput";
+     range.maxY = parseInt(app.dataStore.getConfigBySerial(options.serial, "stallCurveDefaultMaxY"), 10);
+     range.maxX = 50;
+     range.minY = 0;
+
+
+     if (options.power == "A") {
+        range.minY = -10;
+	range.maxY = 100;
+     }
+
+
+     options.asLine = false;
+   </graphCalc>
+        <dataCalc>
+	   row.windSpeedClass = (i + 1) / 2;
+	   if (row.noOfEntries != 0) {
+		      row.normAverageWindspeedClass = row.averageWindspeedClass / row.noOfEntries;
+	   } else {
+		      row.normAverageWindspeedClass = 0;
+	   }
+	   row.totalPower = row.totalPower / options.timeScaleFactor;
+   </dataCalc>
+        <formatX>
+	   return (i + 1) / 2;
+   </formatX>
+        <cols>
+          <col align="right" decimals="1" id="windSpeedClass" width="40"/>
+          <col align="right" decimals="2" id="normAverageWindspeedClass" width="45"/>
+          <col align="right" decimals="1" id="averageOutput" width="50"/>
+          <col align="right" decimals="0" id="noOfEntries" width="45"/>
+          <col align="right" decimals="0" id="totalPower" width="60"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center" colspan="2">Speed [m/s]</th>
+            <th align="center">%header1%</th>
+            <th align="center">Entries</th>
+            <th align="center">Prod.</th>
+          </tr>
+          <tr>
+            <th align="center">Class</th>
+            <th align="center">Avg.</th>
+            <th align="center">%header2%</th>
+            <th align="center">Count</th>
+            <th align="center">kWh</th>
+          </tr>
+        </head>
+      </report>
+      <report displayChoice="true" displayName="Wind Energy Rose" generator="false" id="powerDistributionPitch" period="false" periodLength="false" power="false" requestType="distribution" resetOffset="13" sample="true" portal="true">
+        <graphCalc>
+     options.pen = "energyPartPercent";
+     options.dirPen ="wdClass";
+     options.polar = true;
+     range.maxY = 20;
+     
+   </graphCalc>
+        <dataCalc>
+	row.wdClass = ((i / 16) * 360) + 11.25;
+	   if (row.noOfEntries != 0) {
+   	      row.normAverageWindDirectionClass = row.averageWindDirectionClass / row.noOfEntries;
+	   } else {
+	      row.normAverageWindDirectionClass = 0;
+	   }
+
+   </dataCalc>
+        <cols>
+          <col align="right" decimals="1" id="wdClass" width="40"/>
+          <col align="right" decimals="2" id="energyPartPercent" width="50"/>
+          <col align="right" decimals="0" id="noOfEntries" width="50"/>
+          <col align="right" decimals="0" id="totalEnergy" width="50"/>
+          <col align="right" decimals="2" id="normAverageWindDirectionClass" width="50"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center">Wind</th>
+            <th align="center">Energy</th>
+            <th align="center">Entries</th>
+            <th align="center">Energy</th>
+            <th align="center">Wind</th>
+          </tr>
+          <tr>
+            <th align="center">Dir.</th>
+            <th align="center">%</th>
+            <th align="center">Count</th>
+            <th align="center">kWh</th>
+            <th align="center">Avg. dir.</th>
+          </tr>
+        </head>
+      </report>
+      <report display="displayTable" displayChoice="false" displayName="10 min. Turbine" generator="false" id="WEA10Min" period="true" periodHours="true" periodLength="false" requestType="10min" sample="false" tenMin="true" portal="true">
+        <dataCalc>
+     data.exportActive.energy = data["COUNT20"].c10m + data["COUNT21"].c10m;
+     data.importActive.energy = data["COUNT16"].c10m + data["COUNT17"].c10m;
+     data.exportReactive.energy = data["COUNT22"].c10m + data["COUNT23"].c10m;
+     data.importReactive.energy = data["COUNT18"].c10m + data["COUNT19"].c10m;
+     data.totalStop.c10m = data["COUNT04"].c10m + data["COUNT05"].c10m + data["COUNT06"].c10m + data["COUNT07"].c10m + data["COUNT08"].c10m;
+     data.totalOutage.t10m = data["TIMER04"].t10m + data["TIMER08"].t10m + data["TIMER09"].t10m + data["TIMER10"].t10m;
+     // no code
+  </dataCalc>
+        <cols>
+          <col align="left" class="textLabel" id="description" width="180"/>
+          <col align="right" id="a10mmin" width="85"/>
+          <col align="right" id="a10mmax" width="85"/>
+          <col align="right" id="a10mav" width="85"/>
+          <col align="right" id="a10mdev" width="85"/>
+          <col align="right" id="c10m" width="30"/>
+          <col align="right" id="t10m" width="40"/>
+          <col align="right" id="energy" width="70"/>
+        </cols>
+        <head>
+          <tr>
+            <th align="center" valign="top">Description</th>
+            <th align="center" valign="top">Min</th>
+            <th align="center" valign="top">Max</th>
+            <th align="center" valign="top">Mean</th>
+            <th align="center" valign="top">Std.Dev</th>
+            <th align="center" valign="top">Evt.</th>
+            <th align="center" valign="top">Time</th>
+            <th align="center" valign="top">Energy</th>
+          </tr>
+        </head>
+        <body>
+          <row class="analog" id="BHA10FE012"/>
+          <row class="analog" id="BHA10FE013"/>
+          <row class="analog" display="Wind speed" id="MDL10FS001"/>
+          <row class="analog" id="MDL10FG001"/>
+          <row class="analog" display="Hub speed" id="ANA024"/>
+          <row class="analog" display="Generator speed" id="MKA10CS001"/>
+          <row class="analog" display="Voltage" id="BHA10CE011"/>
+          <row class="analog" display="Current" id="BHA10CE021"/>
+          <row class="analog" display="Generator temperature 1" id="MKA10CT002"/>
+          <row class="analog" display="Generator temperature 2" id="MKA20CT002"/>
+          <row class="analog" display="Gearbox temperature" id="MDK10CT002"/>
+          <row class="counter" id="COUNT16" show="false"/>
+          <row class="counter" id="COUNT17" show="false"/>
+          <row class="counter" id="COUNT18" show="false"/>
+          <row class="counter" id="COUNT19" show="false"/>
+          <row class="counter" id="COUNT20" show="false"/>
+          <row class="counter" id="COUNT21" show="false"/>
+          <row class="counter" id="COUNT22" show="false"/>
+          <row class="counter" id="COUNT23" show="false"/>
+          <row class="energy" display="Exported active Energy" id="exportActive" retrieve="false" type="kWh"/>
+          <row class="energy" display="Imported active Energy" id="importActive" retrieve="false" type="kWh"/>
+          <row class="energy" display="Exported reactive Energy" id="exportReactive" retrieve="false" type="kWh"/>
+          <row class="energy" display="Imported reactive Energy" id="importReactive" retrieve="false" type="kWh"/>
+          <row class="counter" id="COUNT11"/>
+          <row class="counter" id="COUNT12"/>
+          <row class="counter" id="COUNT13"/>
+          <row class="counter" id="COUNT15"/>
+          <row class="counter" id="COUNT14"/>
+          <row class="counter" id="COUNT01"/>
+          <row class="counter" id="COUNT05"/>
+          <row class="counter" id="COUNT04"/>
+          <row class="counter" id="COUNT06"/>
+          <row class="counter" id="COUNT07"/>
+          <row class="counter" id="COUNT08" show="false"/>
+          <row class="calc" display="Stops: Total" id="totalStop"/>
+          <row class="timer" display="Time released to operation" id="TIMER14"/>
+          <row class="timer" display="Time not released to operation" id="TIMER15"/>
+          <row class="timer" display="Time in operation" id="TIMER05"/>
+          <row class="timer" display="Within oper. wind speed limits" id="TIMER06"/>
+          <row class="timer" display="Outage time: Environmental cond." id="TIMER10"/>
+          <row class="timer" display="Outage time: Maintenance total" id="TIMER04"/>
+          <row class="timer" display="Outage time: Machine fault" id="TIMER09"/>
+          <row class="timer" display="Outage time: Grid fault" id="TIMER08"/>
+          <row class="calc" display="Outage time: Total" id="totalOutage" type="Seconds"/>
+          <row class="timer" display="Free hours" id="TIMER16"/>
+        </body>
+      </report>
+<report display="displayTable" displayChoice="false" displayName="AIS Performance Report" id="AISPerformance" period="true" periodDays="true" periodLength="false" portal="true" requestType="performance" table="WEAPerfReport" toDate="true">
+        <dataRequest>
+          <kksList>
+            <kks>AVAIL</kks>
+            <kks>RUNTIME</kks>
+            <kks>PARK_BEGIN</kks>
+            <kks>PARK_END</kks>
+            <kks>TIMER01</kks>
+			<kks>TIMER28</kks>	
+			<kks>TIMER30</kks>
+			<kks>TIMER31</kks>
+            <kks>TIMER32</kks>
+			<kks>TIMER33</kks>
+			<kks>TIMER34</kks>
+			<kks>TIMER29</kks>
+			<kks>COUNT34</kks>
+			<kks>COUNT35</kks>
+			<kks>UZT10CT001.av</kks>
+          </kksList>
+        </dataRequest>
+        <dataInit>
+          function n(nu) {var x = parseInt(nu, 10); return isNaN(x) ? 0 : x;}
+          function f(nu) {var x = parseFloat(nu); return isNaN(x) ? 0 : x;}
+
+          data.sub = new Object();
+          data.total = new Object();
+          var sub = data.sub;
+          var total = data.total;
+
+          sub.dateFrom = options.fromDate.getTime();
+          sub.dateTo = options.toDate.getTime();
+          sub.dataAvail = (data.AVAIL.subTotal / data.RUNTIME.subTotal) * 100;
+
+          sub.relToOper = data.TIMER31.subTotal;
+          sub.notToOper = data.TIMER01.subTotal - data.TIMER31.subTotal;
+          sub.inOper = data.TIMER32.subTotal;
+          sub.systemOK = data.TIMER28.subTotal;
+
+          sub.consumption = data.COUNT35.subTotal;
+          
+          sub.aisOKPercent = (data.TIMER28.subTotal / data.TIMER01.subTotal) * 100;
+          sub.capacityFactor= (data.TIMER32.subTotal / data.TIMER01.subTotal) * 100;
+          sub.ambientTempLimitsPercent = (data.TIMER30.subTotal / data.TIMER01.subTotal) * 100;
+
+          sub.iceDetected = (data.TIMER34.subTotal / data.TIMER01.subTotal) * 100;
+          sub.meanAmbientTemperature = data.UZT10CT001.av.subTotal;
+
+          sub.manualStop = data.COUNT34.subTotal;
+
+          sub.manualStopTimer = data.TIMER29.subTotal;
+
+          sub.totalTimer = data.TIMER01.subTotal;
+          
+          
+          total.dateFrom = n(data.PARK_BEGIN.total) * 1000;
+          total.dateTo = n(data.PARK_END.total) * 1000;
+          total.dataAvail = (data.AVAIL.total / data.RUNTIME.total) * 100;
+		  
+          total.relToOper = data.TIMER31.total;
+          total.notToOper = data.TIMER01.total - data.TIMER31.total;
+          total.inOper = data.TIMER32.total;
+          total.systemOK = data.TIMER28.total;
+
+          total.consumption = data.COUNT35.total;
+
+          total.aisOKPercent = (data.TIMER28.total / data.TIMER01.total) * 100;
+          total.capacityFactor= (data.TIMER32.total / data.TIMER01.total) * 100;
+
+          total.ambientTempLimitsPercent = (data.TIMER30.total / data.TIMER01.total) * 100;
+
+          total.iceDetected = (data.TIMER34.total / data.TIMER01.total) * 100;
+          total.meanAmbientTemperature = data.UZT10CT001.av.total;
+
+          total.manualStop = data.COUNT34.total;
+
+          total.manualStopTimer = data.TIMER29.total;
+
+          total.totalTimer = data.TIMER01.total;
+
+        </dataInit>
+        <head>
+          <tr>
+            <th align="center" valign="top">Description</th>
+            <th align="center" valign="top">Subtotal</th>
+            <th align="center" valign="top">Total</th>
+          </tr>
+        </head>
+        <body>
+          <tr type="Header">AIS Performance Report</tr>
+          <tr data="dateFrom" type="Date">From</tr>
+          <tr data="dateTo" type="Date">To</tr>
+          <tr data="dataAvail" type="Percent">Availability of AIS Data</tr>
+
+          <tr type="Header">Operation</tr>
+          <tr data="systemOK" type="Hours">$AIS_PERFORMANCE_REPORT_SYSTEM_OK</tr>
+          <tr data="relToOper" type="Hours">Released to operation (Heating enabled ON)</tr>
+          <tr data="notToOper" type="Hours">Not Released to operation</tr>
+          <!--<tr data="heatingON" type="Hours">Heating</tr> not required.-->
+          <tr data="inOper" type="Hours">Anti-icing operation</tr>
+
+          <tr type="Header">Consumption AIS</tr>
+          <tr data="consumption" type="kWh">Consumption</tr>
+
+          <tr type="Header">Statistics</tr>
+          <tr data="aisOKPercent" type="Percent">Availability (Status OK)</tr>
+          <tr data="capacityFactor" type="Percent">Capacity factor</tr>
+          <tr data="ambientTempLimitsPercent" type="Percent">Time in ambient temperature limits</tr>
+
+          <tr type="Header">Meteorology</tr>
+          <tr data="iceDetected" type="Percent">$AIS_PERFORMANCE_REPORT_ICE_DETECTED</tr>
+          <tr data="meanAmbientTemperature" type="Temperature">Mean ambient temperature</tr>
+
+          <tr type="Header">Outages</tr>
+          <tr data="manualStop" type="Count">Stops - commanded</tr>
+          <!--<tr data="otherFault" type="Count">Stops - machine fault</tr> not required.-->
+
+
+          <tr type="Header">Outage Times</tr>
+          <tr data="manualStopTimer" type="Hours">Stops - commanded</tr>
+          <!--<tr data="otherFaultTimer" type="Hours">Stops - machine fault</tr> not required.-->
+
+          <tr type="Header">Total Hours</tr>
+          <tr data="totalTimer" type="Hours">Total hours</tr>
+        </body>
+      </report>
+    </reports>

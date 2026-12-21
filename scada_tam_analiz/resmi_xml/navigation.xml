@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?><navigation xmlns:client-nav="http://www.nordex-online.com/nc2/config/client-navigation/1.0" xmlns:common="http://www.nordex-online.com/nc2/config/common/1.0">
+<node name="tech">
+        <node moduleType="TechAnalogIOModule" name="pitchAnalogIOFrame" order="0" rights="module.analogIO.read" src="analogIO.html" text="Analog I/O">
+          <param name="columns">nc2,av30s</param>
+          <param name="unitTypeMode">fixed</param>
+          <param name="unitTypeDefault">GenericFloat</param>
+        </node>
+		
+		
+		
+        <node moduleType="TechParamModule" name="paramFrame" order="7" rights="tech.parameters.read" src="param.html" text="Parameters">
+          <param name="lazyLoad">true</param>
+        </node>
+        <node moduleType="TechAlarmModule" name="alarmFrame" order="8" rights="tech.alarmProperties.WEA.read" src="alarm.html" text="Alarm Prop.">
+					<param name="lazyLoad">true</param>
+					<param name="visual">techAlarm</param>
+        </node>
+        <node moduleType="TechEventModule" name="eventFrame" order="9" rights="R270" src="event.html" text="Event Prop.">
+          <param name="lazyLoad">true</param>
+		  <param name="visual">techEvent</param>
+        </node>
+        <node moduleType="TechAnalogModule" name="analogFrame" order="10" rights="module.analogProperties.read" src="analog.html" text="Analog Prop.">
+          <param name="lazyLoad">true</param>
+		  <param name="diagram">techAnalog</param>
+        </node>
+      
+        <node moduleType="DiagramModule" name="TechHMI" order="5" rights="diagram.mms.advanced.read" src="../monitor/diagram.html" text="HMI">
+          
+          <param name="diagram">TechHMI</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_rklVdhjH37" order="15" src="../monitor/diagram.html" text="AIS">
+          
+          <param name="diagram">page_rklVdhjH37</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_H1eYIJJa7Q" order="15" src="../monitor/diagram.html" text="OLTC">
+          
+          <param name="diagram">page_H1eYIJJa7Q</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SJe5ghVHTB" order="15" rights="W400" src="../monitor/diagram.html" text="NCHW">
+          
+          <param name="diagram">page_SJe5ghVHTB</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SkeOofCnfX" order="4" src="../monitor/diagram.html" text="Yaw">
+          
+          <param name="diagram">page_SkeOofCnfX</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_BygKogAb6X" order="6" src="../monitor/diagram.html" text="Bus">
+          
+          <param name="diagram">page_BygKogAb6X</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="TechSafety" order="7" rights="diagram.safety.advanced.read" src="../monitor/diagram.html" text="Safety">
+          
+          <param name="diagram">TechSafety</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_TechPitch4k" order="3" src="../monitor/diagram.html" text="Pitch">
+          
+          <param name="diagram">page_TechPitch4k</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_BJxlP7g4TS" order="16" src="../monitor/diagram.html" text="VIB">
+          
+          <param name="diagram">page_BJxlP7g4TS</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_TechDigitalIO" order="1" rights="diagram.digitalIO.read" src="../monitor/diagram.html" text="Digital I/O">
+          
+          <param name="diagram">page_TechDigitalIO</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="pageTechRBL" order="4" src="../monitor/diagram.html" text="RBL">
+          
+          <param name="diagram">pageTechRBL</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+      </node>
+<node name="log">
+        <node moduleType="AlarmModule" name="alarmFrame" src="alarm.html" text="Alarm Log"/>
+    
+        <node clientType="soap" moduleType="EventLogModule" name="EventLogFrame" rights="R400" src="eventLog.html" text="Event Log">
+          <param name="visual">TechEventLoggerPlus</param>
+          <param name="tableName">eventLogPlusTrigger</param>
+          <param name="allowExport">false</param>
+        </node>
+        
+		
+        <node clientType="soap" moduleType="CommandLogExtModule" name="commandLogExtFrame" rights="R270" src="commandLogExt.html" text="Command Log"/>
+	
+	    <node clientType="soap" moduleType="SetpointLogModule" name="setpointLogFrame" rights="log.setpointLog.read" src="setpointLog.html" text="Setpoint Log"/>
+        <node moduleType="ActiveAlarmModule" name="activeAlarmFrame" rights="log.activeAlarm.read" src="activeAlarm.html" text="Active Alarms"/>
+        <node clientType="soap" moduleType="AlarmHistoryModule" name="alarmHistoryFrame" rights="log.alarmHistory.read" src="alarmHistory.html" text="Alarm History"/>
+        <node clientType="soap" moduleType="AlarmHistoryModule" name="eventHistoryFrame" rights="log.eventHistory.read" src="alarmHistory.html" text="Event History"/>
+        <node moduleType="TenMinModule" name="tenMinFrame" rights="log.tenMin.read" src="tenMin.html" text="10 min. Values"/>
+        <node moduleType="TrendsModule" name="trendsFrame" rights="log.trends.read" src="trends.html" text="Trends">
+			<param name="showGroupFilter">true</param>
+			<param name="showRenderOptions">true</param>
+		</node>
+        <node moduleType="FastLogModule" name="fastLogFrame" rights="R270" src="fastlog.html" text="Fast Log"/>
+        <node clientType="soap" moduleType="TenMinTimeSeriesModule" name="tenMinTimeSeriesFrame" rights="R230" src="tenMinTimeSeries.html" text="10 min. Series"/>
+        <node moduleType="TimeSeriesModule" name="LogsProductionData" rights="log.tenMin.read" src="timeSeries.html" text="Prod. data">
+		    <param name="visual">ProductionData</param>
+	    </node>
+	    <node moduleType="TimeSeriesRecModule" name="timeSeriesRecFrame" rights="log.recorder.read" src="timeSeriesRec.html" text="40ms Rec."/>
+	    <node moduleType="Trends2Module" name="trends2Frame" rights="log.trends.read" src="trends2.html" text="Trends">
+	        <param name="showUnits">false</param>
+	    </node>
+      </node>
+<node name="report">
+        <node moduleType="StandardReportModule" name="WEAPitchFrame" src="reports.html" text="Turbine">
+          <group name="reportList">
+            <feature name="WEAPerformancePitch" rights="authenticated.read"/>
+            <feature name="productionActivePitch" rights="authenticated.read"/>
+            <feature name="productionReactivePitch" rights="authenticated.read"/>
+            <feature name="availabilityPitch" rights="authenticated.read"/>
+            <feature name="powerCurvePitch" rights="authenticated.read"/>
+            <feature name="powerDistributionPitch" rights="authenticated.read"/>
+            <feature name="WEA10Min" rights="authenticated.read"/>
+            <feature name="AISPerformance" rights="authenticated.read"/>
+          </group>
+        </node>
+      </node>
+<node name="start">
+        <node moduleType="DiagramModule" name="MonitorPCMS" order="29" src="../monitor/diagram.html" text="PCMS">
+          
+          <param name="diagram">MonitorPCMS</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SkepwY5ahA" order="2" src="../monitor/diagram.html" text="Options">
+          
+          <param name="diagram">page_SkepwY5ahA</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+      </node>
+<node name="monitor">
+        <node moduleType="DiagramModule" name="MonitorGridPage" order="4" src="diagram.html" text="Grid">
+          
+          <param name="diagram">MonitorGridPage</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_H1lB2dVLHI" order="15" src="diagram.html" text="MV Switch">
+          
+          <param name="diagram">page_H1lB2dVLHI</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_S1gM6eTfaQ" order="13" src="diagram.html" text="Options">
+          
+          <param name="diagram">page_S1gM6eTfaQ</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_BklZ2UHJJf" order="16" rights="R100" src="diagram.html" text="SSF">
+          
+          <param name="diagram">page_BklZ2UHJJf</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_HygPgTHLOX" order="7" rights="R270" src="diagram.html" text="ROTB/HYD">
+          
+          <param name="diagram">page_HygPgTHLOX</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_Skx9aTnnGX" order="3" src="diagram.html" text="Yaw">
+          
+          <param name="diagram">page_Skx9aTnnGX</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_rye8qfBB_Q" order="10" rights="diagram.cooling.advanced.read" src="diagram.html" text="Cooling">
+          
+          <param name="diagram">page_rye8qfBB_Q</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_Bye-LNp7fd" order="12" rights="monitor.gridAdvanced.read" src="diagram.html" text="Mcon">
+          
+          <param name="diagram">page_Bye-LNp7fd</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_monitorOverviewDelta4K" order="0" src="diagram.html" text="Overview">
+          
+          <param name="diagram">page_monitorOverviewDelta4K</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="MonitorPitchOverview" order="3" rights="diagram.pitch.simple.read" src="diagram.html" text="Pitch">
+          
+          <param name="diagram">MonitorPitchOverview</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="MonitorGridAdvanced" order="11" rights="monitor.gridAdvanced.read" src="diagram.html" text="Grid Adv.">
+          
+          <param name="diagram">MonitorGridAdvanced</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="MonitorPressureSystem" order="2" src="diagram.html" text="Press./Sys.">
+          
+          <param name="diagram">MonitorPressureSystem</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="pageMonitorMVTransformer" order="16" src="diagram.html" text="MV XFMR">
+          
+          <param name="diagram">pageMonitorMVTransformer</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SkxEaA0OOm" order="10" rights="diagram.cooling.advanced.read" src="diagram.html" text="GBX">
+          
+          <param name="diagram">page_SkxEaA0OOm</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SyeFi4Kb6Q" order="1" src="diagram.html" text="Temperature">
+          
+          <param name="diagram">page_SyeFi4Kb6Q</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_MonitorCooling" order="10" rights="diagram.cooling.advanced.read" src="diagram.html" text="Cooling">
+          
+          <param name="diagram">page_MonitorCooling</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+      </node>
+<node name="monitor2">
+        <node moduleType="DiagramModule" name="page_SkeWndy1iV" order="10" src="../monitor/diagram.html" text="WSM">
+          
+          <param name="diagram">page_SkeWndy1iV</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_BkxVh53SiV" order="0" src="../monitor/diagram.html" text="Low Voltage">
+          
+          <param name="diagram">page_BkxVh53SiV</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_HygRTR4ljE" order="0" src="../monitor/diagram.html" text="Current Lim">
+          
+          <param name="diagram">page_HygRTR4ljE</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_r1lJZx_ei4" order="0" src="../monitor/diagram.html" text="AIS">
+          
+          <param name="diagram">page_r1lJZx_ei4</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+      </node>
+<node name="tech2">
+        <node moduleType="DiagramModule" name="page_HJetJgnZpm" order="1" src="../monitor/diagram.html" text="Remote Service">
+          
+          <param name="diagram">page_HJetJgnZpm</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_rJx61b3ZTm" order="2" src="../monitor/diagram.html" text="Pitch">
+          
+          <param name="diagram">page_rJx61b3ZTm</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_HyeXRYo4jC" order="7" src="../monitor/diagram.html" text="Yaw">
+          
+          <param name="diagram">page_HyeXRYo4jC</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_r1lsrmj2Cs" order="16" src="../monitor/diagram.html" text="AnaMux">
+          
+          <param name="diagram">page_r1lsrmj2Cs</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_BygID7FFpX" order="11" src="../monitor/diagram.html" text="Options">
+          
+          <param name="diagram">page_BygID7FFpX</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_H1xQIAtpPv" order="9" src="../monitor/diagram.html" text="Cooling">
+          
+          <param name="diagram">page_H1xQIAtpPv</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_ryeKPRr4W3" order="10" rights="diagram.lubrication.advanced.read" src="../monitor/diagram.html" text="Lubrication">
+          
+          <param name="diagram">page_ryeKPRr4W3</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_rklFf0O4iye" order="12" src="../monitor/diagram.html" text="FCIF">
+          
+          <param name="diagram">page_rklFf0O4iye</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_H1gw36pWpm" order="8" src="../monitor/diagram.html" text="Rotor">
+          
+          <param name="diagram">page_H1gw36pWpm</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_S1xlTZhWTX" order="4" src="../monitor/diagram.html" text="Turbine">
+          
+          <param name="diagram">page_S1xlTZhWTX</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_S1lJsm3bTQ" order="5" src="../monitor/diagram.html" text="Misc.">
+          
+          <param name="diagram">page_S1lJsm3bTQ</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_H1gtPfdWLu" order="14" src="../monitor/diagram.html" text="Safety">
+          
+          <param name="diagram">page_H1gtPfdWLu</param>
+          <param name="showPeakToPeak">false</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_SJxwicQw1u" order="13" src="../monitor/diagram.html" text="OLM">
+          
+          <param name="diagram">page_SJxwicQw1u</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_S1e_BWrxiV" order="15" src="../monitor/diagram.html" text="PWLC">
+          
+          <param name="diagram">page_S1e_BWrxiV</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+        <node moduleType="DiagramModule" name="page_S1ejbrhZpX" order="0" src="../monitor/diagram.html" text="Limitations">
+          
+          <param name="diagram">page_S1ejbrhZpX</param>
+          <param name="showPeakToPeak">true</param>
+          <param name="showStartStop">false</param>
+          <param name="showReset">false</param>
+        </node>
+      </node>
+</navigation>

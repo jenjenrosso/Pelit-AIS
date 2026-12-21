@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelit RES — Borusan EnBW Enerji Canlı SCADA</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- TOP CORPORATE HEADER -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand-lockup">
+        <div class="brand-logo-box">
+          <img src="/static/borusan_enbw_logo.svg" alt="Borusan EnBW Enerji" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">
+            <span class="plant-name">PELİT RES</span>
+          </div>
+          <div class="brand-sub" id="oemVersion">Nordex Control 23.9.20 • 14 × N163/5.90 MW (82,60 MW) • PC25 (0,975 kg/m³) • Salt Okunur</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="live-pill" id="liveBadge" title="WebSocket canlı bağlantı durumu">
+        <span class="live-dot"></span>
+        <span id="liveStateText">BAĞLANIYOR</span>
+      </div>
+      <div class="meta-chip" title="Son SCADA güncelleme zamanı">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span id="lastUpdated" class="mono">--.--.---- --:--:--</span>
+      </div>
+      <div class="meta-chip" title="Son tarama süresi">
+        <span class="muted">Tarama:</span>
+        <span id="pollDuration" class="mono">- s</span>
+      </div>
+      <button class="btn btn-ghost" id="btnPause" type="button" title="Otomatik güncellemeyi duraklat/devam ettir">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        <span id="btnPauseText">Duraklat</span>
+      </button>
+      <button class="btn btn-primary" id="btnRefresh" type="button" title="Şimdi SCADA'dan canlı veri çek">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+        <span>Yenile</span>
+      </button>
+      <a class="btn btn-ghost" href="/api/export/snapshot.csv" download title="Anlık 14 türbin tablosunu CSV indir">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>CSV</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- PRIMARY NAVIGATION TABS -->
+  <nav class="subnav" role="tablist" aria-label="SCADA Görünümleri">
+    <button class="nav-tab active" data-tab="overview" role="tab" aria-selected="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Genel Bakış &amp; Türbinler
+    </button>
+    <button class="nav-tab" data-tab="ais" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/><line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/></svg>
+      AIS &amp; Buzlanma Merkezi
+      <span class="tab-badge badge-danger" id="tabBadgeAis">0</span>
+    </button>
+    <button class="nav-tab" data-tab="derate" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg>
+      Derate &amp; Güç Kısıtları
+      <span class="tab-badge badge-warn" id="tabBadgeDerate">0</span>
+    </button>
+    <button class="nav-tab" data-tab="health" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      Alarmlar &amp; Sağlık
+      <span class="tab-badge badge-danger" id="tabBadgeAlarms">0</span>
+    </button>
+    <button class="nav-tab" data-tab="curve" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16c2-1 4-8 7-10s4-1 6-1"/></svg>
+      Canlı Güç Eğrisi (PC25)
+    </button>
+    <button class="nav-tab" data-tab="map" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+      Saha Haritası
+    </button>
+  </nav>
+
+  <main class="container">
+    <!-- 6 EXECUTIVE KPI CARDS (ALWAYS VISIBLE) -->
+    <section class="kpi-grid" aria-label="Santral Temel Göstergeleri">
+      <article class="kpi-card kpi-emerald">
+        <div class="kpi-head">
+          <span class="kpi-label">Anlık Üretim</span>
+          <span class="kpi-pill pill-emerald" id="kpiProdShare">-- %</span>
+        </div>
+        <div class="kpi-value mono"><span id="kpiActiveMw">--</span> <small>MW</small></div>
+        <div class="kpi-foot">
+          <span>Reaktif: <strong id="kpiReactive" class="mono">--</strong> Mvar</span>
+          <span>Kurulu: <strong class="mono">82,60 MW</strong></span>
+        </div>
+      </article>
+
+      <article class="kpi-card kpi-blue">
+        <div class="kpi-head">
+          <span class="kpi-label">Anlık Possible Power</span>
+          <span class="kpi-pill pill-blue" id="kpiPerfRatio">PR -- %</span>
+        </div>
+        <div class="kpi-value mono"><span id="kpiPossibleMw">--</span> <small>MW</small></div>
+        <div class="kpi-foot">
+          <span>Ort. Rüzgar: <strong id="kpiWind" class="mono">--</strong> m/s</span>
+          <span>ρ: <strong id="kpiRho" class="mono">--</strong> kg/m³</span>
+        </div>
+      </article>
+
+      <article class="kpi-card kpi-navy">
+        <div class="kpi-head">
+          <span class="kpi-label">Kapasite Faktörü</span>
+          <span class="kpi-pill pill-neutral" id="kpiAvail">Eriş.: --</span>
+        </div>
+        <div class="kpi-value mono"><span id="kpiCf">--</span> <small>%</small></div>
+        <div class="kpi-foot">
+          <span>Toplam: <strong id="kpiTotalMwh" class="mono">--</strong></span>
+          <span>Ort. T: <strong id="kpiTemp" class="mono">--</strong> °C</span>
+        </div>
+      </article>
+
+      <article class="kpi-card kpi-amber">
+        <div class="kpi-head">
+          <span class="kpi-label">Anlık Kayıp (Derate + Arıza)</span>
+          <span class="kpi-pill pill-amber" id="kpiDerateCnt">0 Kısıtlı</span>
+        </div>
+        <div class="kpi-value mono"><span id="kpiLossMw">--</span> <small>MW</small></div>
+        <div class="kpi-foot">
+          <span>Derate: <strong id="kpiDerateMw" class="mono">--</strong> MW</span>
+          <span>Arıza: <strong id="kpiFaultMw" class="mono">--</strong> MW</span>
+        </div>
+      </article>
+
+      <article class="kpi-card kpi-status">
+        <div class="kpi-head">
+          <span class="kpi-label">Türbin Durumları (14)</span>
+          <span class="kpi-pill pill-neutral" id="kpiOnline">14/14 Online</span>
+        </div>
+        <div class="status-bar-row">
+          <div class="stat-mini emerald"><strong id="cntProd">0</strong><span>Üretim</span></div>
+          <div class="stat-mini amber"><strong id="cntDerate">0</strong><span>Kısıtlı</span></div>
+          <div class="stat-mini red"><strong id="cntFault">0</strong><span>Arıza</span></div>
+          <div class="stat-mini slate"><strong id="cntIdle">0</strong><span>Bekl.</span></div>
+        </div>
+      </article>
+
+      <article class="kpi-card kpi-cyan">
+        <div class="kpi-head">
+          <span class="kpi-label">AIS Buz Önleme Durumu</span>
+          <span class="kpi-pill pill-cyan" id="kpiIceCnt">0 Buz</span>
+        </div>
+        <div class="kpi-value mono"><span id="kpiAisHeat">--</span> <small>kW</small></div>
+        <div class="kpi-foot">
+          <span>Isıtıyor: <strong id="cntAisHeat" class="mono">0</strong></span>
+          <span class="text-danger">Arıza: <strong id="cntAisErr" class="mono">0</strong></span>
+          <span class="text-muted">Off: <strong id="cntAisOff" class="mono">0</strong></span>
+        </div>
+      </article>
+    </section>
+
+    <!-- VIEW 1: OVERVIEW & 14-TURBINE INTERACTIVE GRID -->
+    <section class="tab-panel active" id="panel-overview">
+      <div class="section-bar">
+        <h2>14 Türbin Canlı Durum İzleme</h2>
+        <div class="filter-group" id="overviewFilters">
+          <button class="chip active" data-filter="ALL">Tümü (14)</button>
+          <button class="chip" data-filter="PRODUCING">Üretimde</button>
+          <button class="chip" data-filter="DERATED">Kısıtlı (Derate)</button>
+          <button class="chip" data-filter="FAULT">Arızalı</button>
+          <button class="chip" data-filter="AIS_ISSUE">AIS Arıza / Off</button>
+        </div>
+      </div>
+
+      <div class="turbine-grid" id="turbineGrid"></div>
+
+      <!-- LIVE ROLLING TREND CHART -->
+      <div class="panel-card mt-16">
+        <div class="panel-head">
+          <div>
+            <h3>Canlı Santral Üretim &amp; Possible Power Akışı (SQLite Stream)</h3>
+            <p class="panel-sub">Her taramada otomatik kaydedilir — Yeşil: Aktif Üretim (MW), Mavi Kesikli: Possible Power (MW), Turuncu: Derate Kaybı (MW)</p>
+          </div>
+          <div class="filter-group" id="historyRange">
+            <button class="chip active" data-min="60">Son 1 Saat</button>
+            <button class="chip" data-min="360">6 Saat</button>
+            <button class="chip" data-min="1440">24 Saat</button>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="trendCanvas" width="1200" height="240"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: AIS & ICING CENTER -->
+    <section class="tab-panel" id="panel-ais">
+      <div class="section-bar">
+        <h2>AIS &amp; Kanat Isıtma Merkezi (14 Türbin)</h2>
+        <div class="filter-group" id="aisFilters">
+          <button class="chip active" data-ais="ALL">Tümü</button>
+          <button class="chip" data-ais="HEATING">Isıtanlar</button>
+          <button class="chip" data-ais="ERROR">Arızalılar</button>
+          <button class="chip" data-ais="OFF">Kapalı (Off)</button>
+          <button class="chip" data-ais="ICE">Buz Algılananlar</button>
+        </div>
+      </div>
+      <div class="panel-card">
+        <div class="table-scroll">
+          <table class="data-table" id="aisTable">
+            <thead>
+              <tr>
+                <th>Türbin</th>
+                <th>AIS Durumu</th>
+                <th>Mod / Sistem</th>
+                <th class="num">Isıtma (kW)</th>
+                <th>3 Kanat Akım (I1 / I2 / I3 vs Ref ~60 A)</th>
+                <th class="num">Labkotec Buz (%)</th>
+                <th class="num">Sayaç (Nac/WTG s)</th>
+                <th class="num">Sıcaklık / Rüzgar</th>
+                <th>Aktif AIS Arıza Kodu</th>
+              </tr>
+            </thead>
+            <tbody id="aisTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: DERATE & CURTAILMENT -->
+    <section class="tab-panel" id="panel-derate">
+      <div class="section-bar">
+        <h2>Anlık Derate &amp; Güç Kısıtı Takibi</h2>
+        <span class="hint-text">Nominal tavan (<code>ANA350 = 5.920 kW</code>) ile aktif setpoint (<code>ANA114</code>), CWE şebeke kısıtı (<code>ANA359</code>) ve OLM termal limit (<code>ANA381</code>) karşılaştırması</span>
+      </div>
+      <div class="panel-card">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Türbin</th>
+                <th>Durum</th>
+                <th>Kısıt Kaynağı</th>
+                <th class="num">Nominal (kW)</th>
+                <th class="num">Aktif Limit (ANA114)</th>
+                <th class="num">CWE Limit (ANA359)</th>
+                <th class="num">OLM Limit (ANA381)</th>
+                <th class="num">Anlık Üretim (kW)</th>
+                <th class="num">Possible (kW)</th>
+                <th class="num">Tahmini Kısıt Kaybı</th>
+              </tr>
+            </thead>
+            <tbody id="derateTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: ALARMS & DRIVETRAIN HEALTH -->
+    <section class="tab-panel" id="panel-health">
+      <div class="two-col-wide">
+        <div class="panel-card">
+          <div class="panel-head">
+            <h3>Aktif Alarmlar &amp; Uyarılar (Resmi NC2 Sözlük Çözümlü)</h3>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Türbin</th>
+                  <th>Önem</th>
+                  <th>Kategori</th>
+                  <th>Kod</th>
+                  <th>Açıklama</th>
+                </tr>
+              </thead>
+              <tbody id="alarmTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <h3>Aktarma Organı Termal, Titreşim &amp; Yaw Hizalama</h3>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Türbin</th>
+                  <th class="num">Gen Sargı (°C)</th>
+                  <th class="num">GBX Yağ (°C)</th>
+                  <th class="num">Ana Rulman (°C)</th>
+                  <th class="num">Nasel (°C)</th>
+                  <th class="num">Vib SS / FA</th>
+                  <th class="num">Yaw Sapma (°)</th>
+                </tr>
+              </thead>
+              <tbody id="healthTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TEAMS ALARM MOTORU PANELİ -->
+      <div class="panel-card mt-16">
+        <div class="panel-head">
+          <div>
+            <h3>Teams Alarm Motoru (08:00–20:00 • 15 dk Arıza • &gt;%10 Possible Sapma • 60 dk Özet)</h3>
+            <p class="panel-sub" id="teamsStatusText">Durum yükleniyor...</p>
+          </div>
+          <div class="filter-group">
+            <button class="btn btn-ghost" id="btnTeamsToggle" type="button">Sustur / Aç</button>
+            <button class="btn btn-primary" id="btnTeamsSummary" type="button">Şimdi Özet Gönder</button>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Zaman</th>
+                <th>Kategori</th>
+                <th>Durum</th>
+                <th>Başlık / Detay</th>
+              </tr>
+            </thead>
+            <tbody id="teamsLogBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: LIVE POWER CURVE (PC25) -->
+    <section class="tab-panel" id="panel-curve">
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h3>Canlı Güç Eğrisi — 14 Türbin vs Resmi PC25 (N163/5.90 MW • 108mHH • 0,975 kg/m³)</h3>
+            <p class="panel-sub">Referans eğrinin &gt;%10 altında kalan arızasız türbinler 08:00–20:00 arası otomatik Teams uyarısı üretir</p>
+          </div>
+          <div class="legend-inline">
+            <span><i class="dot dot-emerald"></i>Üretimde</span>
+            <span><i class="dot dot-amber"></i>Kısıtlı (Derate)</span>
+            <span><i class="dot dot-red"></i>Arıza/Duruş</span>
+            <span><i class="dot dot-cyan"></i>AIS Isıtıyor</span>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="curveCanvas" width="1200" height="420"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: OFFLINE GPS SITE MAP -->
+    <section class="tab-panel" id="panel-map">
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h3>Pelit RES İnteraktif Saha Haritası (Gerçek GPS Koordinatları &amp; Rakım — %100 Offline)</h3>
+            <p class="panel-sub">Türbin noktalarına tıklayarak canlı detay panelini açabilirsiniz. Ok yönü canlı rüzgar yönünü, mavi halka AIS ısıtmasını gösterir.</p>
+          </div>
+          <div class="legend-inline">
+            <span><i class="dot dot-emerald"></i>Üretimde</span>
+            <span><i class="dot dot-amber"></i>Kısıtlı (Derate)</span>
+            <span><i class="dot dot-red"></i>Arıza</span>
+            <span><i class="dot dot-cyan"></i>AIS Isıtıyor</span>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <svg id="siteMapSvg" viewBox="0 0 1100 540" style="width:100%;height:auto;background:#09111f;border:1px solid #253656;border-radius:8px;"></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLIDE-OVER TURBINE INSPECTOR DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="turbineDrawer" aria-label="Türbin Detay Paneli">
+    <div class="drawer-header">
+      <div>
+        <h2 id="drawerTitle">WTG01</h2>
+        <div class="drawer-sub" id="drawerSub">01/94976 N163d</div>
+      </div>
+      <button class="btn-icon" id="drawerClose" type="button" aria-label="Paneli Kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <footer class="footer">
+    <span>Borusan EnBW Enerji — Pelit RES Canlı SCADA İzleme Platformu</span>
+    <span>%100 Salt Okunur (Read-Only) • Nordex Control SOAP API</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

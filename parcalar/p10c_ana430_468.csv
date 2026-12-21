@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA430,"PIT 1 Pitchangle expected (blade stuck)",°
+01WEA94976,ANA431,"PIT 2 Pitchangle expected (blade stuck)",°
+01WEA94976,ANA432,"PIT 3 Pitchangle expected (blade stuck)",°
+01WEA94976,ANA433,"PIT 1 difference between TSC expected / real pitching",°
+01WEA94976,ANA434,"PIT 2 difference between TSC expected / real pitching",°
+01WEA94976,ANA435,"PIT 3 difference between TSC expected / real pitching",°
+01WEA94976,ANA436,"PIT 1 BatMan accu min cell voltage",V
+01WEA94976,ANA437,"PIT 2 BatMan accu min cell voltage",V
+01WEA94976,ANA438,"PIT 3 BatMan accu min cell voltage",V
+01WEA94976,ANA439,"PIT 1 BatMan accu max cell voltage",V
+01WEA94976,ANA440,"PIT 2 BatMan accu max cell voltage",V
+01WEA94976,ANA441,"PIT 3 BatMan accu max cell voltage",V
+01WEA94976,ANA442,"PIT 1 BatMan accu average cell voltage",V
+01WEA94976,ANA443,"PIT 2 BatMan accu average cell voltage",V
+01WEA94976,ANA444,"PIT 3 BatMan accu average cell voltage",V
+01WEA94976,ANA445,"MCV Grid Voltage L1-L2",V
+01WEA94976,ANA446,"MCV Grid Voltage L2-L3",V
+01WEA94976,ANA447,"MCV Grid Voltage L3-L1",V
+01WEA94976,ANA448,"MCV Grid Current L1",A
+01WEA94976,ANA449,"MCV Grid Current L2",A
+01WEA94976,ANA450,"MCV Grid Current L3",A
+01WEA94976,ANA451,"MCV Rotor Voltage Line to Line",V
+01WEA94976,ANA452,"MCV Chopper Capacity",%
+01WEA94976,ANA453,"MCV Grid Frequency",Hz
+01WEA94976,ANA454,"AIS SIS Duration Heat Cycle Operation Mode AIS Auto",s
+01WEA94976,ANA455,"AIS SIS Countdown Operation State AIS Permanent O",s
+01WEA94976,ANA456,"DTR SIS Rotor Speed",rpm
+01WEA94976,ANA457,"AIS SIS Operation Mode (0:Auto 1:Off 2:On 3:Perman",Number
+01WEA94976,ANA458,"AIS SIS WT Operation Mode (1:Rotation 2:Idle 3: Still",Number
+01WEA94976,ANA459,"AIS SIS Heating Time in percent",%
+01WEA94976,ANA460,"YAW SIS Cable Twist",°
+01WEA94976,ANA461,"PIT SIS Pitch Angle Blade Encoder Avg.",°
+01WEA94976,ANA462,"MET SIS Wind Speed Max (primary backup) 3Min",m/s
+01WEA94976,ANA463,"MET SIS Wind Speed Max (primary backup) 10Min",m/s
+01WEA94976,ANA464,"DTR SIS Rotor Speed converted to Generator Speed",rpm
+01WEA94976,ANA465,"MET SIS Wind Speed Min (primary backup) 3Min",m/s
+01WEA94976,ANA466,"AIS SIS Countdown Operation State AIS On",s
+01WEA94976,ANA467,"AIS SIS Heating Duration In Operation Mode",s
+01WEA94976,ANA468,"AIS SIS Heating Pause In Operation Mode",s

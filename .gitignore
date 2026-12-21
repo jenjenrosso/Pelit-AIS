@@ -1,0 +1,20 @@
+# Secrets & local config (NEVER commit)
+.env
+*.env
+!.env.example
+Pelit_SCADA_Web/.env
+AIS Kontrol/.env
+
+# Runtime / generated databases, logs, temp
+*.db
+*.log
+__pycache__/
+*.py[cod]
+run_service.bat
+son_durum.json
+_preview/
+_preview_v2/
+Pelit_SCADA_Web/_preview/
+Pelit_SCADA_Web/_preview_v2/
+AIS Kontrol/ciktilar/
+scada_tam_analiz/_ais_ozet.html

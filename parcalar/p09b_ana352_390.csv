@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA352,"TSC Pitchangle MinReferenceVal (TSC)",°
+01WEA94976,ANA353,"TSC GridActivePower Max Met",kW
+01WEA94976,ANA354,"TSC GridActivePower Max ManControl",kW
+01WEA94976,ANA355,"TSC GridActPwrMax WTG-ProtectiveFunctions",kW
+01WEA94976,ANA356,"TSC GridActPwrMax WTG-OperatingFunctions",kW
+01WEA94976,ANA357,"TSC GridActPwrMax WTG GCM-GridError",kW
+01WEA94976,ANA358,"TSC GridActPwrMax GCM",kW
+01WEA94976,ANA359,"TSC GridActPwrMax CWE",kW
+01WEA94976,ANA360,"TSC GridActPwr Limit ID Cause",Number
+01WEA94976,ANA361,"TSC PitchAngle Limit ID Cause",Number
+01WEA94976,ANA362,"RBL bending moment blade 1 (Flapwise)",kNm
+01WEA94976,ANA363,"RBL bending moment blade 1 (Edgewise)",kNm
+01WEA94976,ANA364,"RBL bending moment blade 2 (Flapwise)",kNm
+01WEA94976,ANA365,"RBL bending moment blade 2 (Edgewise)",kNm
+01WEA94976,ANA366,"RBL bending moment blade 3 (Flapwise)",kNm
+01WEA94976,ANA367,"RBL bending moment blade 3 (Edgewise)",kNm
+01WEA94976,ANA368,"RBL Blade Sensor Error Codes",Number
+01WEA94976,ANA369,"RBL Blade Sensor Box OperationState",Number
+01WEA94976,ANA370,"GPR GCM-NX10 Voltage Asymmetry Percent",%
+01WEA94976,ANA371,"GPR GCM-NX9 freq-act. Power factor percent",%
+01WEA94976,ANA372,"QCTL GCM-NX11 StatCom Reactive Power Setpoint",kvar
+01WEA94976,ANA373,"RBL Blade Sensor Box Temperature",°C
+01WEA94976,ANA374,"CTRL rotor tilt moment",kNm
+01WEA94976,ANA375,"CTRL rotor yaw moment",kNm
+01WEA94976,ANA376,"CTRL rotor thrust force est",kN
+01WEA94976,ANA377,"CTRL WindSpeed (WindEstimator)",m/s
+01WEA94976,ANA378,"CTRL Test Signal 1",Number
+01WEA94976,ANA379,"CTRL Test Signal 2",Number
+01WEA94976,ANA380,"FCIF GridActivePower avail w/o CWE+GridFreq",kW
+01WEA94976,ANA381,"OLM GridActPwrMax OLM",kW
+01WEA94976,ANA382,"PLC PUC status",Number
+01WEA94976,ANA383,"YAW Grid voltage",V
+01WEA94976,ANA384,"YAW Active Power",kW
+01WEA94976,ANA385,"YAW System Program SP",Number
+01WEA94976,ANA386,"YAW System Program SP (FbYCV)",Number
+01WEA94976,ANA387,"YAW System Program State",Number
+01WEA94976,ANA388,"YAW Cable Twist SP",°
+01WEA94976,ANA389,"YAW CTRL Program Actual",Number
+01WEA94976,ANA390,"YAW Speed SP",°/s

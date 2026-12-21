@@ -1,0 +1,1000 @@
+﻿unit,id,name,si_unit
+01WEA94976,ANA012,VIB NacAccForeAft Ampl,cm/s^2
+01WEA94976,ANA014,VIB NacAccSideSide Fltr,cm/s^2
+01WEA94976,ANA024,DTR Rot Speed,rpm
+01WEA94976,ANA028,VIB NacAccForeAft Flrt FstTowEigFrrq,cm/s^2
+01WEA94976,ANA035,PIT 1 Conv Temp,°C
+01WEA94976,ANA042,PIT 2 Conv Temp,°C
+01WEA94976,ANA044,GBX OilPress Pmp,bar
+01WEA94976,ANA046,GEN WindingTemp 3,°C
+01WEA94976,ANA050,CCM Temp BotBox CtrlFld,°C
+01WEA94976,ANA051,Internal_ANA051,Number
+01WEA94976,ANA052,ROTB Temp,°C
+01WEA94976,ANA053,VIB NacAccSideSide 30s RMS,cm/s^2
+01WEA94976,ANA054,PIT 1 Statusword,Number
+01WEA94976,ANA055,PIT 2 Statusword,Number
+01WEA94976,ANA056,PIT 3 Statusword,Number
+01WEA94976,ANA057,PIT 1 Warnword,Number
+01WEA94976,ANA058,PIT 2 Warnword,Number
+01WEA94976,ANA059,PIT 3 Warnword,Number
+01WEA94976,ANA060,PIT 1 Pitchangle Blade Encoder,°
+01WEA94976,ANA062,PIT 1 Motor Temp Winding Side,°C
+01WEA94976,ANA063,PIT 2 Motor Temp Winding Side,°C
+01WEA94976,ANA064,PIT 3 Motor Temp Winding Side,°C
+01WEA94976,ANA065,PIT 2 Pitchangle Blade Encoder,°
+01WEA94976,ANA066,PIT 3 Pitchangle Blade Encoder,°
+01WEA94976,ANA067,MET AirPress Outside,hPa
+01WEA94976,ANA068,PIT 1 Pitchangle Motor Encoder,°
+01WEA94976,ANA069,PIT 2 Pitchangle Motor Encoder,°
+01WEA94976,ANA070,PIT 3 Pitchangle Motor Encoder,°
+01WEA94976,ANA071,VIB NacAccForeAft 30s RMS,cm/s^2
+01WEA94976,ANA072,PIT 1 Pitchangle Setpoint,°
+01WEA94976,ANA073,PIT 2 Pitchangle Setpoint,°
+01WEA94976,ANA074,PIT 3 Pitchangle Setpoint,°
+01WEA94976,ANA075,Internal_ANA075,Number
+01WEA94976,ANA076,SCA Analog Multiplex CH1,Number
+01WEA94976,ANA077,CTRL Pitchspeed Setpoint,°/s
+01WEA94976,ANA078,TSC Pitchangle MinReferenceVal w/o lim,°
+01WEA94976,ANA079,TSC Ctrl Pitchspeed Setpoint Max,°/s
+01WEA94976,ANA080,TSC Gen Speed Max ReferenceVal w/o lim,rpm
+01WEA94976,ANA081,CTRL WindSpeed (WindEstimator) Turbulence Intensity,%
+01WEA94976,ANA082,CTRL Gen RPM (Pitch),rpm
+01WEA94976,ANA083,CTRL Gen RPM (Torque),rpm
+01WEA94976,ANA084,CTRL Gen RPM Setpoint,rpm
+01WEA94976,ANA085,TSC WTG Operatingstate,Number
+01WEA94976,ANA086,SCA Analog Multiplex CH2,Number
+01WEA94976,ANA087,SCA Analog Multiplex CH3,Number
+01WEA94976,ANA088,SCA Analog Multiplex CH4,Number
+01WEA94976,ANA089,SCA Analog Multiplex CH5,Number
+01WEA94976,ANA090,SCA Analog Multiplex CH6,Number
+01WEA94976,ANA091,SCA Analog Multiplex CH7,Number
+01WEA94976,ANA092,GRD Voltage Asymmetry on Wind Turbine Level,Number
+01WEA94976,ANA093,CCM Temp Topbox PwrFld,°C
+01WEA94976,ANA094,GBX BearTemp 2(Rot),°C
+01WEA94976,ANA095,MCV CommChannel AnalogValue (P37.15),Number
+01WEA94976,ANA096,FCIF Grid Voltage Asymmetry on Windfarm Level,Number
+01WEA94976,ANA097,CTRL ActivePower avail w/o CWE,kW
+01WEA94976,ANA098,GRD Frequency WTG,Hz
+01WEA94976,ANA099,SCA Analog Multiplex CH8,Number
+01WEA94976,ANA100,EXT Nacelle AnaMux AO1,Number
+01WEA94976,ANA101,EXT Nacelle AnaMux AO2,Number
+01WEA94976,ANA102,EXT Nacelle AnaMux AO3,Number
+01WEA94976,ANA103,AIS PwMg Priority Factor,Number
+01WEA94976,ANA104,GEN MeanTemp for all 3Windings,°C
+01WEA94976,ANA105,MVL Relative Aging Coefficient,Number
+01WEA94976,ANA106,MCV Torque Setpoint,Nm
+01WEA94976,ANA107,TSC WTG Systemstatus,Number
+01WEA94976,ANA108,EXT Nacelle AI1,Number
+01WEA94976,ANA109,CTRL PitPID1,°/s
+01WEA94976,ANA110,CTRL PitPID11,°/s
+01WEA94976,ANA111,CTRL GenSpd Setpoint MCCtrl,rpm
+01WEA94976,ANA112,CTRL RotBldTipSpdRatio Est,Number
+01WEA94976,ANA113,FCIF GridFrequency CWE,Hz
+01WEA94976,ANA114,TSC GridActPwr MaxSetpoint,kW
+01WEA94976,ANA115,PIT CenterBox Temp,°C
+01WEA94976,ANA116,PIT 3 Conv Temp,°C
+01WEA94976,ANA117,PIT 1 Box Temp,°C
+01WEA94976,ANA118,PIT 2 Box Temp,°C
+01WEA94976,ANA119,PIT 3 Box Temp,°C
+01WEA94976,ANA120,PIT 1 Motor RPM,rpm
+01WEA94976,ANA121,PIT 2 Motor RPM,rpm
+01WEA94976,ANA122,PIT 3 Motor RPM,rpm
+01WEA94976,ANA123,PIT 1 DC Link Voltage,V
+01WEA94976,ANA124,PIT 2 DC Link Voltage,V
+01WEA94976,ANA125,PIT 3 DC Link Voltage,V
+01WEA94976,ANA126,PIT 1 Motor Current,A
+01WEA94976,ANA127,PIT 2 Motor Current,A
+01WEA94976,ANA128,PIT 3 Motor Current,A
+01WEA94976,ANA129,PIT 1 ControlWord,Hex
+01WEA94976,ANA130,PIT 2 ControlWord,Hex
+01WEA94976,ANA131,PIT 3 ControlWord,Hex
+01WEA94976,ANA132,PIT 1 Accu Voltage,V
+01WEA94976,ANA133,PIT 2 Accu Voltage,V
+01WEA94976,ANA134,PIT 3 Accu Voltage,V
+01WEA94976,ANA135,FCIF ActPwr limitCWE,kW
+01WEA94976,ANA136,MCV ActivePower Setpoint,kW
+01WEA94976,ANA137,FCIF Reactive Power Setpoint,kvar
+01WEA94976,ANA138,QCTL Phi Setpoint to Main Converter,°
+01WEA94976,ANA139,QCTL Reactive Power Setpoint to Main Converter,kvar
+01WEA94976,ANA140,QCTL CosPhi Setpoint to Main Converter,Number
+01WEA94976,ANA141,TSC CutIn duration,Number
+01WEA94976,ANA142,PIT 1 Accu temperature (PM2plus),°C
+01WEA94976,ANA143,PIT 2 Accu temperature (PM2plus),°C
+01WEA94976,ANA144,PIT 3 Accu temperature (PM2plus),°C
+01WEA94976,ANA145,PIT ALU pause counter,h
+01WEA94976,ANA146,THM GridActivePower avail w/o lim,kW
+01WEA94976,ANA147,PIT 1 BatMan accu sum cell voltages,V
+01WEA94976,ANA148,PIT 2 BatMan accu sum cell voltages,V
+01WEA94976,ANA149,PIT 3 BatMan accu sum cell voltages,V
+01WEA94976,ANA150,PIT 1 Error Code,Number
+01WEA94976,ANA151,PIT 2 Error Code,Number
+01WEA94976,ANA152,PIT 3 Error Code,Number
+01WEA94976,ANA153,Internal_ANA153,Number
+01WEA94976,ANA154,VIB BladeAngleTorsionNaturalFreq,m°
+01WEA94976,ANA155,VIB BladeMomentTorsionNaturalFreq,kNm
+01WEA94976,ANA156,PIT 1 Pitchspeed Setpoint,°/s
+01WEA94976,ANA157,PIT 2 Pitchspeed Setpoint,°/s
+01WEA94976,ANA158,PIT 3 Pitchspeed Setpoint,°/s
+01WEA94976,ANA159,PIT 1 Pitchspeed Motor Encoder,°/s
+01WEA94976,ANA160,PIT 2 Pitchspeed Motor Encoder,°/s
+01WEA94976,ANA161,PIT 3 Pitchspeed Motor Encoder,°/s
+01WEA94976,ANA162,PIT 1 Motor Torque,Nm
+01WEA94976,ANA163,PIT 2 Motor Torque,Nm
+01WEA94976,ANA164,PIT 3 Motor Torque,Nm
+01WEA94976,ANA165,PIT 1 DC Link Current,A
+01WEA94976,ANA166,PIT 2 DC Link Current,A
+01WEA94976,ANA167,PIT 3 DC Link Current,A
+01WEA94976,ANA168,PIT 1 PwrSupply Voltage,V
+01WEA94976,ANA169,PIT 2 PwrSupply Voltage,V
+01WEA94976,ANA170,PIT 3 PwrSupply Voltage,V
+01WEA94976,ANA171,PIT 1 PwrSupply Current,A
+01WEA94976,ANA172,PIT 2 PwrSupply Current,A
+01WEA94976,ANA173,PIT 3 PwrSupply Current,A
+01WEA94976,ANA174,PIT 1 Motor I2t,%
+01WEA94976,ANA175,PIT 2 Motor I2t,%
+01WEA94976,ANA176,PIT 3 Motor I2t,%
+01WEA94976,ANA177,PIT 1 Conv I2t,%
+01WEA94976,ANA178,PIT 2 Conv I2t,%
+01WEA94976,ANA179,PIT 3 Conv I2t,%
+01WEA94976,ANA180,PIT Pitch acc Setpoint,°/s²
+01WEA94976,ANA181,PIT Pitch dec Setpoint,°/s²
+01WEA94976,ANA182,PIT Time since Accu Test FT,s
+01WEA94976,ANA183,PIT I2t Sum,%
+01WEA94976,ANA184,PIT Accu Test state,Number
+01WEA94976,ANA185,PIT Temp Slipring Stator,°C
+01WEA94976,ANA186,Internal_ANA186,Number
+01WEA94976,ANA187,Internal_ANA187,Number
+01WEA94976,ANA188,QCTL QCTL Reactive power strategy target LSC,kvar
+01WEA94976,ANA189,QCTL Reactive power setpoint LSC,kvar
+01WEA94976,ANA190,Internal_ANA190,Number
+01WEA94976,ANA191,Internal_ANA191,Number
+01WEA94976,ANA192,PIT Time since Accu Test HT,s
+01WEA94976,ANA193,Internal_ANA193,Number
+01WEA94976,ANA194,LVL SIS OvervoltProt Test Remaining Time,minutes
+01WEA94976,ANA195,CTRL Test Signal 10,kNm
+01WEA94976,ANA196,CTRL Test Signal 09,kNm
+01WEA94976,ANA197,EXT Hub PT100 1,°C
+01WEA94976,ANA198,EXT Hub PT100 2,°C
+01WEA94976,ANA199,Internal_ANA199,Number
+01WEA94976,ANA200,YAW 1 StatusWord,Hex
+01WEA94976,ANA201,YAW 1 Speed Actual,rpm
+01WEA94976,ANA202,YAW 1 Torque Actual,Nm
+01WEA94976,ANA203,YAW 1 Motor Current Actual,A
+01WEA94976,ANA204,Internal_ANA204,Number
+01WEA94976,ANA205,YAW 1 Torque SP,Nm
+01WEA94976,ANA206,Internal_ANA206,Number
+01WEA94976,ANA207,CTRL Pitch Angle Attack,°
+01WEA94976,ANA208,YAW 1 Last Warning,Hex
+01WEA94976,ANA209,YAW 1 Last Fault,Hex
+01WEA94976,ANA210,YAW Motion Run Gear Interval Time Actual,Number
+01WEA94976,ANA211,YAW Motion Run Gear Distance CW Actual,°
+01WEA94976,ANA212,YAW Motion Run Gear Distance CCW Actual,°
+01WEA94976,ANA213,YAW 2 Speed Actual,rpm
+01WEA94976,ANA214,YAW 2 Torque Actual,Nm
+01WEA94976,ANA215,YAW 2 Motor Current Actual,A
+01WEA94976,ANA216,Internal_ANA216,Number
+01WEA94976,ANA217,YAW 2 Torque SP,Nm
+01WEA94976,ANA218,YAW 7 Torque Actual,Nm
+01WEA94976,ANA219,YAW 7 Torque SP,Nm
+01WEA94976,ANA220,YAW 7 Speed Actual,rpm
+01WEA94976,ANA221,YAW 7 Speed SP,rpm
+01WEA94976,ANA222,YAW 7 Motor Current Actual,A
+01WEA94976,ANA223,YAW 7 Motor Temp Actual,°C
+01WEA94976,ANA224,Internal_ANA224,Number
+01WEA94976,ANA225,YAW 3 Speed Actual,rpm
+01WEA94976,ANA226,YAW 3 Torque Actual,Nm
+01WEA94976,ANA227,YAW 3 Motor Current Actual,A
+01WEA94976,ANA228,Internal_ANA228,Number
+01WEA94976,ANA229,YAW 3 Torque SP,Nm
+01WEA94976,ANA230,YAW 8 Torque Actual,Nm
+01WEA94976,ANA231,YAW 8 Torque SP,Nm
+01WEA94976,ANA232,YAW 8 Speed Actual,rpm
+01WEA94976,ANA233,YAW 8 Speed SP,rpm
+01WEA94976,ANA234,YAW 8 Motor Current Actual,A
+01WEA94976,ANA235,YAW 8 Motor Temp Actual,°C
+01WEA94976,ANA236,Internal_ANA236,Number
+01WEA94976,ANA237,YAW 4 Speed Actual,rpm
+01WEA94976,ANA238,YAW 4 Torque Actual,Nm
+01WEA94976,ANA239,YAW 4 Motor Current Actual,A
+01WEA94976,ANA240,Internal_ANA240,Number
+01WEA94976,ANA241,YAW 4 Torque SP,Nm
+01WEA94976,ANA242,Internal_ANA242,Number
+01WEA94976,ANA243,Internal_ANA243,Number
+01WEA94976,ANA244,PIT 1 Position Stop Brake Closed,°
+01WEA94976,ANA245,PIT 2 Position Stop Brake Closed,°
+01WEA94976,ANA246,YAW Nacelle speed calculated from motor speed,°/s
+01WEA94976,ANA247,YAW Cable twist calculated from motor speed,°
+01WEA94976,ANA248,YAW 1 Control Word,Hex
+01WEA94976,ANA249,YAW 1 Speed SP,rpm
+01WEA94976,ANA250,PIT 3 Position Stop Brake Closed,°
+01WEA94976,ANA251,MCV LSC Current L123,A
+01WEA94976,ANA252,YAW ALU pause counter,h
+01WEA94976,ANA253,VIB NacAccSideSide Fltr ScndTowEigFrq,cm/s²
+01WEA94976,ANA254,VIB NacAccForeAft Fltr ScndTowEigFrq,cm/s²
+01WEA94976,ANA255,GBX CWTemp PheInlt,°C
+01WEA94976,ANA256,Internal_ANA256,Number
+01WEA94976,ANA257,YAW 2 Speed SP,rpm
+01WEA94976,ANA258,PIT 1 Ultrapac Estimator Resistor,Number
+01WEA94976,ANA259,PIT 2 Ultrapac Estimator Resistor,Number
+01WEA94976,ANA260,PIT 3 Ultrapac Estimator Resistor,Number
+01WEA94976,ANA261,YAW System Program Actual,Number
+01WEA94976,ANA262,YAW Intermediate circuit voltage,V
+01WEA94976,ANA263,MCV CWSupplyTemp,°C
+01WEA94976,ANA264,MCV DTD Torque Setpoint,Nm
+01WEA94976,ANA265,Internal_ANA265,Number
+01WEA94976,ANA266,Internal_ANA266,Number
+01WEA94976,ANA267,MCV Total Grid ActivePower L123,kW
+01WEA94976,ANA268,MCV Total Grid ReactivePower L123,kvar
+01WEA94976,ANA269,MCV IntermedCircuitVolt,V
+01WEA94976,ANA270,MCV RotorCurrent KLM,A
+01WEA94976,ANA271,MCV StatorCurrent UVW,A
+01WEA94976,ANA272,Internal_ANA272,Number
+01WEA94976,ANA273,MCV Total Grid ReactivePower LSC,kvar
+01WEA94976,ANA274,Internal_ANA274,Number
+01WEA94976,ANA275,MCV Current DTD Torque,Nm
+01WEA94976,ANA276,Internal_ANA276,Number
+01WEA94976,ANA277,MCV PN CommChannel Multiplexer 1 (P80.08),Number
+01WEA94976,ANA278,MCV PN CommChannel Multiplexer 2 (P80.09),Number
+01WEA94976,ANA279,MCV PN CommChannel Multiplexer 3 (P80.10),Number
+01WEA94976,ANA280,Internal_ANA280,Number
+01WEA94976,ANA281,QCTL inductive Reactive Power Reserve,kvar
+01WEA94976,ANA282,QCTL capacitive Reactive Power Reserve,kvar
+01WEA94976,ANA283,QCTL maximum inductive Reactive Power,kvar
+01WEA94976,ANA284,QCTL maximum capacitive Reactive Power,kvar
+01WEA94976,ANA285,MET Nacelle Ice Sensor Ice Level,%
+01WEA94976,ANA286,MET FrostPoint Temp. (or Humidity),°C
+01WEA94976,ANA287,MET Start wind,m/s
+01WEA94976,ANA288,MET TempCorrected Humidity,%
+01WEA94976,ANA289,PIT ALU pause counter race,h
+01WEA94976,ANA290,MET Windspeed normalized,m/s
+01WEA94976,ANA291,MET SIS Wind Speed (primary) 3Min,m/s
+01WEA94976,ANA292,MET SIS Wind Speed (backup) 3Min,m/s
+01WEA94976,ANA293,MET SIS Wind Speed (primary) 30Sek,m/s
+01WEA94976,ANA294,MET SIS Wind Speed (backup) 30Sek,m/s
+01WEA94976,ANA295,MET Wind Speed Time Since Error (28d),minutes
+01WEA94976,ANA296,MET Wind Speed Time Since Release Anemometer (36d),minutes
+01WEA94976,ANA297,MET SIS Wind Speed (WindEstimator) 3Min,m/s
+01WEA94976,ANA298,GEN ALU Gen bear pause counter,h
+01WEA94976,ANA299,ROT ALU Bear pause counter,h
+01WEA94976,ANA300,MVL TransfTemp (Coil L1 or Insulating Liquid),°C
+01WEA94976,ANA301,MVL TransfTemp Coil L2,°C
+01WEA94976,ANA302,MVL TransfTemp Coil L3,°C
+01WEA94976,ANA303,GRD WTG Grid Frequency MFR,Hz
+01WEA94976,ANA304,Internal_ANA304,Number
+01WEA94976,ANA305,Internal_ANA305,Number
+01WEA94976,ANA306,GEN Temp Slip Ring,°C
+01WEA94976,ANA307,CTRL Test Signal 3,Number
+01WEA94976,ANA308,CTRL Test Signal 4,Number
+01WEA94976,ANA309,CTRL Test Signal 5,Number
+01WEA94976,ANA310,CTRL Test Signal 6,Number
+01WEA94976,ANA311,CTRL Test Signal 7,Number
+01WEA94976,ANA312,CTRL Test Signal 8,Number
+01WEA94976,ANA313,TSC General Non Limiting Reasons,Number
+01WEA94976,ANA314,MVL Transformer Pressure,Number
+01WEA94976,ANA315,THM OscMon GenSpd Freq1 AmpI,rpm
+01WEA94976,ANA316,THM OscMon GenSpd Freq2 Ampl,rpm
+01WEA94976,ANA317,VIB absolute acceleration nacelle,cm/s²
+01WEA94976,ANA318,VIB Status word TWK acceleration sensor,Number
+01WEA94976,ANA319,CTRL Rotor Tilt Moment Notch Filtered,kNm
+01WEA94976,ANA320,CTRL EGLM Kurtosis PreCond,Number
+01WEA94976,ANA321,ROT Rotor Position,°
+01WEA94976,ANA322,Internal_ANA322,Number
+01WEA94976,ANA323,RBL Calibration Test Bending Mom. Diff,%
+01WEA94976,ANA324,TSC: time expected to CutIn,s
+01WEA94976,ANA325,Internal_ANA325,Number
+01WEA94976,ANA326,Internal_ANA326,Number
+01WEA94976,ANA327,Internal_ANA327,Number
+01WEA94976,ANA328,PIT 1 Accu current,A
+01WEA94976,ANA329,PIT 2 Accu current,A
+01WEA94976,ANA330,PIT 1 Pitchspeed Blade Encoder,°/s
+01WEA94976,ANA331,PIT 2 Pitchspeed Blade Encoder,°/s
+01WEA94976,ANA332,PIT 3 Pitchspeed Blade Encoder,°/s
+01WEA94976,ANA333,THM SIS PS1AI SAFE-AI Test Ch,Number
+01WEA94976,ANA334,THM SIS PS2AI SAFE-AI Test Ch,Number
+01WEA94976,ANA335,THM SIS PS1AO SAFE-AI Test Ch,Number
+01WEA94976,ANA336,THM SIS PS2AO SAFE-AI Test Ch,Number
+01WEA94976,ANA337,CTRL SIS SF20 IPC CounterValue,Number
+01WEA94976,ANA338,PLC SIS SPNS Diagnostic Parameter Register,Hex
+01WEA94976,ANA339,PLC SIS SPNS Diagnostic Parameter 2 Register,Hex
+01WEA94976,ANA340,CCM Temp YawBox/Fld,°C
+01WEA94976,ANA341,TSC Grid Active Power Maximum Local Limit,kW
+01WEA94976,ANA342,PIT 3 Accu current,A
+01WEA94976,ANA343,CCM Temp Hub,°C
+01WEA94976,ANA344,TSC Speed limitation ID Cause,Number
+01WEA94976,ANA345,TSC Gen Speed Max ReferenceVal,rpm
+01WEA94976,ANA346,TSC GridActPwr MaxReferenceVal Min,kW
+01WEA94976,ANA347,TSC Last Error FMID,Number
+01WEA94976,ANA348,TSC Powermode,Number
+01WEA94976,ANA349,CTRL Pitchangle MinSetpoint due to load reduction,°
+01WEA94976,ANA350,TSC GridActPwr MaxSetpoint w/o lim,kW
+01WEA94976,ANA351,TSC PitchAngle MinRefVal Due To AirDens H,°
+01WEA94976,ANA352,TSC Pitchangle MinReferenceVal (TSC),°
+01WEA94976,ANA353,TSC GridActivePower Max Met,kW
+01WEA94976,ANA354,TSC GridActivePower Max ManControl,kW
+01WEA94976,ANA355,TSC GridActPwrMax WTG-ProtectiveFunctions,kW
+01WEA94976,ANA356,TSC GridActPwrMax WTG-OperatingFunctions,kW
+01WEA94976,ANA357,TSC GridActPwrMax WTG GCM-GridError,kW
+01WEA94976,ANA358,TSC GridActPwrMax GCM,kW
+01WEA94976,ANA359,TSC GridActPwrMax CWE,kW
+01WEA94976,ANA360,TSC GridActPwr Limit ID Cause,Number
+01WEA94976,ANA361,TSC PitchAngle Limit ID Cause,Number
+01WEA94976,ANA362,RBL bending moment blade 1 (Flapwise),kNm
+01WEA94976,ANA363,RBL bending moment blade 1 (Edgewise),kNm
+01WEA94976,ANA364,RBL bending moment blade 2 (Flapwise),kNm
+01WEA94976,ANA365,RBL bending moment blade 2 (Edgewise),kNm
+01WEA94976,ANA366,RBL bending moment blade 3 (Flapwise),kNm
+01WEA94976,ANA367,RBL bending moment blade 3 (Edgewise),kNm
+01WEA94976,ANA368,RBL Blade Sensor Error Codes,Number
+01WEA94976,ANA369,RBL Blade Sensor Box OperationState,Number
+01WEA94976,ANA370,GPR GCM-NX10 Voltage Asymmetry Percent,%
+01WEA94976,ANA371,GPR GCM-NX9 freq-act. Power factor percent,%
+01WEA94976,ANA372,QCTL GCM-NX11 StatCom Reactive Power Setpoint,kvar
+01WEA94976,ANA373,RBL Blade Sensor Box Temperature,°C
+01WEA94976,ANA374,CTRL rotor tilt moment,kNm
+01WEA94976,ANA375,CTRL rotor yaw moment,kNm
+01WEA94976,ANA376,CTRL rotor thrust force est,kN
+01WEA94976,ANA377,CTRL WindSpeed (WindEstimator),m/s
+01WEA94976,ANA378,CTRL Test Signal 1,Number
+01WEA94976,ANA379,CTRL Test Signal 2,Number
+01WEA94976,ANA380,FCIF GridActivePower avail w/o CWE+GridFreq,kW
+01WEA94976,ANA381,OLM GridActPwrMax OLM,kW
+01WEA94976,ANA382,PLC PUC status,Number
+01WEA94976,ANA383,YAW Grid voltage,V
+01WEA94976,ANA384,YAW Active Power,kW
+01WEA94976,ANA385,YAW System Program SP,Number
+01WEA94976,ANA386,YAW System Program SP (FbYCV),Number
+01WEA94976,ANA387,YAW System Program State,Number
+01WEA94976,ANA388,YAW Cable Twist SP,°
+01WEA94976,ANA389,YAW CTRL Program Actual,Number
+01WEA94976,ANA390,YAW Speed SP,°/s
+01WEA94976,ANA391,YAW Speed Actual Enc,°/s
+01WEA94976,ANA392,YAW Acc SP,°/s²
+01WEA94976,ANA393,Internal_ANA393,Number
+01WEA94976,ANA394,Internal_ANA394,Number
+01WEA94976,ANA395,YAW Axis Release,Hex
+01WEA94976,ANA396,YAW Cable Twist stop position,°
+01WEA94976,ANA397,YAW Error State,Number
+01WEA94976,ANA398,YAW Warning Location,Hex
+01WEA94976,ANA399,YAW Error Location,Hex
+01WEA94976,ANA400,YAW Active Axes,Hex
+01WEA94976,ANA401,YAW MotBrk Feedback,Hex
+01WEA94976,ANA402,YAW Torque all axes,kNm
+01WEA94976,ANA403,YAW System Overload Factor,Number
+01WEA94976,ANA404,YAW Tension Torque all axes,Nm
+01WEA94976,ANA405,YAW Speed SP (FbYCV),°/s
+01WEA94976,ANA406,YAW 1 Motor Temp Actual,°C
+01WEA94976,ANA407,YAW 2 Motor Temp Actual,°C
+01WEA94976,ANA408,YAW 3 Speed SP,rpm
+01WEA94976,ANA409,YAW 3 Motor Temp Actual,°C
+01WEA94976,ANA410,YAW 4 Speed SP,rpm
+01WEA94976,ANA411,YAW 4 Motor Temp Actual,°C
+01WEA94976,ANA412,YAW 5 Torque Actual,Nm
+01WEA94976,ANA413,YAW 5 Torque SP,Nm
+01WEA94976,ANA414,YAW 5 Speed Actual,rpm
+01WEA94976,ANA415,YAW 5 Speed SP,rpm
+01WEA94976,ANA416,YAW 5 Motor Current Actual,A
+01WEA94976,ANA417,YAW 5 Motor Temp Actual,°C
+01WEA94976,ANA418,YAW 6 Torque Actual,Nm
+01WEA94976,ANA419,YAW 6 Torque SP,Nm
+01WEA94976,ANA420,YAW 6 Speed Actual,rpm
+01WEA94976,ANA421,YAW 6 Speed SP,rpm
+01WEA94976,ANA422,YAW 6 Motor Current Actual,A
+01WEA94976,ANA423,YAW 6 Motor Temp Actual,°C
+01WEA94976,ANA424,PIT 1 Ultrapac Estimator State of Charge,%
+01WEA94976,ANA425,PIT 2 Ultrapac Estimator State of Charge,%
+01WEA94976,ANA426,PIT 3 Ultrapac Estimator State of Charge,%
+01WEA94976,ANA427,PIT 1 Ultrapac Estimator State of Health,%
+01WEA94976,ANA428,PIT 2 Ultrapac Estimator State of Health,%
+01WEA94976,ANA429,PIT 3 Ultrapac Estimator State of Health,%
+01WEA94976,ANA430,PIT 1 Pitchangle expected (blade stuck),°
+01WEA94976,ANA431,PIT 2 Pitchangle expected (blade stuck),°
+01WEA94976,ANA432,PIT 3 Pitchangle expected (blade stuck),°
+01WEA94976,ANA433,PIT 1 difference between TSC expected / real pitching,°
+01WEA94976,ANA434,PIT 2 difference between TSC expected / real pitching,°
+01WEA94976,ANA435,PIT 3 difference between TSC expected / real pitching,°
+01WEA94976,ANA436,PIT 1 BatMan accu min cell voltage,V
+01WEA94976,ANA437,PIT 2 BatMan accu min cell voltage,V
+01WEA94976,ANA438,PIT 3 BatMan accu min cell voltage,V
+01WEA94976,ANA439,PIT 1 BatMan accu max cell voltage,V
+01WEA94976,ANA440,PIT 2 BatMan accu max cell voltage,V
+01WEA94976,ANA441,PIT 3 BatMan accu max cell voltage,V
+01WEA94976,ANA442,PIT 1 BatMan accu average cell voltage,V
+01WEA94976,ANA443,PIT 2 BatMan accu average cell voltage,V
+01WEA94976,ANA444,PIT 3 BatMan accu average cell voltage,V
+01WEA94976,ANA445,MCV Grid Voltage L1-L2,V
+01WEA94976,ANA446,MCV Grid Voltage L2-L3,V
+01WEA94976,ANA447,MCV Grid Voltage L3-L1,V
+01WEA94976,ANA448,MCV Grid Current L1,A
+01WEA94976,ANA449,MCV Grid Current L2,A
+01WEA94976,ANA450,MCV Grid Current L3,A
+01WEA94976,ANA451,MCV Rotor Voltage Line to Line,V
+01WEA94976,ANA452,MCV Chopper Capacity,%
+01WEA94976,ANA453,MCV Grid Frequency,Hz
+01WEA94976,ANA454,AIS SIS Duration Heat Cycle Operation Mode AIS Auto,s
+01WEA94976,ANA455,AIS SIS Countdown Operation State AIS Permanent O,s
+01WEA94976,ANA456,DTR SIS Rotor Speed,rpm
+01WEA94976,ANA457,AIS SIS Operation Mode (0:Auto 1:Off 2:On 3:Perman,Number
+01WEA94976,ANA458,AIS SIS WT Operation Mode (1:Rotation 2:Idle 3: Still,Number
+01WEA94976,ANA459,AIS SIS Heating Time in percent,%
+01WEA94976,ANA460,YAW SIS Cable Twist,°
+01WEA94976,ANA461,PIT SIS Pitch Angle Blade Encoder Avg.,°
+01WEA94976,ANA462,MET SIS Wind Speed Max (primary backup) 3Min,m/s
+01WEA94976,ANA463,MET SIS Wind Speed Max (primary backup) 10Min,m/s
+01WEA94976,ANA464,DTR SIS Rotor Speed converted to Generator Speed,rpm
+01WEA94976,ANA465,MET SIS Wind Speed Min (primary backup) 3Min,m/s
+01WEA94976,ANA466,AIS SIS Countdown Operation State AIS On,s
+01WEA94976,ANA467,AIS SIS Heating Duration In Operation Mode,s
+01WEA94976,ANA468,AIS SIS Heating Pause In Operation Mode,s
+01WEA94976,ANA469,AIS SIS Max Allowed Heating Duration Operation Mode,s
+01WEA94976,ANA470,AIS SIS Min Required Heating Pause,s
+01WEA94976,ANA471,PIT 1 Bearing CMS 1,mm
+01WEA94976,ANA472,PIT 1 Bearing CMS 2,mm
+01WEA94976,ANA473,PIT 2 Bearing CMS 1,mm
+01WEA94976,ANA474,PIT 2 Bearing CMS 2,mm
+01WEA94976,ANA475,PIT 3 Bearing CMS 1,mm
+01WEA94976,ANA476,PIT 3 Bearing CMS 2,mm
+01WEA94976,ANA477,AIS Heater Current Blade 1,A
+01WEA94976,ANA478,AIS Heater Current Blade 2,A
+01WEA94976,ANA479,AIS Heater Current Blade 3,A
+01WEA94976,ANA480,MET Air Temp Outside Ch2,Number
+01WEA94976,ANA481,CCO Nacelle CW Pressure,bar
+01WEA94976,ANA482,AIS Climate PowerBox Temperature,°C
+01WEA94976,ANA483,AIS defrost timer daily,s
+01WEA94976,ANA484,AIS defrost timer park,s
+01WEA94976,ANA485,AIS defrost timer manual,s
+01WEA94976,ANA486,AIS Heating Power,kW
+01WEA94976,ANA487,AIS Blade 1 reference current calculated,A
+01WEA94976,ANA488,AIS Blade 2 reference current calculated,A
+01WEA94976,ANA489,AIS Blade 3 reference current calculated,A
+01WEA94976,ANA490,AIS WTG operating mode,Number
+01WEA94976,ANA491,PIT 1 BatMan accu actual current setpoint,A
+01WEA94976,ANA492,PIT 2 BatMan accu actual current setpoint,A
+01WEA94976,ANA493,PIT 3 BatMan accu actual current setpoint,A
+01WEA94976,ANA494,PIT 1 BatMan accu max temp,°C
+01WEA94976,ANA495,PIT 2 BatMan accu max temp,°C
+01WEA94976,ANA496,PIT 3 BatMan accu max temp,°C
+01WEA94976,ANA497,PIT 1 BatMan accu actual state of charge,%
+01WEA94976,ANA498,PIT 2 BatMan accu actual state of charge,%
+01WEA94976,ANA499,PIT 3 BatMan accu actual state of charge,%
+01WEA94976,ANA500,DTR SIS BiSS Gateway And Sensor Diagnosis Codes,Number
+01WEA94976,ANA501,PIT 1 BatMan Fail Word 1,Hex
+01WEA94976,ANA502,PIT 2 BatMan Fail Word 1,Hex
+01WEA94976,ANA503,PIT 3 BatMan Fail Word 1,Hex
+01WEA94976,ANA504,PIT 1 BatMan Fail Word 2,Hex
+01WEA94976,ANA505,PIT 2 BatMan Fail Word 2,Hex
+01WEA94976,ANA506,PIT 3 BatMan Fail Word 2,Hex
+01WEA94976,ANA507,PIT 1 Motor D-Current,A
+01WEA94976,ANA508,PIT 2 Motor D-Current,A
+01WEA94976,ANA509,PIT 3 Motor D-Current,A
+01WEA94976,ANA510,PIT 1 Ultrapac Estimator Capacity,Number
+01WEA94976,ANA511,PIT 2 Ultrapac Estimator Capacity,Number
+01WEA94976,ANA512,PIT 3 Ultrapac Estimator Capacity,Number
+01WEA94976,ANA513,PIT 1 BatMan Control Word,Hex
+01WEA94976,ANA514,PIT 2 BatMan Control Word,Hex
+01WEA94976,ANA515,PIT 3 BatMan Control Word,Hex
+01WEA94976,ANA516,PIT Ready to Moving After Safety Run State,Number
+01WEA94976,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+01WEA94976,ANA518,FCIF AIS ice detection external ice load,g/m
+01WEA94976,ANA519,FCIF AIS ice detection external icing probability,%
+01WEA94976,ANA520,AIS ice detection CWE external timer,s
+01WEA94976,ANA521,AIS ice detection CWE internal timer,s
+01WEA94976,ANA522,AIS ice detection IDD RB timer,s
+01WEA94976,ANA523,AIS ice detection nacelle timer,s
+01WEA94976,ANA524,AIS ice detection WTG timer,s
+01WEA94976,ANA525,PIT 1 Statusword 1,Hex
+01WEA94976,ANA526,PIT 2 Statusword 1,Hex
+01WEA94976,ANA527,PIT 3 Statusword 1,Hex
+01WEA94976,ANA528,PIT 1 Statusword 2,Hex
+01WEA94976,ANA529,PIT 2 Statusword 2,Hex
+01WEA94976,ANA530,PIT 3 Statusword 2,Hex
+01WEA94976,ANA531,PIT 1 Statusword 3,Hex
+01WEA94976,ANA532,PIT 2 Statusword 3,Hex
+01WEA94976,ANA533,PIT 3 Statusword 3,Hex
+01WEA94976,ANA534,PIT 1 Statusword 4,Hex
+01WEA94976,ANA535,PIT 2 Statusword 4,Hex
+01WEA94976,ANA536,PIT 3 Statusword 4,Hex
+01WEA94976,ANA537,OLTC voltage reference value limit stationary max,%
+01WEA94976,ANA538,OLTC voltage reference value limit stationary min,%
+01WEA94976,ANA539,OLTC voltage reference value,%
+01WEA94976,ANA540,OLTC voltage controller switching stages command,Number
+01WEA94976,ANA541,OLTC system state,Number
+01WEA94976,ANA542,OLTC operation state,Number
+01WEA94976,ANA543,OLTC Current Tap Position,Number
+01WEA94976,ANA544,OLTC Tap Count,Number
+01WEA94976,ANA545,MVL TransfCoilTemp HotSpot,°C
+01WEA94976,ANA546,PIT 1 Warnword 1,Hex
+01WEA94976,ANA547,PIT 2 Warnword 1,Hex
+01WEA94976,ANA548,PIT 3 Warnword 1,Hex
+01WEA94976,ANA549,PIT 1 Warnword 2,Hex
+01WEA94976,ANA550,PIT 2 Warnword 2,Hex
+01WEA94976,ANA551,PIT 3 Warnword 2,Hex
+01WEA94976,ANA552,PIT 1 Error group,Hex
+01WEA94976,ANA553,PIT 2 Error group,Hex
+01WEA94976,ANA554,PIT 3 Error group,Hex
+01WEA94976,ANA555,PIT 1 Error location,Hex
+01WEA94976,ANA556,PIT 2 Error location,Hex
+01WEA94976,ANA557,PIT 3 Error location,Hex
+01WEA94976,ANA558,PIT 1 Error location detail,Hex
+01WEA94976,ANA559,PIT 2 Error location detail,Hex
+01WEA94976,ANA560,PIT 3 Error location detail,Hex
+01WEA94976,ANA561,PIT 1 Terminal mirror DO,Hex
+01WEA94976,ANA562,PIT 2 Terminal mirror DO,Hex
+01WEA94976,ANA563,PIT 3 Terminal mirror DO,Hex
+01WEA94976,ANA564,PIT 1 Terminal mirror DI,Hex
+01WEA94976,ANA565,PIT 2 Terminal mirror DI,Hex
+01WEA94976,ANA566,PIT 3 Terminal mirror DI,Hex
+01WEA94976,ANA567,OLM Rotor Current Maximum Instantaneous,A
+01WEA94976,ANA568,OLM Stator Current Maximum Instantaneous,A
+01WEA94976,ANA569,OLM Grid Current Maximum Permanent,A
+01WEA94976,ANA570,OLM Grid Current Maximum Instantaneous,A
+01WEA94976,ANA571,OLM Rotor Current Maximum Permanent,A
+01WEA94976,ANA572,OLM Stator Current Maximum Permanent,A
+01WEA94976,ANA573,OLM LSC Current Maximum Permanent,A
+01WEA94976,ANA574,OLM LSC Current Maximum Instantaneous,A
+01WEA94976,ANA575,OLM Current Limitation Cause,Number
+01WEA94976,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+01WEA94976,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+01WEA94976,ANA578,AIS PwMg Priority Group,Number
+01WEA94976,ANA579,AIS Heating Time in percent,%
+01WEA94976,ANA580,AIS Remaining Cooling Phase,s
+01WEA94976,ANA581,AIS system state,Number
+01WEA94976,ANA582,AIS operating state,Number
+01WEA94976,ANA583,Internal_ANA583,Number
+01WEA94976,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+01WEA94976,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+01WEA94976,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+01WEA94976,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+01WEA94976,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+01WEA94976,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+01WEA94976,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+01WEA94976,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+01WEA94976,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+01WEA94976,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+01WEA94976,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+01WEA94976,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+01WEA94976,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+01WEA94976,ANA597,RBL bending moment blade 1 (flapwise) gravity comp,kNm
+01WEA94976,ANA598,RBL bending moment blade 1 (edgewise) gravity comp,kNm
+01WEA94976,ANA599,RBL bending moment blade 2 (flapwise) gravity comp,kNm
+01WEA94976,ANA600,RBL bending moment blade 2 (edgewise) gravity comp,kNm
+01WEA94976,ANA601,RBL bending moment blade 3 (flapwise) gravity comp,kNm
+01WEA94976,ANA602,RBL bending moment blade 3 (edgewise) gravity comp,kNm
+01WEA94976,ANA603,RBL Bending Moment Blade X unequal Y Diff/Tol,Number
+01WEA94976,ANA604,RBL Blade 1 Bending Moment Flapwise Difference,Number
+01WEA94976,ANA605,RBL Blade 1 Bending Moment Edgewise Difference,Number
+01WEA94976,ANA606,RBL Blade 2 Bending Moment Flapwise Difference,Number
+01WEA94976,ANA607,RBL Blade 2 Bending Moment Edgewise Difference,Number
+01WEA94976,ANA608,RBL Blade 3 Bending Moment Flapwise Difference,Number
+01WEA94976,ANA609,RBL Blade 3 Bending Moment Edgewise Difference,Number
+01WEA94976,ANA610,DTR Rotor Acceleration,U/min/s
+01WEA94976,ANA611,DTR Generator Acceleration,U/min/s
+01WEA94976,ANA612,DTR Generator Position,°
+01WEA94976,ANA613,DTR Time Stamp,Number
+01WEA94976,ANA614,DTR Rotor Position Offset,°
+01WEA94976,ANA615,DTR Reference Point Calibration Distance Rotor Positio,°
+01WEA94976,ANA616,Internal_ANA616,Number
+01WEA94976,ANA617,PIT 1 Terminal Mirror TO,°C
+01WEA94976,ANA618,PIT 2 Terminal Mirror TO,°C
+01WEA94976,ANA619,PIT 3 Terminal Mirror TO,°C
+01WEA94976,ANA620,PIT 1 Commutation angle offset,°
+01WEA94976,ANA621,PIT 2 Commutation angle offset,°
+01WEA94976,ANA622,PIT 3 Commutation angle offset,°
+01WEA94976,ANA623,PIT 1 Motor Encoder calculated offset,Number
+01WEA94976,ANA624,PIT 2 Motor encoder calculated offset,Number
+01WEA94976,ANA625,PIT 3 Motor encoder calculated offset,Number
+01WEA94976,ANA626,PIT 1 Blade encoder offset,°
+01WEA94976,ANA627,PIT 2 Blade encoder offset,°
+01WEA94976,ANA628,PIT 3 Blade encoder offset,°
+01WEA94976,ANA629,PIT 1 Terminal mirror V0,V
+01WEA94976,ANA630,PIT 2 Terminal mirror V0,V
+01WEA94976,ANA631,PIT 3 Terminal mirror V0,V
+01WEA94976,ANA632,PIT 1 Terminal mirror V1,V
+01WEA94976,ANA633,PIT 2 Terminal mirror V1,V
+01WEA94976,ANA634,PIT 3 Terminal mirror V1,V
+01WEA94976,ANA635,PIT 1 Accu temperature (PitchOne),°C
+01WEA94976,ANA636,PIT 2 Accu temperature (PitchOne),°C
+01WEA94976,ANA637,PIT 3 Accu temperature (PitchOne),°C
+01WEA94976,ANA638,PIT 1 Terminal mirror T2,°C
+01WEA94976,ANA639,PIT 2 Terminal mirror T2,°C
+01WEA94976,ANA640,PIT 3 Terminal mirror T2,°C
+01WEA94976,ANA641,PIT 1 Terminal mirror T4,°C
+01WEA94976,ANA642,PIT 1 BremsChopper Integrator,%
+01WEA94976,ANA643,PIT 2 BremsChopper Integrator,%
+01WEA94976,ANA644,PIT 3 BremsChopper Integrator,%
+01WEA94976,ANA645,PIT 1 Tower damp state,Number
+01WEA94976,ANA646,PIT 2 Tower damp state,Number
+01WEA94976,ANA647,PIT 3 Tower damp state,Number
+01WEA94976,ANA648,PIT 1 SIS Accu temperature,°C
+01WEA94976,ANA649,PIT 2 SIS Accu temperature,°C
+01WEA94976,ANA650,PIT 3 SIS Accu temperature,°C
+01WEA94976,ANA651,MCV Switching Frequency LSC,Hz
+01WEA94976,ANA652,MCV Switching Frequency MSC,Hz
+01WEA94976,ANA653,MCV Temperature IGBT LSC,°C
+01WEA94976,ANA654,MCV Temperature IGBT MSC,°C
+01WEA94976,ANA655,MCV Total ReactivePower MSC,kvar
+01WEA94976,ANA656,MCV Total ActivePower MSC,kW
+01WEA94976,ANA657,MCV Available ActivePower Stator,kW
+01WEA94976,ANA658,Internal_ANA658,Number
+01WEA94976,ANA659,Internal_ANA659,Number
+01WEA94976,ANA660,OLM Maximum active power at reactive power prio,kW
+01WEA94976,ANA661,OLM Maximum continuous active power,kW
+01WEA94976,ANA662,OLM Maximum grid reactive power at reactive power prio,kvar
+01WEA94976,ANA663,OLM Minimum grid reactive power at reactive power p,kvar
+01WEA94976,ANA664,OLM Maximum grid reactive power at active power prio,kvar
+01WEA94976,ANA665,OLM Minimum grid reactive power at active power prio,kvar
+01WEA94976,ANA666,OLM Maximum grid active power at active power prio,kW
+01WEA94976,ANA667,OLM Grid active power at max. and prio of reactive po,kW
+01WEA94976,ANA668,OLM Grid active power at min. and prio of reactive pow,kW
+01WEA94976,ANA669,OLM Maximum active power without CWE limitations,kW
+01WEA94976,ANA670,LPR Lightning Monitoring System State,Number
+01WEA94976,ANA671,SCA Analog Multiplex CH9,Number
+01WEA94976,ANA672,SCA Analog Multiplex CH10,Number
+01WEA94976,ANA673,SCA Analog Multiplex CH11,Number
+01WEA94976,ANA674,SCA Analog Multiplex CH12,Number
+01WEA94976,ANA675,SCA Analog Multiplex CH13,Number
+01WEA94976,ANA676,SCA Analog Multiplex CH14,Number
+01WEA94976,ANA677,SCA Analog Multiplex CH15,Number
+01WEA94976,ANA678,SCA Analog Multiplex CH16,Number
+01WEA94976,ANA679,Internal_ANA679,Number
+01WEA94976,ANA680,CHW FibreOptic Transmit Power Centerbox,Number
+01WEA94976,ANA681,CHW FibreOptic Receive Power Topbox,Number
+01WEA94976,ANA682,CHW FibreOptic Transmit Power Topbox,Number
+01WEA94976,ANA683,CHW FibreOptic Receive Power Centerbox,Number
+01WEA94976,ANA684,CHW Network (Communication) SNMP (SFP-Module) C,mA
+01WEA94976,ANA685,CHW Network (Communication) SNMP (SFP-Module) C,mA
+01WEA94976,ANA686,CTRL Wind Speed Average (WindEstimator),m/s
+01WEA94976,ANA687,Internal_ANA687,Number
+01WEA94976,ANA688,CTRL Tilt Moment Low-pass Filtered,kNm
+01WEA94976,ANA689,CTRL Yaw Moment Low-pass Filtered,kNm
+01WEA94976,ANA690,THM OscMon PitSpdSetp Freq1 Ampl,°/s
+01WEA94976,ANA691,THM OscMon PitSpdSetp Freq2 Ampl,°/s
+01WEA94976,ANA692,THM DTDTrqAmplitude,Nm
+01WEA94976,ANA693,CTRL Pitch Speed Setpoint A,°/s
+01WEA94976,ANA694,CTRL MC Torque Setpoint VibDamp,Number
+01WEA94976,ANA695,CTRL MC Torque Setpoint PPM,Number
+01WEA94976,ANA696,CTRL Pitch Speed Setpoint B,°/s
+01WEA94976,ANA697,CTRL Pitch Speed Setpoint E,°/s
+01WEA94976,ANA698,CTRL Pitch Speed Gain Factor,Number
+01WEA94976,ANA699,CTRL FRT Pitch Speed Feed Forward,°/s
+01WEA94976,ANA700,PLC TOC-DLL 10ms DiagCode,Number
+01WEA94976,ANA701,PLC TOC-DLL 10ms DiagCode Add High,Number
+01WEA94976,ANA702,PLC TOC-DLL 10ms DiagCode Add Low,Number
+01WEA94976,ANA703,PLC TOC-DLL 10ms Execution-Time,Number
+01WEA94976,ANA704,PLC CPU Load Core 1,%
+01WEA94976,ANA705,PLC CPU Load Core 2,%
+01WEA94976,ANA706,PLC TOC-DLL 10ms Division by Zero,Number
+01WEA94976,ANA707,PLC TOC-DLL 40ms DiagCode,Number
+01WEA94976,ANA708,PLC TOC-DLL 40ms AddDiagCode High,Number
+01WEA94976,ANA709,PLC TOC-DLL 40ms AddDiagCode Low,Number
+01WEA94976,ANA710,PLC TOC-DLL 40ms Execution-Time,Number
+01WEA94976,ANA711,PLC Safety PLC CPU Load,%
+01WEA94976,ANA712,PLC TOC-DLL 82s DiagCode,Number
+01WEA94976,ANA713,PLC TOC-DLL 82s AddDiagCode High,Number
+01WEA94976,ANA714,PLC TOC-DLL 82s AddDiagCode Low,Number
+01WEA94976,ANA715,PLC TOC-DLL 82s Execution-Time,Number
+01WEA94976,ANA716,PLC Safety Cycle Time Actual,Number
+01WEA94976,ANA717,Internal_ANA717,Number
+01WEA94976,ANA718,Internal_ANA718,Number
+01WEA94976,ANA719,Internal_ANA719,Number
+01WEA94976,ANA720,CCO Vent Operation Mode,Number
+01WEA94976,ANA721,CCO Vent Counter Cold,Number
+01WEA94976,ANA722,CCO Vent Counter Hot,Number
+01WEA94976,ANA723,Internal_ANA723,Number
+01WEA94976,ANA724,Internal_ANA724,Number
+01WEA94976,ANA725,THM Diagnosis Temperature Measurement Failure Sign,Number
+01WEA94976,ANA726,Internal_ANA726,Number
+01WEA94976,ANA727,Internal_ANA727,Number
+01WEA94976,ANA728,THM 1P Rotor Imbalance Moment Cosine,Number
+01WEA94976,ANA729,THM 1P Rotor Imbalance Moment Sine,Number
+01WEA94976,ANA730,RBL OfSTempComp temperature measured,°C
+01WEA94976,ANA731,RBL OfSTempComp blade 1 sensor 1 offset measured,pm
+01WEA94976,ANA732,RBL OfSTempComp blade 1 sensor 2 offset measured,pm
+01WEA94976,ANA733,RBL OfSTempComp blade 1 sensor 3 offset measured,pm
+01WEA94976,ANA734,RBL OfSTempComp blade 1 sensor 4 offset measured,pm
+01WEA94976,ANA735,RBL OfSTempComp blade 2 sensor 1 offset measured,pm
+01WEA94976,ANA736,RBL OfSTempComp blade 2 sensor 2 offset measured,pm
+01WEA94976,ANA737,RBL OfSTempComp blade 2 sensor 3 offset measured,pm
+01WEA94976,ANA738,RBL OfSTempComp blade 2 sensor 4 offset measured,pm
+01WEA94976,ANA739,RBL OfSTempComp blade 3 sensor 1 offset measured,pm
+01WEA94976,ANA740,RBL OfSTempComp blade 3 sensor 2 offset measured,pm
+01WEA94976,ANA741,RBL OfSTempComp blade 3 sensor 3 offset measured,pm
+01WEA94976,ANA742,RBL OfSTempComp blade 3 sensor 4 offset measured,pm
+01WEA94976,ANA743,RBL OfSTempComp number of measurements,Number
+01WEA94976,ANA744,RBL OfSTempComp error code,Number
+01WEA94976,ANA745,THM 1P Yaw Motor Speed All Active Drive Amplitude,rpm
+01WEA94976,ANA746,THM 1P Yaw Motor Speed All Active Drive Phase,°
+01WEA94976,ANA747,THM 1P Yaw Motor Torque All Drive Amplitude,kNm
+01WEA94976,ANA748,THM 1P Yaw Motor Torque All Drive Phase,°
+01WEA94976,ANA749,THM 1P Yaw Nacelle Speed Amplitude,Number
+01WEA94976,ANA750,THM 1P Yaw Nacelle Speed Phase,°
+01WEA94976,ANA751,THM 1P NacAccForeAft Amplitude,cm/s^2
+01WEA94976,ANA752,THM 1P NacAccForeAft Phase,°
+01WEA94976,ANA753,THM 1P NacAccSideSide Amplitude,cm/s^2
+01WEA94976,ANA754,THM 1P NacAccSideSide Phase,°
+01WEA94976,ANA755,"TSC Pitchangle MinReferenceVal (TSC, Controller)",°
+01WEA94976,ANA756,TSC GridActPwr Limit ID Cause No Delay,Number
+01WEA94976,ANA757,VIB Rotor tilt moment 3p-amplitude,kNm
+01WEA94976,ANA758,VIB Rotor yaw moment 3p-amplitude,kNm
+01WEA94976,ANA759,VIB Nacelle acceleration lateral 3p-amplitude,cm/s^2
+01WEA94976,ANA760,VIB Bld1BndMomEDRt1stEFreq,kNm
+01WEA94976,ANA761,VIB Bld2BndMomEdRt1stEFreq,kNm
+01WEA94976,ANA762,VIB Bld3BndMomEdRt1stEFreq,kNm
+01WEA94976,ANA763,VIB Bld1BndMomEDRt2ndEFreq,kNm
+01WEA94976,ANA764,VIB Bld2BndMomEdRt2ndEFreq,kNm
+01WEA94976,ANA765,VIB Bld3BndMomEdRt2ndEFreq,kNm
+01WEA94976,ANA766,Internal_ANA766,Number
+01WEA94976,ANA767,PLC Time,Number
+01WEA94976,ANA768,PLC time msec,Number
+01WEA94976,BHA10CE011,GRD Voltage L1-L2,V
+01WEA94976,BHA10CE012,GRD Voltage L2-L3,V
+01WEA94976,BHA10CE013,GRD Voltage L3-L1,V
+01WEA94976,BHA10CE021,GRD Current L1,A
+01WEA94976,BHA10CE022,GRD Current L2,A
+01WEA94976,BHA10CE023,GRD Current L3,A
+01WEA94976,BHA10FE011,GRD ApparentPower,kVA
+01WEA94976,BHA10FE012,GRD ActivePower,kW
+01WEA94976,BHA10FE013,GRD ReactivePower,kvar
+01WEA94976,BHA10FE021,GRD PowerFactor,Number
+01WEA94976,BHA10FE022,VIB NacAccSideSide Ampl,cm/s^2
+01WEA94976,CFC20CT001,CCM Temp Topbox,°C
+01WEA94976,MDA10CS001,DTR Gen Speed,rpm
+01WEA94976,MDD10CT001,DTR RotBearTemp 1,°C
+01WEA94976,MDD20CT001,Internal_MDD20CT001,Number
+01WEA94976,MDK10CT001,GBX OilTemp Sump,°C
+01WEA94976,MDK10CT002,GBX BearTemp 1(Gen),°C
+01WEA94976,MDK11CP001,GBX OilPress GearInlt,bar
+01WEA94976,MDK11CT001,GBX OilTemp GearInlt,°C
+01WEA94976,MDK20CP001,ROTB BrakePressure,bar
+01WEA94976,MDK20DP001,CTRL Wind Speed Difference Low-pass Filtered,m/s
+01WEA94976,MDL10CG011,MET Wind Dir (primary),°
+01WEA94976,MDL10CG021,MET Wind Dir (backup),°
+01WEA94976,MDL10CS011,MET Wind Speed (primary),m/s
+01WEA94976,MDL10CS021,MET Wind Speed (backup),m/s
+01WEA94976,MDL10FG001,MET Wind Dir,°
+01WEA94976,MDL10FS001,MET Wind Speed,m/s
+01WEA94976,MDL20CG001,YAW Nacelle position actual,°
+01WEA94976,MDL20FG011,YAW Cable twist actual,°
+01WEA94976,MKA10CS001,MCV Gen RPM,rpm
+01WEA94976,MKA10CT001,GEN BearTemp (D-end),°C
+01WEA94976,MKA10CT002,GEN WindingTemp 1,°C
+01WEA94976,MKA20CT001,GEN BearTemp (N-end),°C
+01WEA94976,MKA20CT002,GEN WindingTemp 2,°C
+01WEA94976,MKF10CT001,CCO CWTemp GenOutlt,°C
+01WEA94976,MKF10CT002,CCO CWTemp GenInlt,°C
+01WEA94976,MXA10CP001,ROTB AccuR Press,bar
+01WEA94976,MXA10CT001,Internal_MXA10CT001,Number
+01WEA94976,UMC10CT001,CCM Temp Nacelle,°C
+01WEA94976,UMC10CY001,VIB NacAccSideSide,cm/s^2
+01WEA94976,UMC10CY002,VIB NacAcc ForeAft,cm/s^2
+01WEA94976,UZT10CT001,MET Air Temp Outside Ch1,°C
+02WEA94977,ANA012,VIB NacAccForeAft Ampl,cm/s^2
+02WEA94977,ANA014,VIB NacAccSideSide Fltr,cm/s^2
+02WEA94977,ANA024,DTR Rot Speed,rpm
+02WEA94977,ANA028,VIB NacAccForeAft Flrt FstTowEigFrrq,cm/s^2
+02WEA94977,ANA035,PIT 1 Conv Temp,°C
+02WEA94977,ANA042,PIT 2 Conv Temp,°C
+02WEA94977,ANA044,GBX OilPress Pmp,bar
+02WEA94977,ANA046,GEN WindingTemp 3,°C
+02WEA94977,ANA050,CCM Temp BotBox CtrlFld,°C
+02WEA94977,ANA051,Internal_ANA051,Number
+02WEA94977,ANA052,ROTB Temp,°C
+02WEA94977,ANA053,VIB NacAccSideSide 30s RMS,cm/s^2
+02WEA94977,ANA054,PIT 1 Statusword,Number
+02WEA94977,ANA055,PIT 2 Statusword,Number
+02WEA94977,ANA056,PIT 3 Statusword,Number
+02WEA94977,ANA057,PIT 1 Warnword,Number
+02WEA94977,ANA058,PIT 2 Warnword,Number
+02WEA94977,ANA059,PIT 3 Warnword,Number
+02WEA94977,ANA060,PIT 1 Pitchangle Blade Encoder,°
+02WEA94977,ANA062,PIT 1 Motor Temp Winding Side,°C
+02WEA94977,ANA063,PIT 2 Motor Temp Winding Side,°C
+02WEA94977,ANA064,PIT 3 Motor Temp Winding Side,°C
+02WEA94977,ANA065,PIT 2 Pitchangle Blade Encoder,°
+02WEA94977,ANA066,PIT 3 Pitchangle Blade Encoder,°
+02WEA94977,ANA067,MET AirPress Outside,hPa
+02WEA94977,ANA068,PIT 1 Pitchangle Motor Encoder,°
+02WEA94977,ANA069,PIT 2 Pitchangle Motor Encoder,°
+02WEA94977,ANA070,PIT 3 Pitchangle Motor Encoder,°
+02WEA94977,ANA071,VIB NacAccForeAft 30s RMS,cm/s^2
+02WEA94977,ANA072,PIT 1 Pitchangle Setpoint,°
+02WEA94977,ANA073,PIT 2 Pitchangle Setpoint,°
+02WEA94977,ANA074,PIT 3 Pitchangle Setpoint,°
+02WEA94977,ANA075,Internal_ANA075,Number
+02WEA94977,ANA076,SCA Analog Multiplex CH1,Number
+02WEA94977,ANA077,CTRL Pitchspeed Setpoint,°/s
+02WEA94977,ANA078,TSC Pitchangle MinReferenceVal w/o lim,°
+02WEA94977,ANA079,TSC Ctrl Pitchspeed Setpoint Max,°/s
+02WEA94977,ANA080,TSC Gen Speed Max ReferenceVal w/o lim,rpm
+02WEA94977,ANA081,CTRL WindSpeed (WindEstimator) Turbulence Intensity,%
+02WEA94977,ANA082,CTRL Gen RPM (Pitch),rpm
+02WEA94977,ANA083,CTRL Gen RPM (Torque),rpm
+02WEA94977,ANA084,CTRL Gen RPM Setpoint,rpm
+02WEA94977,ANA085,TSC WTG Operatingstate,Number
+02WEA94977,ANA086,SCA Analog Multiplex CH2,Number
+02WEA94977,ANA087,SCA Analog Multiplex CH3,Number
+02WEA94977,ANA088,SCA Analog Multiplex CH4,Number
+02WEA94977,ANA089,SCA Analog Multiplex CH5,Number
+02WEA94977,ANA090,SCA Analog Multiplex CH6,Number
+02WEA94977,ANA091,SCA Analog Multiplex CH7,Number
+02WEA94977,ANA092,GRD Voltage Asymmetry on Wind Turbine Level,Number
+02WEA94977,ANA093,CCM Temp Topbox PwrFld,°C
+02WEA94977,ANA094,GBX BearTemp 2(Rot),°C
+02WEA94977,ANA095,MCV CommChannel AnalogValue (P37.15),Number
+02WEA94977,ANA096,FCIF Grid Voltage Asymmetry on Windfarm Level,Number
+02WEA94977,ANA097,CTRL ActivePower avail w/o CWE,kW
+02WEA94977,ANA098,GRD Frequency WTG,Hz
+02WEA94977,ANA099,SCA Analog Multiplex CH8,Number
+02WEA94977,ANA100,EXT Nacelle AnaMux AO1,Number
+02WEA94977,ANA101,EXT Nacelle AnaMux AO2,Number
+02WEA94977,ANA102,EXT Nacelle AnaMux AO3,Number
+02WEA94977,ANA103,AIS PwMg Priority Factor,Number
+02WEA94977,ANA104,GEN MeanTemp for all 3Windings,°C
+02WEA94977,ANA105,MVL Relative Aging Coefficient,Number
+02WEA94977,ANA106,MCV Torque Setpoint,Nm
+02WEA94977,ANA107,TSC WTG Systemstatus,Number
+02WEA94977,ANA108,EXT Nacelle AI1,Number
+02WEA94977,ANA109,CTRL PitPID1,°/s
+02WEA94977,ANA110,CTRL PitPID11,°/s
+02WEA94977,ANA111,CTRL GenSpd Setpoint MCCtrl,rpm
+02WEA94977,ANA112,CTRL RotBldTipSpdRatio Est,Number
+02WEA94977,ANA113,FCIF GridFrequency CWE,Hz
+02WEA94977,ANA114,TSC GridActPwr MaxSetpoint,kW
+02WEA94977,ANA115,PIT CenterBox Temp,°C
+02WEA94977,ANA116,PIT 3 Conv Temp,°C
+02WEA94977,ANA117,PIT 1 Box Temp,°C
+02WEA94977,ANA118,PIT 2 Box Temp,°C
+02WEA94977,ANA119,PIT 3 Box Temp,°C
+02WEA94977,ANA120,PIT 1 Motor RPM,rpm
+02WEA94977,ANA121,PIT 2 Motor RPM,rpm
+02WEA94977,ANA122,PIT 3 Motor RPM,rpm
+02WEA94977,ANA123,PIT 1 DC Link Voltage,V
+02WEA94977,ANA124,PIT 2 DC Link Voltage,V
+02WEA94977,ANA125,PIT 3 DC Link Voltage,V
+02WEA94977,ANA126,PIT 1 Motor Current,A
+02WEA94977,ANA127,PIT 2 Motor Current,A
+02WEA94977,ANA128,PIT 3 Motor Current,A
+02WEA94977,ANA129,PIT 1 ControlWord,Hex
+02WEA94977,ANA130,PIT 2 ControlWord,Hex
+02WEA94977,ANA131,PIT 3 ControlWord,Hex
+02WEA94977,ANA132,PIT 1 Accu Voltage,V
+02WEA94977,ANA133,PIT 2 Accu Voltage,V
+02WEA94977,ANA134,PIT 3 Accu Voltage,V
+02WEA94977,ANA135,FCIF ActPwr limitCWE,kW
+02WEA94977,ANA136,MCV ActivePower Setpoint,kW
+02WEA94977,ANA137,FCIF Reactive Power Setpoint,kvar
+02WEA94977,ANA138,QCTL Phi Setpoint to Main Converter,°
+02WEA94977,ANA139,QCTL Reactive Power Setpoint to Main Converter,kvar
+02WEA94977,ANA140,QCTL CosPhi Setpoint to Main Converter,Number
+02WEA94977,ANA141,TSC CutIn duration,Number
+02WEA94977,ANA142,PIT 1 Accu temperature (PM2plus),°C
+02WEA94977,ANA143,PIT 2 Accu temperature (PM2plus),°C
+02WEA94977,ANA144,PIT 3 Accu temperature (PM2plus),°C
+02WEA94977,ANA145,PIT ALU pause counter,h
+02WEA94977,ANA146,THM GridActivePower avail w/o lim,kW
+02WEA94977,ANA147,PIT 1 BatMan accu sum cell voltages,V
+02WEA94977,ANA148,PIT 2 BatMan accu sum cell voltages,V
+02WEA94977,ANA149,PIT 3 BatMan accu sum cell voltages,V
+02WEA94977,ANA150,PIT 1 Error Code,Number
+02WEA94977,ANA151,PIT 2 Error Code,Number
+02WEA94977,ANA152,PIT 3 Error Code,Number
+02WEA94977,ANA153,Internal_ANA153,Number
+02WEA94977,ANA154,VIB BladeAngleTorsionNaturalFreq,m°
+02WEA94977,ANA155,VIB BladeMomentTorsionNaturalFreq,kNm
+02WEA94977,ANA156,PIT 1 Pitchspeed Setpoint,°/s
+02WEA94977,ANA157,PIT 2 Pitchspeed Setpoint,°/s
+02WEA94977,ANA158,PIT 3 Pitchspeed Setpoint,°/s
+02WEA94977,ANA159,PIT 1 Pitchspeed Motor Encoder,°/s
+02WEA94977,ANA160,PIT 2 Pitchspeed Motor Encoder,°/s
+02WEA94977,ANA161,PIT 3 Pitchspeed Motor Encoder,°/s
+02WEA94977,ANA162,PIT 1 Motor Torque,Nm
+02WEA94977,ANA163,PIT 2 Motor Torque,Nm
+02WEA94977,ANA164,PIT 3 Motor Torque,Nm
+02WEA94977,ANA165,PIT 1 DC Link Current,A
+02WEA94977,ANA166,PIT 2 DC Link Current,A
+02WEA94977,ANA167,PIT 3 DC Link Current,A
+02WEA94977,ANA168,PIT 1 PwrSupply Voltage,V
+02WEA94977,ANA169,PIT 2 PwrSupply Voltage,V
+02WEA94977,ANA170,PIT 3 PwrSupply Voltage,V
+02WEA94977,ANA171,PIT 1 PwrSupply Current,A
+02WEA94977,ANA172,PIT 2 PwrSupply Current,A
+02WEA94977,ANA173,PIT 3 PwrSupply Current,A
+02WEA94977,ANA174,PIT 1 Motor I2t,%
+02WEA94977,ANA175,PIT 2 Motor I2t,%
+02WEA94977,ANA176,PIT 3 Motor I2t,%
+02WEA94977,ANA177,PIT 1 Conv I2t,%
+02WEA94977,ANA178,PIT 2 Conv I2t,%
+02WEA94977,ANA179,PIT 3 Conv I2t,%
+02WEA94977,ANA180,PIT Pitch acc Setpoint,°/s²
+02WEA94977,ANA181,PIT Pitch dec Setpoint,°/s²
+02WEA94977,ANA182,PIT Time since Accu Test FT,s
+02WEA94977,ANA183,PIT I2t Sum,%
+02WEA94977,ANA184,PIT Accu Test state,Number
+02WEA94977,ANA185,PIT Temp Slipring Stator,°C
+02WEA94977,ANA186,Internal_ANA186,Number
+02WEA94977,ANA187,Internal_ANA187,Number
+02WEA94977,ANA188,QCTL QCTL Reactive power strategy target LSC,kvar
+02WEA94977,ANA189,QCTL Reactive power setpoint LSC,kvar
+02WEA94977,ANA190,Internal_ANA190,Number
+02WEA94977,ANA191,Internal_ANA191,Number
+02WEA94977,ANA192,PIT Time since Accu Test HT,s
+02WEA94977,ANA193,Internal_ANA193,Number
+02WEA94977,ANA194,LVL SIS OvervoltProt Test Remaining Time,minutes
+02WEA94977,ANA195,CTRL Test Signal 10,kNm
+02WEA94977,ANA196,CTRL Test Signal 09,kNm
+02WEA94977,ANA197,EXT Hub PT100 1,°C
+02WEA94977,ANA198,EXT Hub PT100 2,°C
+02WEA94977,ANA199,Internal_ANA199,Number
+02WEA94977,ANA200,YAW 1 StatusWord,Hex
+02WEA94977,ANA201,YAW 1 Speed Actual,rpm
+02WEA94977,ANA202,YAW 1 Torque Actual,Nm
+02WEA94977,ANA203,YAW 1 Motor Current Actual,A
+02WEA94977,ANA204,Internal_ANA204,Number
+02WEA94977,ANA205,YAW 1 Torque SP,Nm
+02WEA94977,ANA206,Internal_ANA206,Number
+02WEA94977,ANA207,CTRL Pitch Angle Attack,°
+02WEA94977,ANA208,YAW 1 Last Warning,Hex
+02WEA94977,ANA209,YAW 1 Last Fault,Hex
+02WEA94977,ANA210,YAW Motion Run Gear Interval Time Actual,Number
+02WEA94977,ANA211,YAW Motion Run Gear Distance CW Actual,°
+02WEA94977,ANA212,YAW Motion Run Gear Distance CCW Actual,°
+02WEA94977,ANA213,YAW 2 Speed Actual,rpm
+02WEA94977,ANA214,YAW 2 Torque Actual,Nm
+02WEA94977,ANA215,YAW 2 Motor Current Actual,A
+02WEA94977,ANA216,Internal_ANA216,Number
+02WEA94977,ANA217,YAW 2 Torque SP,Nm
+02WEA94977,ANA218,YAW 7 Torque Actual,Nm
+02WEA94977,ANA219,YAW 7 Torque SP,Nm
+02WEA94977,ANA220,YAW 7 Speed Actual,rpm
+02WEA94977,ANA221,YAW 7 Speed SP,rpm
+02WEA94977,ANA222,YAW 7 Motor Current Actual,A
+02WEA94977,ANA223,YAW 7 Motor Temp Actual,°C
+02WEA94977,ANA224,Internal_ANA224,Number
+02WEA94977,ANA225,YAW 3 Speed Actual,rpm
+02WEA94977,ANA226,YAW 3 Torque Actual,Nm
+02WEA94977,ANA227,YAW 3 Motor Current Actual,A
+02WEA94977,ANA228,Internal_ANA228,Number
+02WEA94977,ANA229,YAW 3 Torque SP,Nm
+02WEA94977,ANA230,YAW 8 Torque Actual,Nm
+02WEA94977,ANA231,YAW 8 Torque SP,Nm
+02WEA94977,BHA10CE011,GRD Voltage L1-L2,V
+02WEA94977,BHA10CE012,GRD Voltage L2-L3,V
+02WEA94977,BHA10CE013,GRD Voltage L3-L1,V
+02WEA94977,BHA10CE021,GRD Current L1,A
+02WEA94977,BHA10CE022,GRD Current L2,A
+02WEA94977,BHA10CE023,GRD Current L3,A
+02WEA94977,BHA10FE011,GRD ApparentPower,kVA
+02WEA94977,BHA10FE012,GRD ActivePower,kW
+02WEA94977,BHA10FE013,GRD ReactivePower,kvar
+02WEA94977,BHA10FE021,GRD PowerFactor,Number
+02WEA94977,BHA10FE022,VIB NacAccSideSide Ampl,cm/s^2
+02WEA94977,CFC20CT001,CCM Temp Topbox,°C
+02WEA94977,MDA10CS001,DTR Gen Speed,rpm
+02WEA94977,MDD10CT001,DTR RotBearTemp 1,°C
+02WEA94977,MDD20CT001,Internal_MDD20CT001,Number
+02WEA94977,MDK10CT001,GBX OilTemp Sump,°C
+02WEA94977,MDK10CT002,GBX BearTemp 1(Gen),°C
+02WEA94977,MDK11CP001,GBX OilPress GearInlt,bar
+02WEA94977,MDK11CT002,GBX OilTemp GearInlt,°C
+02WEA94977,MDK20CP001,ROTB BrakePressure,bar
+02WEA94977,MDK20DP001,CTRL Wind Speed Difference Low-pass Filtered,m/s
+02WEA94977,MDL10CG011,MET Wind Dir (primary),°
+02WEA94977,MDL10CG021,MET Wind Dir (backup),°
+02WEA94977,MDL10CS011,MET Wind Speed (primary),m/s
+02WEA94977,MDL10CS021,MET Wind Speed (backup),m/s
+02WEA94977,MDL10FG001,MET Wind Dir,°
+02WEA94977,MDL10FS001,MET Wind Speed,m/s
+02WEA94977,MDL20CG001,YAW Nacelle position actual,°
+02WEA94977,MDL20FG011,YAW Cable twist actual,°
+02WEA94977,MKA10CS001,MCV Gen RPM,rpm
+02WEA94977,MKA10CT001,GEN BearTemp (D-end),°C
+02WEA94977,MKA10CT002,GEN WindingTemp 1,°C
+02WEA94977,MKA20CT001,GEN BearTemp (N-end),°C
+02WEA94977,MKA20CT002,GEN WindingTemp 2,°C
+02WEA94977,MKF10CT001,CCO CWTemp GenOutlt,°C
+02WEA94977,MKF10CT002,CCO CWTemp GenInlt,°C
+02WEA94977,MXA10CP001,ROTB AccuR Press,bar
+02WEA94977,MXA10CT001,Internal_MXA10CT001,Number
+02WEA94977,UMC10CT001,CCM Temp Nacelle,°C
+02WEA94977,UMC10CY001,VIB NacAccSideSide,cm/s^2
+02WEA94977,UMC10CY002,VIB NacAcc ForeAft,cm/s^2
+02WEA94977,UZT10CT001,MET Air Temp Outside Ch1,°C

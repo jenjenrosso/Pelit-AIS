@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA313,"TSC General Non Limiting Reasons",Number
+01WEA94976,ANA314,"MVL Transformer Pressure",Number
+01WEA94976,ANA315,"THM OscMon GenSpd Freq1 AmpI",rpm
+01WEA94976,ANA316,"THM OscMon GenSpd Freq2 Ampl",rpm
+01WEA94976,ANA317,"VIB absolute acceleration nacelle",cm/s²
+01WEA94976,ANA318,"VIB Status word TWK acceleration sensor",Number
+01WEA94976,ANA319,"CTRL Rotor Tilt Moment Notch Filtered",kNm
+01WEA94976,ANA320,"CTRL EGLM Kurtosis PreCond",Number
+01WEA94976,ANA321,"ROT Rotor Position",°
+01WEA94976,ANA322,"Internal_ANA322",Number
+01WEA94976,ANA323,"RBL Calibration Test Bending Mom. Diff",%
+01WEA94976,ANA324,"TSC: time expected to CutIn",s
+01WEA94976,ANA325,"Internal_ANA325",Number
+01WEA94976,ANA326,"Internal_ANA326",Number
+01WEA94976,ANA327,"Internal_ANA327",Number
+01WEA94976,ANA328,"PIT 1 Accu current",A
+01WEA94976,ANA329,"PIT 2 Accu current",A
+01WEA94976,ANA330,"PIT 1 Pitchspeed Blade Encoder",°/s
+01WEA94976,ANA331,"PIT 2 Pitchspeed Blade Encoder",°/s
+01WEA94976,ANA332,"PIT 3 Pitchspeed Blade Encoder",°/s
+01WEA94976,ANA333,"THM SIS PS1AI SAFE-AI Test Ch",Number
+01WEA94976,ANA334,"THM SIS PS2AI SAFE-AI Test Ch",Number
+01WEA94976,ANA335,"THM SIS PS1AO SAFE-AI Test Ch",Number
+01WEA94976,ANA336,"THM SIS PS2AO SAFE-AI Test Ch",Number
+01WEA94976,ANA337,"CTRL SIS SF20 IPC CounterValue",Number
+01WEA94976,ANA338,"PLC SIS SPNS Diagnostic Parameter Register",Hex
+01WEA94976,ANA339,"PLC SIS SPNS Diagnostic Parameter 2 Register",Hex
+01WEA94976,ANA340,"CCM Temp YawBox/Fld",°C
+01WEA94976,ANA341,"TSC Grid Active Power Maximum Local Limit",kW
+01WEA94976,ANA342,"PIT 3 Accu current",A
+01WEA94976,ANA343,"CCM Temp Hub",°C
+01WEA94976,ANA344,"TSC Speed limitation ID Cause",Number
+01WEA94976,ANA345,"TSC Gen Speed Max ReferenceVal",rpm
+01WEA94976,ANA346,"TSC GridActPwr MaxReferenceVal Min",kW
+01WEA94976,ANA347,"TSC Last Error FMID",Number
+01WEA94976,ANA348,"TSC Powermode",Number
+01WEA94976,ANA349,"CTRL Pitchangle MinSetpoint due to load reduction",°
+01WEA94976,ANA350,"TSC GridActPwr MaxSetpoint w/o lim",kW
+01WEA94976,ANA351,"TSC PitchAngle MinRefVal Due To AirDens H",°

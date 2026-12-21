@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA547,"PIT 2 Warnword 1",Hex
+01WEA94976,ANA548,"PIT 3 Warnword 1",Hex
+01WEA94976,ANA549,"PIT 1 Warnword 2",Hex
+01WEA94976,ANA550,"PIT 2 Warnword 2",Hex
+01WEA94976,ANA551,"PIT 3 Warnword 2",Hex
+01WEA94976,ANA552,"PIT 1 Error group",Hex
+01WEA94976,ANA553,"PIT 2 Error group",Hex
+01WEA94976,ANA554,"PIT 3 Error group",Hex
+01WEA94976,ANA555,"PIT 1 Error location",Hex
+01WEA94976,ANA556,"PIT 2 Error location",Hex
+01WEA94976,ANA557,"PIT 3 Error location",Hex
+01WEA94976,ANA558,"PIT 1 Error location detail",Hex
+01WEA94976,ANA559,"PIT 2 Error location detail",Hex
+01WEA94976,ANA560,"PIT 3 Error location detail",Hex
+01WEA94976,ANA561,"PIT 1 Terminal mirror DO",Hex
+01WEA94976,ANA562,"PIT 2 Terminal mirror DO",Hex
+01WEA94976,ANA563,"PIT 3 Terminal mirror DO",Hex
+01WEA94976,ANA564,"PIT 1 Terminal mirror DI",Hex
+01WEA94976,ANA565,"PIT 2 Terminal mirror DI",Hex
+01WEA94976,ANA566,"PIT 3 Terminal mirror DI",Hex
+01WEA94976,ANA567,"OLM Rotor Current Maximum Instantaneous",A
+01WEA94976,ANA568,"OLM Stator Current Maximum Instantaneous",A
+01WEA94976,ANA569,"OLM Grid Current Maximum Permanent",A
+01WEA94976,ANA570,"OLM Grid Current Maximum Instantaneous",A
+01WEA94976,ANA571,"OLM Rotor Current Maximum Permanent",A
+01WEA94976,ANA572,"OLM Stator Current Maximum Permanent",A
+01WEA94976,ANA573,"OLM LSC Current Maximum Permanent",A
+01WEA94976,ANA574,"OLM LSC Current Maximum Instantaneous",A
+01WEA94976,ANA575,"OLM Current Limitation Cause",Number
+01WEA94976,ANA576,"OLM Grid Voltage at Maximum Reactive Power",V
+01WEA94976,ANA577,"OLM Grid Voltage at Minimum Reactive Power",V
+01WEA94976,ANA578,"AIS PwMg Priority Group",Number
+01WEA94976,ANA579,"AIS Heating Time in percent",%
+01WEA94976,ANA580,"AIS Remaining Cooling Phase",s
+01WEA94976,ANA581,"AIS system state",Number
+01WEA94976,ANA582,"AIS operating state",Number
+01WEA94976,ANA583,"Internal_ANA583",Number
+01WEA94976,ANA584,"CTRL Wind Speed Direction Corrected Low-pass Filtered",m/s
+01WEA94976,ANA585,"RBL blade 1 sensor 1 wavelength without base offset",pm

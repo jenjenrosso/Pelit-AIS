@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA469,"AIS SIS Max Allowed Heating Duration Operation Mode",s
+01WEA94976,ANA470,"AIS SIS Min Required Heating Pause",s
+01WEA94976,ANA471,"PIT 1 Bearing CMS 1",mm
+01WEA94976,ANA472,"PIT 1 Bearing CMS 2",mm
+01WEA94976,ANA473,"PIT 2 Bearing CMS 1",mm
+01WEA94976,ANA474,"PIT 2 Bearing CMS 2",mm
+01WEA94976,ANA475,"PIT 3 Bearing CMS 1",mm
+01WEA94976,ANA476,"PIT 3 Bearing CMS 2",mm
+01WEA94976,ANA477,"AIS Heater Current Blade 1",A
+01WEA94976,ANA478,"AIS Heater Current Blade 2",A
+01WEA94976,ANA479,"AIS Heater Current Blade 3",A
+01WEA94976,ANA480,"MET Air Temp Outside Ch2",Number
+01WEA94976,ANA481,"CCO Nacelle CW Pressure",bar
+01WEA94976,ANA482,"AIS Climate PowerBox Temperature",°C
+01WEA94976,ANA483,"AIS defrost timer daily",s
+01WEA94976,ANA484,"AIS defrost timer park",s
+01WEA94976,ANA485,"AIS defrost timer manual",s
+01WEA94976,ANA486,"AIS Heating Power",kW
+01WEA94976,ANA487,"AIS Blade 1 reference current calculated",A
+01WEA94976,ANA488,"AIS Blade 2 reference current calculated",A
+01WEA94976,ANA489,"AIS Blade 3 reference current calculated",A
+01WEA94976,ANA490,"AIS WTG operating mode",Number
+01WEA94976,ANA491,"PIT 1 BatMan accu actual current setpoint",A
+01WEA94976,ANA492,"PIT 2 BatMan accu actual current setpoint",A
+01WEA94976,ANA493,"PIT 3 BatMan accu actual current setpoint",A
+01WEA94976,ANA494,"PIT 1 BatMan accu max temp",°C
+01WEA94976,ANA495,"PIT 2 BatMan accu max temp",°C
+01WEA94976,ANA496,"PIT 3 BatMan accu max temp",°C
+01WEA94976,ANA497,"PIT 1 BatMan accu actual state of charge",%
+01WEA94976,ANA498,"PIT 2 BatMan accu actual state of charge",%
+01WEA94976,ANA499,"PIT 3 BatMan accu actual state of charge",%
+01WEA94976,ANA500,"DTR SIS BiSS Gateway And Sensor Diagnosis Codes",Number
+01WEA94976,ANA501,"PIT 1 BatMan Fail Word 1",Hex
+01WEA94976,ANA502,"PIT 2 BatMan Fail Word 1",Hex
+01WEA94976,ANA503,"PIT 3 BatMan Fail Word 1",Hex
+01WEA94976,ANA504,"PIT 1 BatMan Fail Word 2",Hex
+01WEA94976,ANA505,"PIT 2 BatMan Fail Word 2",Hex
+01WEA94976,ANA506,"PIT 3 BatMan Fail Word 2",Hex
+01WEA94976,ANA507,"PIT 1 Motor D-Current",A

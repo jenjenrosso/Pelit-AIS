@@ -1,0 +1,432 @@
+{
+  "source_file": "BEE Wind Assets Information Form.xlsx_8072.xlsx",
+  "sheet": "PC25",
+  "reference_doc": "2014457EN_11_pdf_F008_276a_A13_EN_R11_Nordex_N163_5.X_VPC.pdf (108mHH)",
+  "ref_air_density": 0.975,
+  "curve": [
+    {
+      "wind_ms": 3.0,
+      "power_kw": 19.0,
+      "cp": 0.069,
+      "ct": 0.875
+    },
+    {
+      "wind_ms": 3.5,
+      "power_kw": 103.0,
+      "cp": 0.236,
+      "ct": 0.867
+    },
+    {
+      "wind_ms": 4.0,
+      "power_kw": 216.0,
+      "cp": 0.332,
+      "ct": 0.847
+    },
+    {
+      "wind_ms": 4.5,
+      "power_kw": 355.0,
+      "cp": 0.383,
+      "ct": 0.83
+    },
+    {
+      "wind_ms": 5.0,
+      "power_kw": 522.0,
+      "cp": 0.411,
+      "ct": 0.819
+    },
+    {
+      "wind_ms": 5.5,
+      "power_kw": 720.0,
+      "cp": 0.425,
+      "ct": 0.813
+    },
+    {
+      "wind_ms": 6.0,
+      "power_kw": 955.0,
+      "cp": 0.435,
+      "ct": 0.809
+    },
+    {
+      "wind_ms": 6.5,
+      "power_kw": 1232.0,
+      "cp": 0.441,
+      "ct": 0.807
+    },
+    {
+      "wind_ms": 7.0,
+      "power_kw": 1554.0,
+      "cp": 0.445,
+      "ct": 0.806
+    },
+    {
+      "wind_ms": 7.5,
+      "power_kw": 1925.0,
+      "cp": 0.449,
+      "ct": 0.797
+    },
+    {
+      "wind_ms": 8.0,
+      "power_kw": 2347.0,
+      "cp": 0.451,
+      "ct": 0.775
+    },
+    {
+      "wind_ms": 8.5,
+      "power_kw": 2798.0,
+      "cp": 0.448,
+      "ct": 0.745
+    },
+    {
+      "wind_ms": 9.0,
+      "power_kw": 3254.0,
+      "cp": 0.439,
+      "ct": 0.709
+    },
+    {
+      "wind_ms": 9.5,
+      "power_kw": 3699.0,
+      "cp": 0.424,
+      "ct": 0.671
+    },
+    {
+      "wind_ms": 10.0,
+      "power_kw": 4122.0,
+      "cp": 0.405,
+      "ct": 0.63
+    },
+    {
+      "wind_ms": 10.5,
+      "power_kw": 4520.0,
+      "cp": 0.384,
+      "ct": 0.587
+    },
+    {
+      "wind_ms": 11.0,
+      "power_kw": 4894.0,
+      "cp": 0.361,
+      "ct": 0.541
+    },
+    {
+      "wind_ms": 11.5,
+      "power_kw": 5209.0,
+      "cp": 0.337,
+      "ct": 0.495
+    },
+    {
+      "wind_ms": 12.0,
+      "power_kw": 5450.0,
+      "cp": 0.31,
+      "ct": 0.45
+    },
+    {
+      "wind_ms": 12.5,
+      "power_kw": 5631.0,
+      "cp": 0.283,
+      "ct": 0.409
+    },
+    {
+      "wind_ms": 13.0,
+      "power_kw": 5760.0,
+      "cp": 0.258,
+      "ct": 0.371
+    },
+    {
+      "wind_ms": 13.5,
+      "power_kw": 5845.0,
+      "cp": 0.234,
+      "ct": 0.337
+    },
+    {
+      "wind_ms": 14.0,
+      "power_kw": 5890.0,
+      "cp": 0.211,
+      "ct": 0.306
+    },
+    {
+      "wind_ms": 14.5,
+      "power_kw": 5900.0,
+      "cp": 0.19,
+      "ct": 0.278
+    },
+    {
+      "wind_ms": 15.0,
+      "power_kw": 5900.0,
+      "cp": 0.172,
+      "ct": 0.253
+    },
+    {
+      "wind_ms": 15.5,
+      "power_kw": 5900.0,
+      "cp": 0.156,
+      "ct": 0.23
+    },
+    {
+      "wind_ms": 16.0,
+      "power_kw": 5900.0,
+      "cp": 0.142,
+      "ct": 0.21
+    },
+    {
+      "wind_ms": 16.5,
+      "power_kw": 5900.0,
+      "cp": 0.129,
+      "ct": 0.191
+    },
+    {
+      "wind_ms": 17.0,
+      "power_kw": 5900.0,
+      "cp": 0.118,
+      "ct": 0.175
+    },
+    {
+      "wind_ms": 17.5,
+      "power_kw": 5900.0,
+      "cp": 0.108,
+      "ct": 0.161
+    },
+    {
+      "wind_ms": 18.0,
+      "power_kw": 5900.0,
+      "cp": 0.099,
+      "ct": 0.15
+    },
+    {
+      "wind_ms": 18.5,
+      "power_kw": 5900.0,
+      "cp": 0.092,
+      "ct": 0.14
+    },
+    {
+      "wind_ms": 19.0,
+      "power_kw": 5900.0,
+      "cp": 0.085,
+      "ct": 0.132
+    },
+    {
+      "wind_ms": 19.5,
+      "power_kw": 5853.0,
+      "cp": 0.078,
+      "ct": 0.125
+    },
+    {
+      "wind_ms": 20.0,
+      "power_kw": 5740.0,
+      "cp": 0.071,
+      "ct": 0.119
+    },
+    {
+      "wind_ms": 20.5,
+      "power_kw": 5597.0,
+      "cp": 0.064,
+      "ct": 0.109
+    },
+    {
+      "wind_ms": 21.0,
+      "power_kw": 5455.0,
+      "cp": 0.058,
+      "ct": 0.1
+    },
+    {
+      "wind_ms": 21.5,
+      "power_kw": 5307.0,
+      "cp": 0.052,
+      "ct": 0.091
+    },
+    {
+      "wind_ms": 22.0,
+      "power_kw": 5153.0,
+      "cp": 0.048,
+      "ct": 0.083
+    },
+    {
+      "wind_ms": 22.5,
+      "power_kw": 5005.0,
+      "cp": 0.043,
+      "ct": 0.076
+    },
+    {
+      "wind_ms": 23.0,
+      "power_kw": 4856.0,
+      "cp": 0.039,
+      "ct": 0.07
+    },
+    {
+      "wind_ms": 23.5,
+      "power_kw": 4708.0,
+      "cp": 0.036,
+      "ct": 0.063
+    },
+    {
+      "wind_ms": 24.0,
+      "power_kw": 4560.0,
+      "cp": 0.032,
+      "ct": 0.058
+    },
+    {
+      "wind_ms": 24.5,
+      "power_kw": 4418.0,
+      "cp": 0.03,
+      "ct": 0.054
+    },
+    {
+      "wind_ms": 25.0,
+      "power_kw": 4269.0,
+      "cp": 0.027,
+      "ct": 0.05
+    },
+    {
+      "wind_ms": 25.5,
+      "power_kw": 4121.0,
+      "cp": 0.024,
+      "ct": 0.046
+    },
+    {
+      "wind_ms": 26.0,
+      "power_kw": 3973.0,
+      "cp": 0.022,
+      "ct": 0.043
+    }
+  ],
+  "turbines": [
+    {
+      "name": "T01",
+      "serial": "94976",
+      "nominal_kw": 5900.0,
+      "lat": 38.845695,
+      "lon": 37.081406,
+      "altitude_m": 2160.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T02",
+      "serial": "94977",
+      "nominal_kw": 5900.0,
+      "lat": 38.849382,
+      "lon": 37.084775,
+      "altitude_m": 2170.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T03",
+      "serial": "94978",
+      "nominal_kw": 5900.0,
+      "lat": 38.851537,
+      "lon": 37.089269,
+      "altitude_m": 2180.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T04",
+      "serial": "94979",
+      "nominal_kw": 5900.0,
+      "lat": 38.85168,
+      "lon": 37.093067,
+      "altitude_m": 2200.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T05",
+      "serial": "94980",
+      "nominal_kw": 5900.0,
+      "lat": 38.851841,
+      "lon": 37.096889,
+      "altitude_m": 2200.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T06",
+      "serial": "94981",
+      "nominal_kw": 5900.0,
+      "lat": 38.855252,
+      "lon": 37.105464,
+      "altitude_m": 2235.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T07",
+      "serial": "94982",
+      "nominal_kw": 5900.0,
+      "lat": 38.854856,
+      "lon": 37.111074,
+      "altitude_m": 2265.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T08",
+      "serial": "94983",
+      "nominal_kw": 5900.0,
+      "lat": 38.854474,
+      "lon": 37.116443,
+      "altitude_m": 2280.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T09",
+      "serial": "94984",
+      "nominal_kw": 5900.0,
+      "lat": 38.858477,
+      "lon": 37.121074,
+      "altitude_m": 2250.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T10",
+      "serial": "94985",
+      "nominal_kw": 5900.0,
+      "lat": 38.868803,
+      "lon": 37.133423,
+      "altitude_m": 2250.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T11",
+      "serial": "94986",
+      "nominal_kw": 5900.0,
+      "lat": 38.870054,
+      "lon": 37.13724,
+      "altitude_m": 2240.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T12",
+      "serial": "94987",
+      "nominal_kw": 5900.0,
+      "lat": 38.872866,
+      "lon": 37.145799,
+      "altitude_m": 2275.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T13",
+      "serial": "94988",
+      "nominal_kw": 5900.0,
+      "lat": 38.878343,
+      "lon": 37.153081,
+      "altitude_m": 2315.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    },
+    {
+      "name": "T14",
+      "serial": "94989",
+      "nominal_kw": 5900.0,
+      "lat": 38.871478,
+      "lon": 37.14153,
+      "altitude_m": 2260.0,
+      "hub_height_m": 108.0,
+      "pc_sheet": "PC25"
+    }
+  ]
+}

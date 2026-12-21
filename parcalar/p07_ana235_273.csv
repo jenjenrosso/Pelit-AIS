@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA235,"YAW 8 Motor Temp Actual",°C
+01WEA94976,ANA236,"Internal_ANA236",Number
+01WEA94976,ANA237,"YAW 4 Speed Actual",rpm
+01WEA94976,ANA238,"YAW 4 Torque Actual",Nm
+01WEA94976,ANA239,"YAW 4 Motor Current Actual",A
+01WEA94976,ANA240,"Internal_ANA240",Number
+01WEA94976,ANA241,"YAW 4 Torque SP",Nm
+01WEA94976,ANA242,"Internal_ANA242",Number
+01WEA94976,ANA243,"Internal_ANA243",Number
+01WEA94976,ANA244,"PIT 1 Position Stop Brake Closed",°
+01WEA94976,ANA245,"PIT 2 Position Stop Brake Closed",°
+01WEA94976,ANA246,"YAW Nacelle speed calculated from motor speed",°/s
+01WEA94976,ANA247,"YAW Cable twist calculated from motor speed",°
+01WEA94976,ANA248,"YAW 1 Control Word",Hex
+01WEA94976,ANA249,"YAW 1 Speed SP",rpm
+01WEA94976,ANA250,"PIT 3 Position Stop Brake Closed",°
+01WEA94976,ANA251,"MCV LSC Current L123",A
+01WEA94976,ANA252,"YAW ALU pause counter",h
+01WEA94976,ANA253,"VIB NacAccSideSide Fltr ScndTowEigFrq",cm/s²
+01WEA94976,ANA254,"VIB NacAccForeAft Fltr ScndTowEigFrq",cm/s²
+01WEA94976,ANA255,"GBX CWTemp PheInlt",°C
+01WEA94976,ANA256,"Internal_ANA256",Number
+01WEA94976,ANA257,"YAW 2 Speed SP",rpm
+01WEA94976,ANA258,"PIT 1 Ultrapac Estimator Resistor",Number
+01WEA94976,ANA259,"PIT 2 Ultrapac Estimator Resistor",Number
+01WEA94976,ANA260,"PIT 3 Ultrapac Estimator Resistor",Number
+01WEA94976,ANA261,"YAW System Program Actual",Number
+01WEA94976,ANA262,"YAW Intermediate circuit voltage",V
+01WEA94976,ANA263,"MCV CWSupplyTemp",°C
+01WEA94976,ANA264,"MCV DTD Torque Setpoint",Nm
+01WEA94976,ANA265,"Internal_ANA265",Number
+01WEA94976,ANA266,"Internal_ANA266",Number
+01WEA94976,ANA267,"MCV Total Grid ActivePower L123",kW
+01WEA94976,ANA268,"MCV Total Grid ReactivePower L123",kvar
+01WEA94976,ANA269,"MCV IntermedCircuitVolt",V
+01WEA94976,ANA270,"MCV RotorCurrent KLM",A
+01WEA94976,ANA271,"MCV StatorCurrent UVW",A
+01WEA94976,ANA272,"Internal_ANA272",Number
+01WEA94976,ANA273,"MCV Total Grid ReactivePower LSC",kvar

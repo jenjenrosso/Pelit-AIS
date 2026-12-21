@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA664,"OLM Maximum grid reactive power at active power prio",kvar
+01WEA94976,ANA665,"OLM Minimum grid reactive power at active power prio",kvar
+01WEA94976,ANA666,"OLM Maximum grid active power at active power prio",kW
+01WEA94976,ANA667,"OLM Grid active power at max. and prio of reactive po",kW
+01WEA94976,ANA668,"OLM Grid active power at min. and prio of reactive pow",kW
+01WEA94976,ANA669,"OLM Maximum active power without CWE limitations",kW
+01WEA94976,ANA670,"LPR Lightning Monitoring System State",Number
+01WEA94976,ANA671,"SCA Analog Multiplex CH9",Number
+01WEA94976,ANA672,"SCA Analog Multiplex CH10",Number
+01WEA94976,ANA673,"SCA Analog Multiplex CH11",Number
+01WEA94976,ANA674,"SCA Analog Multiplex CH12",Number
+01WEA94976,ANA675,"SCA Analog Multiplex CH13",Number
+01WEA94976,ANA676,"SCA Analog Multiplex CH14",Number
+01WEA94976,ANA677,"SCA Analog Multiplex CH15",Number
+01WEA94976,ANA678,"SCA Analog Multiplex CH16",Number
+01WEA94976,ANA679,"Internal_ANA679",Number
+01WEA94976,ANA680,"CHW FibreOptic Transmit Power Centerbox",Number
+01WEA94976,ANA681,"CHW FibreOptic Receive Power Topbox",Number
+01WEA94976,ANA682,"CHW FibreOptic Transmit Power Topbox",Number
+01WEA94976,ANA683,"CHW FibreOptic Receive Power Centerbox",Number
+01WEA94976,ANA684,"CHW Network (Communication) SNMP (SFP-Module) C",mA
+01WEA94976,ANA685,"CHW Network (Communication) SNMP (SFP-Module) C",mA
+01WEA94976,ANA686,"CTRL Wind Speed Average (WindEstimator)",m/s
+01WEA94976,ANA687,"Internal_ANA687",Number
+01WEA94976,ANA688,"CTRL Tilt Moment Low-pass Filtered",kNm
+01WEA94976,ANA689,"CTRL Yaw Moment Low-pass Filtered",kNm
+01WEA94976,ANA690,"THM OscMon PitSpdSetp Freq1 Ampl",°/s
+01WEA94976,ANA691,"THM OscMon PitSpdSetp Freq2 Ampl",°/s
+01WEA94976,ANA692,"THM DTDTrqAmplitude",Nm
+01WEA94976,ANA693,"CTRL Pitch Speed Setpoint A",°/s
+01WEA94976,ANA694,"CTRL MC Torque Setpoint VibDamp",Number
+01WEA94976,ANA695,"CTRL MC Torque Setpoint PPM",Number
+01WEA94976,ANA696,"CTRL Pitch Speed Setpoint B",°/s
+01WEA94976,ANA697,"CTRL Pitch Speed Setpoint E",°/s
+01WEA94976,ANA698,"CTRL Pitch Speed Gain Factor",Number
+01WEA94976,ANA699,"CTRL FRT Pitch Speed Feed Forward",°/s
+01WEA94976,ANA700,"PLC TOC-DLL 10ms DiagCode",Number
+01WEA94976,ANA701,"PLC TOC-DLL 10ms DiagCode Add High",Number
+01WEA94976,ANA702,"PLC TOC-DLL 10ms DiagCode Add Low",Number

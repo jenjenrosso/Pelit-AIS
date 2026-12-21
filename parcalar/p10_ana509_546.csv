@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA508,"PIT 2 Motor D-Current",A
+01WEA94976,ANA509,"PIT 3 Motor D-Current",A
+01WEA94976,ANA510,"PIT 1 Ultrapac Estimator Capacity",Number
+01WEA94976,ANA511,"PIT 2 Ultrapac Estimator Capacity",Number
+01WEA94976,ANA512,"PIT 3 Ultrapac Estimator Capacity",Number
+01WEA94976,ANA513,"PIT 1 BatMan Control Word",Hex
+01WEA94976,ANA514,"PIT 2 BatMan Control Word",Hex
+01WEA94976,ANA515,"PIT 3 BatMan Control Word",Hex
+01WEA94976,ANA516,"PIT Ready to Moving After Safety Run State",Number
+01WEA94976,ANA517,"FCIF AIS ice detection external icing intensity",g/m/h
+01WEA94976,ANA518,"FCIF AIS ice detection external ice load",g/m
+01WEA94976,ANA519,"FCIF AIS ice detection external icing probability",%
+01WEA94976,ANA520,"AIS ice detection CWE external timer",s
+01WEA94976,ANA521,"AIS ice detection CWE internal timer",s
+01WEA94976,ANA522,"AIS ice detection IDD RB timer",s
+01WEA94976,ANA523,"AIS ice detection nacelle timer",s
+01WEA94976,ANA524,"AIS ice detection WTG timer",s
+01WEA94976,ANA525,"PIT 1 Statusword 1",Hex
+01WEA94976,ANA526,"PIT 2 Statusword 1",Hex
+01WEA94976,ANA527,"PIT 3 Statusword 1",Hex
+01WEA94976,ANA528,"PIT 1 Statusword 2",Hex
+01WEA94976,ANA529,"PIT 2 Statusword 2",Hex
+01WEA94976,ANA530,"PIT 3 Statusword 2",Hex
+01WEA94976,ANA531,"PIT 1 Statusword 3",Hex
+01WEA94976,ANA532,"PIT 2 Statusword 3",Hex
+01WEA94976,ANA533,"PIT 3 Statusword 3",Hex
+01WEA94976,ANA534,"PIT 1 Statusword 4",Hex
+01WEA94976,ANA535,"PIT 2 Statusword 4",Hex
+01WEA94976,ANA536,"PIT 3 Statusword 4",Hex
+01WEA94976,ANA537,"OLTC voltage reference value limit stationary max",%
+01WEA94976,ANA538,"OLTC voltage reference value limit stationary min",%
+01WEA94976,ANA539,"OLTC voltage reference value",%
+01WEA94976,ANA540,"OLTC voltage controller switching stages command",Number
+01WEA94976,ANA541,"OLTC system state",Number
+01WEA94976,ANA542,"OLTC operation state",Number
+01WEA94976,ANA543,"OLTC Current Tap Position",Number
+01WEA94976,ANA544,"OLTC Tap Count",Number
+01WEA94976,ANA545,"MVL TransfCoilTemp HotSpot",°C
+01WEA94976,ANA546,"PIT 1 Warnword 1",Hex

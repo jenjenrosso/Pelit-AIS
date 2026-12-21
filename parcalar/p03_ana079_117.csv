@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA079,"TSC Ctrl Pitchspeed Setpoint Max",°/s
+01WEA94976,ANA080,"TSC Gen Speed Max ReferenceVal w/o lim",rpm
+01WEA94976,ANA081,"CTRL WindSpeed (WindEstimator) Turbulence Intensity",%
+01WEA94976,ANA082,"CTRL Gen RPM (Pitch)",rpm
+01WEA94976,ANA083,"CTRL Gen RPM (Torque)",rpm
+01WEA94976,ANA084,"CTRL Gen RPM Setpoint",rpm
+01WEA94976,ANA085,"TSC WTG Operatingstate",Number
+01WEA94976,ANA086,"SCA Analog Multiplex CH2",Number
+01WEA94976,ANA087,"SCA Analog Multiplex CH3",Number
+01WEA94976,ANA088,"SCA Analog Multiplex CH4",Number
+01WEA94976,ANA089,"SCA Analog Multiplex CH5",Number
+01WEA94976,ANA090,"SCA Analog Multiplex CH6",Number
+01WEA94976,ANA091,"SCA Analog Multiplex CH7",Number
+01WEA94976,ANA092,"GRD Voltage Asymmetry on Wind Turbine Level",Number
+01WEA94976,ANA093,"CCM Temp Topbox PwrFld",°C
+01WEA94976,ANA094,"GBX BearTemp 2(Rot)",°C
+01WEA94976,ANA095,"MCV CommChannel AnalogValue (P37.15)",Number
+01WEA94976,ANA096,"FCIF Grid Voltage Asymmetry on Windfarm Level",Number
+01WEA94976,ANA097,"CTRL ActivePower avail w/o CWE",kW
+01WEA94976,ANA098,"GRD Frequency WTG",Hz
+01WEA94976,ANA099,"SCA Analog Multiplex CH8",Number
+01WEA94976,ANA100,"EXT Nacelle AnaMux AO1",Number
+01WEA94976,ANA101,"EXT Nacelle AnaMux AO2",Number
+01WEA94976,ANA102,"EXT Nacelle AnaMux AO3",Number
+01WEA94976,ANA103,"AIS PwMg Priority Factor",Number
+01WEA94976,ANA104,"GEN MeanTemp for all 3Windings",°C
+01WEA94976,ANA105,"MVL Relative Aging Coefficient",Number
+01WEA94976,ANA106,"MCV Torque Setpoint",Nm
+01WEA94976,ANA107,"TSC WTG Systemstatus",Number
+01WEA94976,ANA108,"EXT Nacelle AI1",Number
+01WEA94976,ANA109,"CTRL PitPID1",°/s
+01WEA94976,ANA110,"CTRL PitPID11",°/s
+01WEA94976,ANA111,"CTRL GenSpd Setpoint MCCtrl",rpm
+01WEA94976,ANA112,"CTRL RotBldTipSpdRatio Est",Number
+01WEA94976,ANA113,"FCIF GridFrequency CWE",Hz
+01WEA94976,ANA114,"TSC GridActPwr MaxSetpoint",kW
+01WEA94976,ANA115,"PIT CenterBox Temp",°C
+01WEA94976,ANA116,"PIT 3 Conv Temp",°C
+01WEA94976,ANA117,"PIT 1 Box Temp",°C

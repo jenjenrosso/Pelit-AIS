@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+02WEA94977,ANA052,"ROTB Temp",°C
+02WEA94977,ANA053,"VIB NacAccSideSide 30s RMS",cm/s^2
+02WEA94977,ANA054,"PIT 1 Statusword",Number
+02WEA94977,ANA055,"PIT 2 Statusword",Number
+02WEA94977,ANA056,"PIT 3 Statusword",Number
+02WEA94977,ANA057,"PIT 1 Warnword",Number
+02WEA94977,ANA058,"PIT 2 Warnword",Number
+02WEA94977,ANA059,"PIT 3 Warnword",Number
+02WEA94977,ANA060,"PIT 1 Pitchangle Blade Encoder",°
+02WEA94977,MDL20FG011,"YAW Cable twist actual",°
+02WEA94977,ANA062,"PIT 1 Motor Temp Winding Side",°C
+02WEA94977,ANA063,"PIT 2 Motor Temp Winding Side",°C
+02WEA94977,ANA064,"PIT 3 Motor Temp Winding Side",°C
+02WEA94977,ANA065,"PIT 2 Pitchangle Blade Encoder",°
+02WEA94977,ANA066,"PIT 3 Pitchangle Blade Encoder",°
+02WEA94977,ANA067,"MET AirPress Outside",hPa
+02WEA94977,ANA068,"PIT 1 Pitchangle Motor Encoder",°
+02WEA94977,ANA069,"PIT 2 Pitchangle Motor Encoder",°
+02WEA94977,ANA070,"PIT 3 Pitchangle Motor Encoder",°
+02WEA94977,ANA071,"VIB NacAccForeAft 30s RMS",cm/s^2
+02WEA94977,ANA072,"PIT 1 Pitchangle Setpoint",°
+02WEA94977,ANA073,"PIT 2 Pitchangle Setpoint",°
+02WEA94977,ANA074,"PIT 3 Pitchangle Setpoint",°
+02WEA94977,ANA075,"Internal_ANA075",Number
+02WEA94977,ANA076,"SCA Analog Multiplex CH1",Number
+02WEA94977,ANA077,"CTRL Pitchspeed Setpoint",°/s
+02WEA94977,ANA078,"TSC Pitchangle MinReferenceVal w/o lim",°
+02WEA94977,ANA079,"TSC Ctrl Pitchspeed Setpoint Max",°/s
+02WEA94977,ANA080,"TSC Gen Speed Max ReferenceVal w/o lim",rpm
+02WEA94977,ANA081,"CTRL WindSpeed (WindEstimator) Turbulence Intensity",%
+02WEA94977,ANA082,"CTRL Gen RPM (Pitch)",rpm
+02WEA94977,ANA083,"CTRL Gen RPM (Torque)",rpm
+02WEA94977,ANA084,"CTRL Gen RPM Setpoint",rpm
+02WEA94977,ANA085,"TSC WTG Operatingstate",Number
+02WEA94977,ANA086,"SCA Analog Multiplex CH2",Number
+02WEA94977,ANA087,"SCA Analog Multiplex CH3",Number
+02WEA94977,ANA088,"SCA Analog Multiplex CH4",Number
+02WEA94977,ANA089,"SCA Analog Multiplex CH5",Number
+02WEA94977,ANA090,"SCA Analog Multiplex CH6",Number

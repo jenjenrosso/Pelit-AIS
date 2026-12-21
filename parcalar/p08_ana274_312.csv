@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA274,"Internal_ANA274",Number
+01WEA94976,ANA275,"MCV Current DTD Torque",Nm
+01WEA94976,ANA276,"Internal_ANA276",Number
+01WEA94976,ANA277,"MCV PN CommChannel Multiplexer 1 (P80.08)",Number
+01WEA94976,ANA278,"MCV PN CommChannel Multiplexer 2 (P80.09)",Number
+01WEA94976,ANA279,"MCV PN CommChannel Multiplexer 3 (P80.10)",Number
+01WEA94976,ANA280,"Internal_ANA280",Number
+01WEA94976,ANA281,"QCTL inductive Reactive Power Reserve",kvar
+01WEA94976,ANA282,"QCTL capacitive Reactive Power Reserve",kvar
+01WEA94976,ANA283,"QCTL maximum inductive Reactive Power",kvar
+01WEA94976,ANA284,"QCTL maximum capacitive Reactive Power",kvar
+01WEA94976,ANA285,"MET Nacelle Ice Sensor Ice Level",%
+01WEA94976,ANA286,"MET FrostPoint Temp. (or Humidity)",°C
+01WEA94976,ANA287,"MET Start wind",m/s
+01WEA94976,ANA288,"MET TempCorrected Humidity",%
+01WEA94976,ANA289,"PIT ALU pause counter race",h
+01WEA94976,ANA290,"MET Windspeed normalized",m/s
+01WEA94976,ANA291,"MET SIS Wind Speed (primary) 3Min",m/s
+01WEA94976,ANA292,"MET SIS Wind Speed (backup) 3Min",m/s
+01WEA94976,ANA293,"MET SIS Wind Speed (primary) 30Sek",m/s
+01WEA94976,ANA294,"MET SIS Wind Speed (backup) 30Sek",m/s
+01WEA94976,ANA295,"MET Wind Speed Time Since Error (28d)",minutes
+01WEA94976,ANA296,"MET Wind Speed Time Since Release Anemometer (36d)",minutes
+01WEA94976,ANA297,"MET SIS Wind Speed (WindEstimator) 3Min",m/s
+01WEA94976,ANA298,"GEN ALU Gen bear pause counter",h
+01WEA94976,ANA299,"ROT ALU Bear pause counter",h
+01WEA94976,ANA300,"MVL TransfTemp (Coil L1 or Insulating Liquid)",°C
+01WEA94976,ANA301,"MVL TransfTemp Coil L2",°C
+01WEA94976,ANA302,"MVL TransfTemp Coil L3",°C
+01WEA94976,ANA303,"GRD WTG Grid Frequency MFR",Hz
+01WEA94976,ANA304,"Internal_ANA304",Number
+01WEA94976,ANA305,"Internal_ANA305",Number
+01WEA94976,ANA306,"GEN Temp Slip Ring",°C
+01WEA94976,ANA307,"CTRL Test Signal 3",Number
+01WEA94976,ANA308,"CTRL Test Signal 4",Number
+01WEA94976,ANA309,"CTRL Test Signal 5",Number
+01WEA94976,ANA310,"CTRL Test Signal 6",Number
+01WEA94976,ANA311,"CTRL Test Signal 7",Number
+01WEA94976,ANA312,"CTRL Test Signal 8",Number

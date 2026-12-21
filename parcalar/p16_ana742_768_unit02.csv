@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA742,"RBL OfSTempComp blade 3 sensor 4 offset measured",pm
+01WEA94976,ANA743,"RBL OfSTempComp number of measurements",Number
+01WEA94976,ANA744,"RBL OfSTempComp error code",Number
+01WEA94976,ANA745,"THM 1P Yaw Motor Speed All Active Drive Amplitude",rpm
+01WEA94976,ANA746,"THM 1P Yaw Motor Speed All Active Drive Phase",°
+01WEA94976,ANA747,"THM 1P Yaw Motor Torque All Drive Amplitude",kNm
+01WEA94976,ANA748,"THM 1P Yaw Motor Torque All Drive Phase",°
+01WEA94976,ANA749,"THM 1P Yaw Nacelle Speed Amplitude",Number
+01WEA94976,ANA750,"THM 1P Yaw Nacelle Speed Phase",°
+01WEA94976,ANA751,"THM 1P NacAccForeAft Amplitude",cm/s^2
+01WEA94976,ANA752,"THM 1P NacAccForeAft Phase",°
+01WEA94976,ANA753,"THM 1P NacAccSideSide Amplitude",cm/s^2
+01WEA94976,ANA754,"THM 1P NacAccSideSide Phase",°
+01WEA94976,ANA755,"TSC Pitchangle MinReferenceVal (TSC, Controller)",°
+01WEA94976,ANA756,"TSC GridActPwr Limit ID Cause No Delay",Number
+01WEA94976,ANA757,"VIB Rotor tilt moment 3p-amplitude",kNm
+01WEA94976,ANA758,"VIB Rotor yaw moment 3p-amplitude",kNm
+01WEA94976,ANA759,"VIB Nacelle acceleration lateral 3p-amplitude",cm/s^2
+01WEA94976,ANA760,"VIB Bld1BndMomEDRt1stEFreq",kNm
+01WEA94976,ANA761,"VIB Bld2BndMomEdRt1stEFreq",kNm
+01WEA94976,ANA762,"VIB Bld3BndMomEdRt1stEFreq",kNm
+01WEA94976,ANA763,"VIB Bld1BndMomEDRt2ndEFreq",kNm
+01WEA94976,ANA764,"VIB Bld2BndMomEdRt2ndEFreq",kNm
+01WEA94976,ANA765,"VIB Bld3BndMomEdRt2ndEFreq",kNm
+01WEA94976,ANA766,"Internal_ANA766",Number
+01WEA94976,ANA767,"PLC Time",Number
+01WEA94976,ANA768,"PLC time msec",Number
+02WEA94977,BHA10CE011,"GRD Voltage L1-L2",V
+02WEA94977,BHA10CE012,"GRD Voltage L2-L3",V
+02WEA94977,BHA10CE013,"GRD Voltage L3-L1",V
+02WEA94977,BHA10CE021,"GRD Current L1",A
+02WEA94977,BHA10CE022,"GRD Current L2",A
+02WEA94977,BHA10CE023,"GRD Current L3",A
+02WEA94977,BHA10FE011,"GRD ApparentPower",kVA
+02WEA94977,BHA10FE012,"GRD ActivePower",kW
+02WEA94977,BHA10FE013,"GRD ReactivePower",kvar
+02WEA94977,BHA10FE021,"GRD PowerFactor",Number
+02WEA94977,BHA10FE022,"VIB NacAccSideSide Ampl",cm/s^2
+02WEA94977,ANA012,"VIB NacAccForeAft Ampl",cm/s^2

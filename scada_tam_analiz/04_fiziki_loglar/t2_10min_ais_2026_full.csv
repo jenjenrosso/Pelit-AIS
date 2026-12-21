@@ -1,0 +1,1290 @@
+﻿"document.write(top.pagerStr(100, false))Page Size5<<>5>PageP01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+
+
+var module = getModule();
+var table = gui.createTable(""selectTable"");
+table.beginHeader(""selectHeader"");
+table.header(""show"", ""Show"", ""40"");
+if (module.showUnit()) {
+	table.header(""sourceUnit"", ""Unit"", ""90"");
+}
+table.header(""id"", ""Id"", ""90"");
+table.header(""name"", ""Name"", ""250"");
+table.header(""unit"", ""SI Unit"", ""90"");
+table.endHeader();
+
+var head = table.beginBody(""tableBody"", ""418"", 1, ""tableClickHandler"");
+var foot = table.endBody();
+
+module._head = head;
+module._foot = foot;
+
+group.groupEnd();
+group.groupBegin(null, true);
+
+
+document.write(""<br>"");
+
+var legend = gui.createLegend(""timeSelect"");
+legend.fields = 2;
+legend.header(""Select Date"", ""180"", ""100%"", ""100"");
+
+ShowIdNameSI Unit√ANA501PIT 1 BatMan Fail Word 1Hex√ANA502PIT 2 BatMan Fail Word 1Hex√ANA503PIT 3 BatMan Fail Word 1Hex√ANA504PIT 1 BatMan Fail Word 2Hex√ANA505PIT 2 BatMan Fail Word 2Hex√ANA506PIT 3 BatMan Fail Word 2Hex√ANA507PIT 1 Motor D-CurrentA√ANA508PIT 2 Motor D-CurrentA√ANA509PIT 3 Motor D-CurrentA√ANA510PIT 1 Ultracap Estimator CapacityNumber√ANA511PIT 2 Ultracap Estimator CapacityNumber√ANA512PIT 3 Ultracap Estimator CapacityNumber√ANA513PIT 1 BatMan Control WordHex√ANA514PIT 2 BatMan Control WordHex√ANA515PIT 3 BatMan Control WordHex√ANA516PIT Ready to Moving After Safety Run StateNumber√ANA517FCIF AIS ice detection external icing intensityg/m/h√ANA518FCIF AIS ice detection external ice loadg/m√ANA519FCIF AIS ice detection external icing probability%√ANA520AIS ice detection CWE external timers√ANA521AIS ice detection CWE internal timers√ANA522AIS ice detection IDD RB timers√ANA523AIS ice detection nacelle timers√ANA524AIS ice detection WTG timers√ANA525PIT 1 Statusword 1Hex√ANA526PIT 2 Statusword 1Hex√ANA527PIT 3 Statusword 1Hex√ANA528PIT 1 Statusword 2Hex√ANA529PIT 2 Statusword 2Hex√ANA530PIT 3 Statusword 2Hex√ANA531PIT 1 Statusword 3Hex√ANA532PIT 2 Statusword 3Hex√ANA533PIT 3 Statusword 3Hex√ANA534PIT 1 Statusword 4Hex√ANA535PIT 2 Statusword 4Hex√ANA536PIT 3 Statusword 4Hex√ANA537OLTC voltage reference value limit stationary max%√ANA538OLTC voltage reference value limit stationary min%√ANA539OLTC voltage reference value%√ANA540OLTC voltage controller switching stages commandNumber√ANA541OLTC system stateNumber√ANA542OLTC operation stateNumber√ANA543OLTC Current Tap PositionNumber√ANA544OLTC Tap CountNumber√ANA545MVL TransfCoilTemp HotSpotºC√ANA546PIT 1 Warnword 1Hex√ANA547PIT 2 Warnword 1Hex√ANA548PIT 3 Warnword 1Hex√ANA549PIT 1 Warnword 2Hex√ANA550PIT 2 Warnword 2Hex√ANA551PIT 3 Warnword 2Hex√ANA552PIT 1 Error groupHex√ANA553PIT 2 Error groupHex√ANA554PIT 3 Error groupHex√ANA555PIT 1 Error locationHex√ANA556PIT 2 Error locationHex√ANA557PIT 3 Error locationHex√ANA558PIT 1 Error location detailHex√ANA559PIT 2 Error location detailHex√ANA560PIT 3 Error location detailHex√ANA561PIT 1 Terminal mirror DOHex√ANA562PIT 2 Terminal mirror DOHex√ANA563PIT 3 Terminal mirror DOHex√ANA564PIT 1 Terminal mirror DIHex√ANA565PIT 2 Terminal mirror DIHex√ANA566PIT 3 Terminal mirror DIHex√ANA567OLM Rotor Current Maximum InstantaneousA√ANA568OLM Stator Current Maximum InstantaneousA√ANA569OLM Grid Current Maximum PermanentA√ANA570OLM Grid Current Maximum InstantaneousA√ANA571OLM Rotor Current Maximum PermanentA√ANA572OLM Stator Current Maximum PermanentA√ANA573OLM LSC Current Maximum PermanentA√ANA574OLM LSC Current Maximum InstantaneousA√ANA575OLM Current Limitation CauseNumber√ANA576OLM Grid Voltage at Maximum Reactive PowerV√ANA577OLM Grid Voltage at Minimum Reactive PowerV√ANA578AIS PwMg Priority GroupNumber√ANA579AIS Heating Time in percent%√ANA580AIS Remaining Cooling Phases√ANA581AIS system stateNumber√ANA582AIS operating stateNumber√ANA583Internal_ANA583Number√ANA584CTRL Wind Speed Direction Corrected Low-pass Filteredm/s√ANA585RBL blade 1 sensor 1 wavelength without base offsetpm√ANA586RBL blade 1 sensor 2 wavelength without base offsetpm√ANA587RBL blade 1 sensor 3 wavelength without base offsetpm√ANA588RBL blade 1 sensor 4 wavelength without base offsetpm√ANA589RBL blade 2 sensor 1 wavelength without base offsetpm√ANA590RBL blade 2 sensor 2 wavelength without base offsetpm√ANA591RBL blade 2 sensor 3 wavelength without base offsetpm√ANA592RBL blade 2 sensor 4 wavelength without base offsetpm√ANA593RBL blade 3 sensor 1 wavelength without base offsetpm√ANA594RBL blade 3 sensor 2 wavelength without base offsetpm√ANA595RBL blade 3 sensor 3 wavelength without base offsetpm√ANA596RBL blade 3 sensor 4 wavelength without base offsetpm√ANA597RBL bending moment blade 1 (flapwise) gravity componentkNm√ANA598RBL bending moment blade 1 (edgewise) gravity componentkNm√ANA599RBL bending moment blade 2 (flapwise) gravity componentkNm√ANA600RBL bending moment blade 2 (edgewise) gravity componentkNm",Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767),Show,Id,Name,SI Unit,√,ANA501,PIT 1 BatMan Fail Word 1,Hex,√,ANA502,PIT 2 BatMan Fail Word 1,Hex,√,ANA503,PIT 3 BatMan Fail Word 1,Hex,√,ANA504,PIT 1 BatMan Fail Word 2,Hex,√,ANA505,PIT 2 BatMan Fail Word 2,Hex,√,ANA506,PIT 3 BatMan Fail Word 2,Hex,√,ANA507,PIT 1 Motor D-Current,A,√,ANA508,PIT 2 Motor D-Current,A,√,ANA509,PIT 3 Motor D-Current,A,√,ANA510,PIT 1 Ultracap Estimator Capacity,Number,√,ANA511,PIT 2 Ultracap Estimator Capacity,Number,√,ANA512,PIT 3 Ultracap Estimator Capacity,Number,√,ANA513,PIT 1 BatMan Control Word,Hex,√,ANA514,PIT 2 BatMan Control Word,Hex,√,ANA515,PIT 3 BatMan Control Word,Hex,√,ANA516,PIT Ready to Moving After Safety Run State,Number,√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h,√,ANA518,FCIF AIS ice detection external ice load,g/m,√,ANA519,FCIF AIS ice detection external icing probability,%,√,ANA520,AIS ice detection CWE external timer,s,√,ANA521,AIS ice detection CWE internal timer,s,√,ANA522,AIS ice detection IDD RB timer,s,√,ANA523,AIS ice detection nacelle timer,s,√,ANA524,AIS ice detection WTG timer,s,√,ANA525,PIT 1 Statusword 1,Hex,√,ANA526,PIT 2 Statusword 1,Hex,√,ANA527,PIT 3 Statusword 1,Hex,√,ANA528,PIT 1 Statusword 2,Hex,√,ANA529,PIT 2 Statusword 2,Hex,√,ANA530,PIT 3 Statusword 2,Hex,√,ANA531,PIT 1 Statusword 3,Hex,√,ANA532,PIT 2 Statusword 3,Hex,√,ANA533,PIT 3 Statusword 3,Hex,√,ANA534,PIT 1 Statusword 4,Hex,√,ANA535,PIT 2 Statusword 4,Hex,√,ANA536,PIT 3 Statusword 4,Hex,√,ANA537,OLTC voltage reference value limit stationary max,%,√,ANA538,OLTC voltage reference value limit stationary min,%,√,ANA539,OLTC voltage reference value,%,√,ANA540,OLTC voltage controller switching stages command,Number,√,ANA541,OLTC system state,Number,√,ANA542,OLTC operation state,Number,√,ANA543,OLTC Current Tap Position,Number,√,ANA544,OLTC Tap Count,Number,√,ANA545,MVL TransfCoilTemp HotSpot,ºC,√,ANA546,PIT 1 Warnword 1,Hex,√,ANA547,PIT 2 Warnword 1,Hex,√,ANA548,PIT 3 Warnword 1,Hex,√,ANA549,PIT 1 Warnword 2,Hex,√,ANA550,PIT 2 Warnword 2,Hex,√,ANA551,PIT 3 Warnword 2,Hex,√,ANA552,PIT 1 Error group,Hex,√,ANA553,PIT 2 Error group,Hex,√,ANA554,PIT 3 Error group,Hex,√,ANA555,PIT 1 Error location,Hex,√,ANA556,PIT 2 Error location,Hex,√,ANA557,PIT 3 Error location,Hex,√,ANA558,PIT 1 Error location detail,Hex,√,ANA559,PIT 2 Error location detail,Hex,√,ANA560,PIT 3 Error location detail,Hex,√,ANA561,PIT 1 Terminal mirror DO,Hex,√,ANA562,PIT 2 Terminal mirror DO,Hex,√,ANA563,PIT 3 Terminal mirror DO,Hex,√,ANA564,PIT 1 Terminal mirror DI,Hex,√,ANA565,PIT 2 Terminal mirror DI,Hex,√,ANA566,PIT 3 Terminal mirror DI,Hex,√,ANA567,OLM Rotor Current Maximum Instantaneous,A,√,ANA568,OLM Stator Current Maximum Instantaneous,A,√,ANA569,OLM Grid Current Maximum Permanent,A,√,ANA570,OLM Grid Current Maximum Instantaneous,A,√,ANA571,OLM Rotor Current Maximum Permanent,A,√,ANA572,OLM Stator Current Maximum Permanent,A,√,ANA573,OLM LSC Current Maximum Permanent,A,√,ANA574,OLM LSC Current Maximum Instantaneous,A,√,ANA575,OLM Current Limitation Cause,Number,√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V,√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V,√,ANA578,AIS PwMg Priority Group,Number,√,ANA579,AIS Heating Time in percent,%,√,ANA580,AIS Remaining Cooling Phase,s,√,ANA581,AIS system state,Number,√,ANA582,AIS operating state,Number,√,ANA583,Internal_ANA583,Number,√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s,√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm,√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm,√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm,√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm,√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm,√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm,√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm,√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm,√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm,√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm,√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm,√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm,√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm,√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm,√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm,√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm,,"Select Date
+
+Date From
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+
+Date To 
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+	
+legend.footer();
+
+document.write(""<br>"");
+
+var valueTypeLegend = gui.createBoxGroupLegend(""valueType"");
+with (valueTypeLegend) {
+    header(""Value Type"", ""180"", ""100%"");
+    radioBox(""mav"", true, ""Mean"");
+    radioBox(""mmin"", false, ""Min"");
+    radioBox(""mmax"", false, ""Max"");
+    radioBox(""mdev"", false, ""Std. Dev"");
+    footer();
+}
+
+document.write('<br><div id=""favorites"">');
+
+var legend = gui.createLegend(""favoritesLegend"");
+legend.header(""Favorites"", ""180"");
+Value Type Mean Min Max Std. DevFavorites
+
+
+    
+        
+	
+	
+	  Add
+	
+
+      
+
+	
+	  User
+	
+	
+	  Delete
+	
+
+
+legend.footer();
+document.write(""<br></div>"");
+
+var legend = gui.createLegend(""selectedLegend"");
+legend.header(""Selected"", ""180"");
+Selected
+
+    MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+    
+  
+Clear List
+
+legend.footer();
+
+
+group.groupEnd();
+
+group.end();
+
+tabSheet.tabEnd();
+tabSheet.tabBegin();
+
+document.write(top.pageHeader());",Select Date,Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Value Type,,Mean,,Min,,Max,,Std. Dev,Favorites,,Add,User,Delete,Selected,MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power,Clear List
+Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+Show,Id,Name,SI Unit
+√,ANA501,PIT 1 BatMan Fail Word 1,Hex
+√,ANA502,PIT 2 BatMan Fail Word 1,Hex
+√,ANA503,PIT 3 BatMan Fail Word 1,Hex
+√,ANA504,PIT 1 BatMan Fail Word 2,Hex
+√,ANA505,PIT 2 BatMan Fail Word 2,Hex
+√,ANA506,PIT 3 BatMan Fail Word 2,Hex
+√,ANA507,PIT 1 Motor D-Current,A
+√,ANA508,PIT 2 Motor D-Current,A
+√,ANA509,PIT 3 Motor D-Current,A
+√,ANA510,PIT 1 Ultracap Estimator Capacity,Number
+√,ANA511,PIT 2 Ultracap Estimator Capacity,Number
+√,ANA512,PIT 3 Ultracap Estimator Capacity,Number
+√,ANA513,PIT 1 BatMan Control Word,Hex
+√,ANA514,PIT 2 BatMan Control Word,Hex
+√,ANA515,PIT 3 BatMan Control Word,Hex
+√,ANA516,PIT Ready to Moving After Safety Run State,Number
+√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+√,ANA518,FCIF AIS ice detection external ice load,g/m
+√,ANA519,FCIF AIS ice detection external icing probability,%
+√,ANA520,AIS ice detection CWE external timer,s
+√,ANA521,AIS ice detection CWE internal timer,s
+√,ANA522,AIS ice detection IDD RB timer,s
+√,ANA523,AIS ice detection nacelle timer,s
+√,ANA524,AIS ice detection WTG timer,s
+√,ANA525,PIT 1 Statusword 1,Hex
+√,ANA526,PIT 2 Statusword 1,Hex
+√,ANA527,PIT 3 Statusword 1,Hex
+√,ANA528,PIT 1 Statusword 2,Hex
+√,ANA529,PIT 2 Statusword 2,Hex
+√,ANA530,PIT 3 Statusword 2,Hex
+√,ANA531,PIT 1 Statusword 3,Hex
+√,ANA532,PIT 2 Statusword 3,Hex
+√,ANA533,PIT 3 Statusword 3,Hex
+√,ANA534,PIT 1 Statusword 4,Hex
+√,ANA535,PIT 2 Statusword 4,Hex
+√,ANA536,PIT 3 Statusword 4,Hex
+√,ANA537,OLTC voltage reference value limit stationary max,%
+√,ANA538,OLTC voltage reference value limit stationary min,%
+√,ANA539,OLTC voltage reference value,%
+√,ANA540,OLTC voltage controller switching stages command,Number
+√,ANA541,OLTC system state,Number
+√,ANA542,OLTC operation state,Number
+√,ANA543,OLTC Current Tap Position,Number
+√,ANA544,OLTC Tap Count,Number
+√,ANA545,MVL TransfCoilTemp HotSpot,ºC
+√,ANA546,PIT 1 Warnword 1,Hex
+√,ANA547,PIT 2 Warnword 1,Hex
+√,ANA548,PIT 3 Warnword 1,Hex
+√,ANA549,PIT 1 Warnword 2,Hex
+√,ANA550,PIT 2 Warnword 2,Hex
+√,ANA551,PIT 3 Warnword 2,Hex
+√,ANA552,PIT 1 Error group,Hex
+√,ANA553,PIT 2 Error group,Hex
+√,ANA554,PIT 3 Error group,Hex
+√,ANA555,PIT 1 Error location,Hex
+√,ANA556,PIT 2 Error location,Hex
+√,ANA557,PIT 3 Error location,Hex
+√,ANA558,PIT 1 Error location detail,Hex
+√,ANA559,PIT 2 Error location detail,Hex
+√,ANA560,PIT 3 Error location detail,Hex
+√,ANA561,PIT 1 Terminal mirror DO,Hex
+√,ANA562,PIT 2 Terminal mirror DO,Hex
+√,ANA563,PIT 3 Terminal mirror DO,Hex
+√,ANA564,PIT 1 Terminal mirror DI,Hex
+√,ANA565,PIT 2 Terminal mirror DI,Hex
+√,ANA566,PIT 3 Terminal mirror DI,Hex
+√,ANA567,OLM Rotor Current Maximum Instantaneous,A
+√,ANA568,OLM Stator Current Maximum Instantaneous,A
+√,ANA569,OLM Grid Current Maximum Permanent,A
+√,ANA570,OLM Grid Current Maximum Instantaneous,A
+√,ANA571,OLM Rotor Current Maximum Permanent,A
+√,ANA572,OLM Stator Current Maximum Permanent,A
+√,ANA573,OLM LSC Current Maximum Permanent,A
+√,ANA574,OLM LSC Current Maximum Instantaneous,A
+√,ANA575,OLM Current Limitation Cause,Number
+√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+√,ANA578,AIS PwMg Priority Group,Number
+√,ANA579,AIS Heating Time in percent,%
+√,ANA580,AIS Remaining Cooling Phase,s
+√,ANA581,AIS system state,Number
+√,ANA582,AIS operating state,Number
+√,ANA583,Internal_ANA583,Number
+√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm
+√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm
+√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm
+√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm
+Select Date
+Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Value Type
+,Mean
+,Min
+,Max
+,Std. Dev
+Favorites
+,Add
+User,Delete
+Selected
+MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+Clear List
+"document.write(top.pagerStr(100, false))Page Size5<<>5>PageP01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+
+
+var module = getModule();
+var table = gui.createTable(""selectTable"");
+table.beginHeader(""selectHeader"");
+table.header(""show"", ""Show"", ""40"");
+if (module.showUnit()) {
+	table.header(""sourceUnit"", ""Unit"", ""90"");
+}
+table.header(""id"", ""Id"", ""90"");
+table.header(""name"", ""Name"", ""250"");
+table.header(""unit"", ""SI Unit"", ""90"");
+table.endHeader();
+
+var head = table.beginBody(""tableBody"", ""418"", 1, ""tableClickHandler"");
+var foot = table.endBody();
+
+module._head = head;
+module._foot = foot;
+
+group.groupEnd();
+group.groupBegin(null, true);
+
+
+document.write(""<br>"");
+
+var legend = gui.createLegend(""timeSelect"");
+legend.fields = 2;
+legend.header(""Select Date"", ""180"", ""100%"", ""100"");
+
+ShowIdNameSI Unit√ANA501PIT 1 BatMan Fail Word 1Hex√ANA502PIT 2 BatMan Fail Word 1Hex√ANA503PIT 3 BatMan Fail Word 1Hex√ANA504PIT 1 BatMan Fail Word 2Hex√ANA505PIT 2 BatMan Fail Word 2Hex√ANA506PIT 3 BatMan Fail Word 2Hex√ANA507PIT 1 Motor D-CurrentA√ANA508PIT 2 Motor D-CurrentA√ANA509PIT 3 Motor D-CurrentA√ANA510PIT 1 Ultracap Estimator CapacityNumber√ANA511PIT 2 Ultracap Estimator CapacityNumber√ANA512PIT 3 Ultracap Estimator CapacityNumber√ANA513PIT 1 BatMan Control WordHex√ANA514PIT 2 BatMan Control WordHex√ANA515PIT 3 BatMan Control WordHex√ANA516PIT Ready to Moving After Safety Run StateNumber√ANA517FCIF AIS ice detection external icing intensityg/m/h√ANA518FCIF AIS ice detection external ice loadg/m√ANA519FCIF AIS ice detection external icing probability%√ANA520AIS ice detection CWE external timers√ANA521AIS ice detection CWE internal timers√ANA522AIS ice detection IDD RB timers√ANA523AIS ice detection nacelle timers√ANA524AIS ice detection WTG timers√ANA525PIT 1 Statusword 1Hex√ANA526PIT 2 Statusword 1Hex√ANA527PIT 3 Statusword 1Hex√ANA528PIT 1 Statusword 2Hex√ANA529PIT 2 Statusword 2Hex√ANA530PIT 3 Statusword 2Hex√ANA531PIT 1 Statusword 3Hex√ANA532PIT 2 Statusword 3Hex√ANA533PIT 3 Statusword 3Hex√ANA534PIT 1 Statusword 4Hex√ANA535PIT 2 Statusword 4Hex√ANA536PIT 3 Statusword 4Hex√ANA537OLTC voltage reference value limit stationary max%√ANA538OLTC voltage reference value limit stationary min%√ANA539OLTC voltage reference value%√ANA540OLTC voltage controller switching stages commandNumber√ANA541OLTC system stateNumber√ANA542OLTC operation stateNumber√ANA543OLTC Current Tap PositionNumber√ANA544OLTC Tap CountNumber√ANA545MVL TransfCoilTemp HotSpotºC√ANA546PIT 1 Warnword 1Hex√ANA547PIT 2 Warnword 1Hex√ANA548PIT 3 Warnword 1Hex√ANA549PIT 1 Warnword 2Hex√ANA550PIT 2 Warnword 2Hex√ANA551PIT 3 Warnword 2Hex√ANA552PIT 1 Error groupHex√ANA553PIT 2 Error groupHex√ANA554PIT 3 Error groupHex√ANA555PIT 1 Error locationHex√ANA556PIT 2 Error locationHex√ANA557PIT 3 Error locationHex√ANA558PIT 1 Error location detailHex√ANA559PIT 2 Error location detailHex√ANA560PIT 3 Error location detailHex√ANA561PIT 1 Terminal mirror DOHex√ANA562PIT 2 Terminal mirror DOHex√ANA563PIT 3 Terminal mirror DOHex√ANA564PIT 1 Terminal mirror DIHex√ANA565PIT 2 Terminal mirror DIHex√ANA566PIT 3 Terminal mirror DIHex√ANA567OLM Rotor Current Maximum InstantaneousA√ANA568OLM Stator Current Maximum InstantaneousA√ANA569OLM Grid Current Maximum PermanentA√ANA570OLM Grid Current Maximum InstantaneousA√ANA571OLM Rotor Current Maximum PermanentA√ANA572OLM Stator Current Maximum PermanentA√ANA573OLM LSC Current Maximum PermanentA√ANA574OLM LSC Current Maximum InstantaneousA√ANA575OLM Current Limitation CauseNumber√ANA576OLM Grid Voltage at Maximum Reactive PowerV√ANA577OLM Grid Voltage at Minimum Reactive PowerV√ANA578AIS PwMg Priority GroupNumber√ANA579AIS Heating Time in percent%√ANA580AIS Remaining Cooling Phases√ANA581AIS system stateNumber√ANA582AIS operating stateNumber√ANA583Internal_ANA583Number√ANA584CTRL Wind Speed Direction Corrected Low-pass Filteredm/s√ANA585RBL blade 1 sensor 1 wavelength without base offsetpm√ANA586RBL blade 1 sensor 2 wavelength without base offsetpm√ANA587RBL blade 1 sensor 3 wavelength without base offsetpm√ANA588RBL blade 1 sensor 4 wavelength without base offsetpm√ANA589RBL blade 2 sensor 1 wavelength without base offsetpm√ANA590RBL blade 2 sensor 2 wavelength without base offsetpm√ANA591RBL blade 2 sensor 3 wavelength without base offsetpm√ANA592RBL blade 2 sensor 4 wavelength without base offsetpm√ANA593RBL blade 3 sensor 1 wavelength without base offsetpm√ANA594RBL blade 3 sensor 2 wavelength without base offsetpm√ANA595RBL blade 3 sensor 3 wavelength without base offsetpm√ANA596RBL blade 3 sensor 4 wavelength without base offsetpm√ANA597RBL bending moment blade 1 (flapwise) gravity componentkNm√ANA598RBL bending moment blade 1 (edgewise) gravity componentkNm√ANA599RBL bending moment blade 2 (flapwise) gravity componentkNm√ANA600RBL bending moment blade 2 (edgewise) gravity componentkNm",Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767),Show,Id,Name,SI Unit,√,ANA501,PIT 1 BatMan Fail Word 1,Hex,√,ANA502,PIT 2 BatMan Fail Word 1,Hex,√,ANA503,PIT 3 BatMan Fail Word 1,Hex,√,ANA504,PIT 1 BatMan Fail Word 2,Hex,√,ANA505,PIT 2 BatMan Fail Word 2,Hex,√,ANA506,PIT 3 BatMan Fail Word 2,Hex,√,ANA507,PIT 1 Motor D-Current,A,√,ANA508,PIT 2 Motor D-Current,A,√,ANA509,PIT 3 Motor D-Current,A,√,ANA510,PIT 1 Ultracap Estimator Capacity,Number,√,ANA511,PIT 2 Ultracap Estimator Capacity,Number,√,ANA512,PIT 3 Ultracap Estimator Capacity,Number,√,ANA513,PIT 1 BatMan Control Word,Hex,√,ANA514,PIT 2 BatMan Control Word,Hex,√,ANA515,PIT 3 BatMan Control Word,Hex,√,ANA516,PIT Ready to Moving After Safety Run State,Number,√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h,√,ANA518,FCIF AIS ice detection external ice load,g/m,√,ANA519,FCIF AIS ice detection external icing probability,%,√,ANA520,AIS ice detection CWE external timer,s,√,ANA521,AIS ice detection CWE internal timer,s,√,ANA522,AIS ice detection IDD RB timer,s,√,ANA523,AIS ice detection nacelle timer,s,√,ANA524,AIS ice detection WTG timer,s,√,ANA525,PIT 1 Statusword 1,Hex,√,ANA526,PIT 2 Statusword 1,Hex,√,ANA527,PIT 3 Statusword 1,Hex,√,ANA528,PIT 1 Statusword 2,Hex,√,ANA529,PIT 2 Statusword 2,Hex,√,ANA530,PIT 3 Statusword 2,Hex,√,ANA531,PIT 1 Statusword 3,Hex,√,ANA532,PIT 2 Statusword 3,Hex,√,ANA533,PIT 3 Statusword 3,Hex,√,ANA534,PIT 1 Statusword 4,Hex,√,ANA535,PIT 2 Statusword 4,Hex,√,ANA536,PIT 3 Statusword 4,Hex,√,ANA537,OLTC voltage reference value limit stationary max,%,√,ANA538,OLTC voltage reference value limit stationary min,%,√,ANA539,OLTC voltage reference value,%,√,ANA540,OLTC voltage controller switching stages command,Number,√,ANA541,OLTC system state,Number,√,ANA542,OLTC operation state,Number,√,ANA543,OLTC Current Tap Position,Number,√,ANA544,OLTC Tap Count,Number,√,ANA545,MVL TransfCoilTemp HotSpot,ºC,√,ANA546,PIT 1 Warnword 1,Hex,√,ANA547,PIT 2 Warnword 1,Hex,√,ANA548,PIT 3 Warnword 1,Hex,√,ANA549,PIT 1 Warnword 2,Hex,√,ANA550,PIT 2 Warnword 2,Hex,√,ANA551,PIT 3 Warnword 2,Hex,√,ANA552,PIT 1 Error group,Hex,√,ANA553,PIT 2 Error group,Hex,√,ANA554,PIT 3 Error group,Hex,√,ANA555,PIT 1 Error location,Hex,√,ANA556,PIT 2 Error location,Hex,√,ANA557,PIT 3 Error location,Hex,√,ANA558,PIT 1 Error location detail,Hex,√,ANA559,PIT 2 Error location detail,Hex,√,ANA560,PIT 3 Error location detail,Hex,√,ANA561,PIT 1 Terminal mirror DO,Hex,√,ANA562,PIT 2 Terminal mirror DO,Hex,√,ANA563,PIT 3 Terminal mirror DO,Hex,√,ANA564,PIT 1 Terminal mirror DI,Hex,√,ANA565,PIT 2 Terminal mirror DI,Hex,√,ANA566,PIT 3 Terminal mirror DI,Hex,√,ANA567,OLM Rotor Current Maximum Instantaneous,A,√,ANA568,OLM Stator Current Maximum Instantaneous,A,√,ANA569,OLM Grid Current Maximum Permanent,A,√,ANA570,OLM Grid Current Maximum Instantaneous,A,√,ANA571,OLM Rotor Current Maximum Permanent,A,√,ANA572,OLM Stator Current Maximum Permanent,A,√,ANA573,OLM LSC Current Maximum Permanent,A,√,ANA574,OLM LSC Current Maximum Instantaneous,A,√,ANA575,OLM Current Limitation Cause,Number,√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V,√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V,√,ANA578,AIS PwMg Priority Group,Number,√,ANA579,AIS Heating Time in percent,%,√,ANA580,AIS Remaining Cooling Phase,s,√,ANA581,AIS system state,Number,√,ANA582,AIS operating state,Number,√,ANA583,Internal_ANA583,Number,√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s,√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm,√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm,√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm,√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm,√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm,√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm,√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm,√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm,√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm,√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm,√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm,√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm,√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm,√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm,√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm,√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm,,"Select Date
+
+Date From
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+
+Date To 
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+	
+legend.footer();
+
+document.write(""<br>"");
+
+var valueTypeLegend = gui.createBoxGroupLegend(""valueType"");
+with (valueTypeLegend) {
+    header(""Value Type"", ""180"", ""100%"");
+    radioBox(""mav"", true, ""Mean"");
+    radioBox(""mmin"", false, ""Min"");
+    radioBox(""mmax"", false, ""Max"");
+    radioBox(""mdev"", false, ""Std. Dev"");
+    footer();
+}
+
+document.write('<br><div id=""favorites"">');
+
+var legend = gui.createLegend(""favoritesLegend"");
+legend.header(""Favorites"", ""180"");
+Value Type Mean Min Max Std. DevFavorites
+
+
+    
+        
+	
+	
+	  Add
+	
+
+      
+
+	
+	  User
+	
+	
+	  Delete
+	
+
+
+legend.footer();
+document.write(""<br></div>"");
+
+var legend = gui.createLegend(""selectedLegend"");
+legend.header(""Selected"", ""180"");
+Selected
+
+    MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+    
+  
+Clear List
+
+legend.footer();
+
+
+group.groupEnd();
+
+group.end();
+
+tabSheet.tabEnd();
+tabSheet.tabBegin();
+
+document.write(top.pageHeader());",Select Date,Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Value Type,,Mean,,Min,,Max,,Std. Dev,Favorites,,Add,User,Delete,Selected,MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power,Clear List
+Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+Show,Id,Name,SI Unit
+√,ANA501,PIT 1 BatMan Fail Word 1,Hex
+√,ANA502,PIT 2 BatMan Fail Word 1,Hex
+√,ANA503,PIT 3 BatMan Fail Word 1,Hex
+√,ANA504,PIT 1 BatMan Fail Word 2,Hex
+√,ANA505,PIT 2 BatMan Fail Word 2,Hex
+√,ANA506,PIT 3 BatMan Fail Word 2,Hex
+√,ANA507,PIT 1 Motor D-Current,A
+√,ANA508,PIT 2 Motor D-Current,A
+√,ANA509,PIT 3 Motor D-Current,A
+√,ANA510,PIT 1 Ultracap Estimator Capacity,Number
+√,ANA511,PIT 2 Ultracap Estimator Capacity,Number
+√,ANA512,PIT 3 Ultracap Estimator Capacity,Number
+√,ANA513,PIT 1 BatMan Control Word,Hex
+√,ANA514,PIT 2 BatMan Control Word,Hex
+√,ANA515,PIT 3 BatMan Control Word,Hex
+√,ANA516,PIT Ready to Moving After Safety Run State,Number
+√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+√,ANA518,FCIF AIS ice detection external ice load,g/m
+√,ANA519,FCIF AIS ice detection external icing probability,%
+√,ANA520,AIS ice detection CWE external timer,s
+√,ANA521,AIS ice detection CWE internal timer,s
+√,ANA522,AIS ice detection IDD RB timer,s
+√,ANA523,AIS ice detection nacelle timer,s
+√,ANA524,AIS ice detection WTG timer,s
+√,ANA525,PIT 1 Statusword 1,Hex
+√,ANA526,PIT 2 Statusword 1,Hex
+√,ANA527,PIT 3 Statusword 1,Hex
+√,ANA528,PIT 1 Statusword 2,Hex
+√,ANA529,PIT 2 Statusword 2,Hex
+√,ANA530,PIT 3 Statusword 2,Hex
+√,ANA531,PIT 1 Statusword 3,Hex
+√,ANA532,PIT 2 Statusword 3,Hex
+√,ANA533,PIT 3 Statusword 3,Hex
+√,ANA534,PIT 1 Statusword 4,Hex
+√,ANA535,PIT 2 Statusword 4,Hex
+√,ANA536,PIT 3 Statusword 4,Hex
+√,ANA537,OLTC voltage reference value limit stationary max,%
+√,ANA538,OLTC voltage reference value limit stationary min,%
+√,ANA539,OLTC voltage reference value,%
+√,ANA540,OLTC voltage controller switching stages command,Number
+√,ANA541,OLTC system state,Number
+√,ANA542,OLTC operation state,Number
+√,ANA543,OLTC Current Tap Position,Number
+√,ANA544,OLTC Tap Count,Number
+√,ANA545,MVL TransfCoilTemp HotSpot,ºC
+√,ANA546,PIT 1 Warnword 1,Hex
+√,ANA547,PIT 2 Warnword 1,Hex
+√,ANA548,PIT 3 Warnword 1,Hex
+√,ANA549,PIT 1 Warnword 2,Hex
+√,ANA550,PIT 2 Warnword 2,Hex
+√,ANA551,PIT 3 Warnword 2,Hex
+√,ANA552,PIT 1 Error group,Hex
+√,ANA553,PIT 2 Error group,Hex
+√,ANA554,PIT 3 Error group,Hex
+√,ANA555,PIT 1 Error location,Hex
+√,ANA556,PIT 2 Error location,Hex
+√,ANA557,PIT 3 Error location,Hex
+√,ANA558,PIT 1 Error location detail,Hex
+√,ANA559,PIT 2 Error location detail,Hex
+√,ANA560,PIT 3 Error location detail,Hex
+√,ANA561,PIT 1 Terminal mirror DO,Hex
+√,ANA562,PIT 2 Terminal mirror DO,Hex
+√,ANA563,PIT 3 Terminal mirror DO,Hex
+√,ANA564,PIT 1 Terminal mirror DI,Hex
+√,ANA565,PIT 2 Terminal mirror DI,Hex
+√,ANA566,PIT 3 Terminal mirror DI,Hex
+√,ANA567,OLM Rotor Current Maximum Instantaneous,A
+√,ANA568,OLM Stator Current Maximum Instantaneous,A
+√,ANA569,OLM Grid Current Maximum Permanent,A
+√,ANA570,OLM Grid Current Maximum Instantaneous,A
+√,ANA571,OLM Rotor Current Maximum Permanent,A
+√,ANA572,OLM Stator Current Maximum Permanent,A
+√,ANA573,OLM LSC Current Maximum Permanent,A
+√,ANA574,OLM LSC Current Maximum Instantaneous,A
+√,ANA575,OLM Current Limitation Cause,Number
+√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+√,ANA578,AIS PwMg Priority Group,Number
+√,ANA579,AIS Heating Time in percent,%
+√,ANA580,AIS Remaining Cooling Phase,s
+√,ANA581,AIS system state,Number
+√,ANA582,AIS operating state,Number
+√,ANA583,Internal_ANA583,Number
+√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm
+√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm
+√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm
+√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm
+Select Date
+Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Value Type
+,Mean
+,Min
+,Max
+,Std. Dev
+Favorites
+,Add
+User,Delete
+Selected
+MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+Clear List
+"document.write(top.pagerStr(100, false))Page Size5<<>5>PageP01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+
+
+var module = getModule();
+var table = gui.createTable(""selectTable"");
+table.beginHeader(""selectHeader"");
+table.header(""show"", ""Show"", ""40"");
+if (module.showUnit()) {
+	table.header(""sourceUnit"", ""Unit"", ""90"");
+}
+table.header(""id"", ""Id"", ""90"");
+table.header(""name"", ""Name"", ""250"");
+table.header(""unit"", ""SI Unit"", ""90"");
+table.endHeader();
+
+var head = table.beginBody(""tableBody"", ""418"", 1, ""tableClickHandler"");
+var foot = table.endBody();
+
+module._head = head;
+module._foot = foot;
+
+group.groupEnd();
+group.groupBegin(null, true);
+
+
+document.write(""<br>"");
+
+var legend = gui.createLegend(""timeSelect"");
+legend.fields = 2;
+legend.header(""Select Date"", ""180"", ""100%"", ""100"");
+
+ShowIdNameSI Unit√ANA501PIT 1 BatMan Fail Word 1Hex√ANA502PIT 2 BatMan Fail Word 1Hex√ANA503PIT 3 BatMan Fail Word 1Hex√ANA504PIT 1 BatMan Fail Word 2Hex√ANA505PIT 2 BatMan Fail Word 2Hex√ANA506PIT 3 BatMan Fail Word 2Hex√ANA507PIT 1 Motor D-CurrentA√ANA508PIT 2 Motor D-CurrentA√ANA509PIT 3 Motor D-CurrentA√ANA510PIT 1 Ultracap Estimator CapacityNumber√ANA511PIT 2 Ultracap Estimator CapacityNumber√ANA512PIT 3 Ultracap Estimator CapacityNumber√ANA513PIT 1 BatMan Control WordHex√ANA514PIT 2 BatMan Control WordHex√ANA515PIT 3 BatMan Control WordHex√ANA516PIT Ready to Moving After Safety Run StateNumber√ANA517FCIF AIS ice detection external icing intensityg/m/h√ANA518FCIF AIS ice detection external ice loadg/m√ANA519FCIF AIS ice detection external icing probability%√ANA520AIS ice detection CWE external timers√ANA521AIS ice detection CWE internal timers√ANA522AIS ice detection IDD RB timers√ANA523AIS ice detection nacelle timers√ANA524AIS ice detection WTG timers√ANA525PIT 1 Statusword 1Hex√ANA526PIT 2 Statusword 1Hex√ANA527PIT 3 Statusword 1Hex√ANA528PIT 1 Statusword 2Hex√ANA529PIT 2 Statusword 2Hex√ANA530PIT 3 Statusword 2Hex√ANA531PIT 1 Statusword 3Hex√ANA532PIT 2 Statusword 3Hex√ANA533PIT 3 Statusword 3Hex√ANA534PIT 1 Statusword 4Hex√ANA535PIT 2 Statusword 4Hex√ANA536PIT 3 Statusword 4Hex√ANA537OLTC voltage reference value limit stationary max%√ANA538OLTC voltage reference value limit stationary min%√ANA539OLTC voltage reference value%√ANA540OLTC voltage controller switching stages commandNumber√ANA541OLTC system stateNumber√ANA542OLTC operation stateNumber√ANA543OLTC Current Tap PositionNumber√ANA544OLTC Tap CountNumber√ANA545MVL TransfCoilTemp HotSpotºC√ANA546PIT 1 Warnword 1Hex√ANA547PIT 2 Warnword 1Hex√ANA548PIT 3 Warnword 1Hex√ANA549PIT 1 Warnword 2Hex√ANA550PIT 2 Warnword 2Hex√ANA551PIT 3 Warnword 2Hex√ANA552PIT 1 Error groupHex√ANA553PIT 2 Error groupHex√ANA554PIT 3 Error groupHex√ANA555PIT 1 Error locationHex√ANA556PIT 2 Error locationHex√ANA557PIT 3 Error locationHex√ANA558PIT 1 Error location detailHex√ANA559PIT 2 Error location detailHex√ANA560PIT 3 Error location detailHex√ANA561PIT 1 Terminal mirror DOHex√ANA562PIT 2 Terminal mirror DOHex√ANA563PIT 3 Terminal mirror DOHex√ANA564PIT 1 Terminal mirror DIHex√ANA565PIT 2 Terminal mirror DIHex√ANA566PIT 3 Terminal mirror DIHex√ANA567OLM Rotor Current Maximum InstantaneousA√ANA568OLM Stator Current Maximum InstantaneousA√ANA569OLM Grid Current Maximum PermanentA√ANA570OLM Grid Current Maximum InstantaneousA√ANA571OLM Rotor Current Maximum PermanentA√ANA572OLM Stator Current Maximum PermanentA√ANA573OLM LSC Current Maximum PermanentA√ANA574OLM LSC Current Maximum InstantaneousA√ANA575OLM Current Limitation CauseNumber√ANA576OLM Grid Voltage at Maximum Reactive PowerV√ANA577OLM Grid Voltage at Minimum Reactive PowerV√ANA578AIS PwMg Priority GroupNumber√ANA579AIS Heating Time in percent%√ANA580AIS Remaining Cooling Phases√ANA581AIS system stateNumber√ANA582AIS operating stateNumber√ANA583Internal_ANA583Number√ANA584CTRL Wind Speed Direction Corrected Low-pass Filteredm/s√ANA585RBL blade 1 sensor 1 wavelength without base offsetpm√ANA586RBL blade 1 sensor 2 wavelength without base offsetpm√ANA587RBL blade 1 sensor 3 wavelength without base offsetpm√ANA588RBL blade 1 sensor 4 wavelength without base offsetpm√ANA589RBL blade 2 sensor 1 wavelength without base offsetpm√ANA590RBL blade 2 sensor 2 wavelength without base offsetpm√ANA591RBL blade 2 sensor 3 wavelength without base offsetpm√ANA592RBL blade 2 sensor 4 wavelength without base offsetpm√ANA593RBL blade 3 sensor 1 wavelength without base offsetpm√ANA594RBL blade 3 sensor 2 wavelength without base offsetpm√ANA595RBL blade 3 sensor 3 wavelength without base offsetpm√ANA596RBL blade 3 sensor 4 wavelength without base offsetpm√ANA597RBL bending moment blade 1 (flapwise) gravity componentkNm√ANA598RBL bending moment blade 1 (edgewise) gravity componentkNm√ANA599RBL bending moment blade 2 (flapwise) gravity componentkNm√ANA600RBL bending moment blade 2 (edgewise) gravity componentkNm",Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767),Show,Id,Name,SI Unit,√,ANA501,PIT 1 BatMan Fail Word 1,Hex,√,ANA502,PIT 2 BatMan Fail Word 1,Hex,√,ANA503,PIT 3 BatMan Fail Word 1,Hex,√,ANA504,PIT 1 BatMan Fail Word 2,Hex,√,ANA505,PIT 2 BatMan Fail Word 2,Hex,√,ANA506,PIT 3 BatMan Fail Word 2,Hex,√,ANA507,PIT 1 Motor D-Current,A,√,ANA508,PIT 2 Motor D-Current,A,√,ANA509,PIT 3 Motor D-Current,A,√,ANA510,PIT 1 Ultracap Estimator Capacity,Number,√,ANA511,PIT 2 Ultracap Estimator Capacity,Number,√,ANA512,PIT 3 Ultracap Estimator Capacity,Number,√,ANA513,PIT 1 BatMan Control Word,Hex,√,ANA514,PIT 2 BatMan Control Word,Hex,√,ANA515,PIT 3 BatMan Control Word,Hex,√,ANA516,PIT Ready to Moving After Safety Run State,Number,√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h,√,ANA518,FCIF AIS ice detection external ice load,g/m,√,ANA519,FCIF AIS ice detection external icing probability,%,√,ANA520,AIS ice detection CWE external timer,s,√,ANA521,AIS ice detection CWE internal timer,s,√,ANA522,AIS ice detection IDD RB timer,s,√,ANA523,AIS ice detection nacelle timer,s,√,ANA524,AIS ice detection WTG timer,s,√,ANA525,PIT 1 Statusword 1,Hex,√,ANA526,PIT 2 Statusword 1,Hex,√,ANA527,PIT 3 Statusword 1,Hex,√,ANA528,PIT 1 Statusword 2,Hex,√,ANA529,PIT 2 Statusword 2,Hex,√,ANA530,PIT 3 Statusword 2,Hex,√,ANA531,PIT 1 Statusword 3,Hex,√,ANA532,PIT 2 Statusword 3,Hex,√,ANA533,PIT 3 Statusword 3,Hex,√,ANA534,PIT 1 Statusword 4,Hex,√,ANA535,PIT 2 Statusword 4,Hex,√,ANA536,PIT 3 Statusword 4,Hex,√,ANA537,OLTC voltage reference value limit stationary max,%,√,ANA538,OLTC voltage reference value limit stationary min,%,√,ANA539,OLTC voltage reference value,%,√,ANA540,OLTC voltage controller switching stages command,Number,√,ANA541,OLTC system state,Number,√,ANA542,OLTC operation state,Number,√,ANA543,OLTC Current Tap Position,Number,√,ANA544,OLTC Tap Count,Number,√,ANA545,MVL TransfCoilTemp HotSpot,ºC,√,ANA546,PIT 1 Warnword 1,Hex,√,ANA547,PIT 2 Warnword 1,Hex,√,ANA548,PIT 3 Warnword 1,Hex,√,ANA549,PIT 1 Warnword 2,Hex,√,ANA550,PIT 2 Warnword 2,Hex,√,ANA551,PIT 3 Warnword 2,Hex,√,ANA552,PIT 1 Error group,Hex,√,ANA553,PIT 2 Error group,Hex,√,ANA554,PIT 3 Error group,Hex,√,ANA555,PIT 1 Error location,Hex,√,ANA556,PIT 2 Error location,Hex,√,ANA557,PIT 3 Error location,Hex,√,ANA558,PIT 1 Error location detail,Hex,√,ANA559,PIT 2 Error location detail,Hex,√,ANA560,PIT 3 Error location detail,Hex,√,ANA561,PIT 1 Terminal mirror DO,Hex,√,ANA562,PIT 2 Terminal mirror DO,Hex,√,ANA563,PIT 3 Terminal mirror DO,Hex,√,ANA564,PIT 1 Terminal mirror DI,Hex,√,ANA565,PIT 2 Terminal mirror DI,Hex,√,ANA566,PIT 3 Terminal mirror DI,Hex,√,ANA567,OLM Rotor Current Maximum Instantaneous,A,√,ANA568,OLM Stator Current Maximum Instantaneous,A,√,ANA569,OLM Grid Current Maximum Permanent,A,√,ANA570,OLM Grid Current Maximum Instantaneous,A,√,ANA571,OLM Rotor Current Maximum Permanent,A,√,ANA572,OLM Stator Current Maximum Permanent,A,√,ANA573,OLM LSC Current Maximum Permanent,A,√,ANA574,OLM LSC Current Maximum Instantaneous,A,√,ANA575,OLM Current Limitation Cause,Number,√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V,√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V,√,ANA578,AIS PwMg Priority Group,Number,√,ANA579,AIS Heating Time in percent,%,√,ANA580,AIS Remaining Cooling Phase,s,√,ANA581,AIS system state,Number,√,ANA582,AIS operating state,Number,√,ANA583,Internal_ANA583,Number,√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s,√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm,√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm,√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm,√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm,√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm,√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm,√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm,√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm,√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm,√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm,√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm,√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm,√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm,√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm,√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm,√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm,,"Select Date
+
+Date From
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+
+Date To 
+
+
+document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+	
+legend.footer();
+
+document.write(""<br>"");
+
+var valueTypeLegend = gui.createBoxGroupLegend(""valueType"");
+with (valueTypeLegend) {
+    header(""Value Type"", ""180"", ""100%"");
+    radioBox(""mav"", true, ""Mean"");
+    radioBox(""mmin"", false, ""Min"");
+    radioBox(""mmax"", false, ""Max"");
+    radioBox(""mdev"", false, ""Std. Dev"");
+    footer();
+}
+
+document.write('<br><div id=""favorites"">');
+
+var legend = gui.createLegend(""favoritesLegend"");
+legend.header(""Favorites"", ""180"");
+Value Type Mean Min Max Std. DevFavorites
+
+
+    
+        
+	
+	
+	  Add
+	
+
+      
+
+	
+	  User
+	
+	
+	  Delete
+	
+
+
+legend.footer();
+document.write(""<br></div>"");
+
+var legend = gui.createLegend(""selectedLegend"");
+legend.header(""Selected"", ""180"");
+Selected
+
+    MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+    
+  
+Clear List
+
+legend.footer();
+
+
+group.groupEnd();
+
+group.end();
+
+tabSheet.tabEnd();
+tabSheet.tabBegin();
+
+document.write(top.pageHeader());",Select Date,Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Value Type,,Mean,,Min,,Max,,Std. Dev,Favorites,,Add,User,Delete,Selected,MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power,Clear List
+Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+Show,Id,Name,SI Unit
+√,ANA501,PIT 1 BatMan Fail Word 1,Hex
+√,ANA502,PIT 2 BatMan Fail Word 1,Hex
+√,ANA503,PIT 3 BatMan Fail Word 1,Hex
+√,ANA504,PIT 1 BatMan Fail Word 2,Hex
+√,ANA505,PIT 2 BatMan Fail Word 2,Hex
+√,ANA506,PIT 3 BatMan Fail Word 2,Hex
+√,ANA507,PIT 1 Motor D-Current,A
+√,ANA508,PIT 2 Motor D-Current,A
+√,ANA509,PIT 3 Motor D-Current,A
+√,ANA510,PIT 1 Ultracap Estimator Capacity,Number
+√,ANA511,PIT 2 Ultracap Estimator Capacity,Number
+√,ANA512,PIT 3 Ultracap Estimator Capacity,Number
+√,ANA513,PIT 1 BatMan Control Word,Hex
+√,ANA514,PIT 2 BatMan Control Word,Hex
+√,ANA515,PIT 3 BatMan Control Word,Hex
+√,ANA516,PIT Ready to Moving After Safety Run State,Number
+√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+√,ANA518,FCIF AIS ice detection external ice load,g/m
+√,ANA519,FCIF AIS ice detection external icing probability,%
+√,ANA520,AIS ice detection CWE external timer,s
+√,ANA521,AIS ice detection CWE internal timer,s
+√,ANA522,AIS ice detection IDD RB timer,s
+√,ANA523,AIS ice detection nacelle timer,s
+√,ANA524,AIS ice detection WTG timer,s
+√,ANA525,PIT 1 Statusword 1,Hex
+√,ANA526,PIT 2 Statusword 1,Hex
+√,ANA527,PIT 3 Statusword 1,Hex
+√,ANA528,PIT 1 Statusword 2,Hex
+√,ANA529,PIT 2 Statusword 2,Hex
+√,ANA530,PIT 3 Statusword 2,Hex
+√,ANA531,PIT 1 Statusword 3,Hex
+√,ANA532,PIT 2 Statusword 3,Hex
+√,ANA533,PIT 3 Statusword 3,Hex
+√,ANA534,PIT 1 Statusword 4,Hex
+√,ANA535,PIT 2 Statusword 4,Hex
+√,ANA536,PIT 3 Statusword 4,Hex
+√,ANA537,OLTC voltage reference value limit stationary max,%
+√,ANA538,OLTC voltage reference value limit stationary min,%
+√,ANA539,OLTC voltage reference value,%
+√,ANA540,OLTC voltage controller switching stages command,Number
+√,ANA541,OLTC system state,Number
+√,ANA542,OLTC operation state,Number
+√,ANA543,OLTC Current Tap Position,Number
+√,ANA544,OLTC Tap Count,Number
+√,ANA545,MVL TransfCoilTemp HotSpot,ºC
+√,ANA546,PIT 1 Warnword 1,Hex
+√,ANA547,PIT 2 Warnword 1,Hex
+√,ANA548,PIT 3 Warnword 1,Hex
+√,ANA549,PIT 1 Warnword 2,Hex
+√,ANA550,PIT 2 Warnword 2,Hex
+√,ANA551,PIT 3 Warnword 2,Hex
+√,ANA552,PIT 1 Error group,Hex
+√,ANA553,PIT 2 Error group,Hex
+√,ANA554,PIT 3 Error group,Hex
+√,ANA555,PIT 1 Error location,Hex
+√,ANA556,PIT 2 Error location,Hex
+√,ANA557,PIT 3 Error location,Hex
+√,ANA558,PIT 1 Error location detail,Hex
+√,ANA559,PIT 2 Error location detail,Hex
+√,ANA560,PIT 3 Error location detail,Hex
+√,ANA561,PIT 1 Terminal mirror DO,Hex
+√,ANA562,PIT 2 Terminal mirror DO,Hex
+√,ANA563,PIT 3 Terminal mirror DO,Hex
+√,ANA564,PIT 1 Terminal mirror DI,Hex
+√,ANA565,PIT 2 Terminal mirror DI,Hex
+√,ANA566,PIT 3 Terminal mirror DI,Hex
+√,ANA567,OLM Rotor Current Maximum Instantaneous,A
+√,ANA568,OLM Stator Current Maximum Instantaneous,A
+√,ANA569,OLM Grid Current Maximum Permanent,A
+√,ANA570,OLM Grid Current Maximum Instantaneous,A
+√,ANA571,OLM Rotor Current Maximum Permanent,A
+√,ANA572,OLM Stator Current Maximum Permanent,A
+√,ANA573,OLM LSC Current Maximum Permanent,A
+√,ANA574,OLM LSC Current Maximum Instantaneous,A
+√,ANA575,OLM Current Limitation Cause,Number
+√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+√,ANA578,AIS PwMg Priority Group,Number
+√,ANA579,AIS Heating Time in percent,%
+√,ANA580,AIS Remaining Cooling Phase,s
+√,ANA581,AIS system state,Number
+√,ANA582,AIS operating state,Number
+√,ANA583,Internal_ANA583,Number
+√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm
+√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm
+√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm
+√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm
+Select Date
+Date From,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Date To,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Value Type
+,Mean
+,Min
+,Max
+,Std. Dev
+Favorites
+,Add
+User,Delete
+Selected
+MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+Clear List
+"document.write(top.pagerStr(100, false))Page Size5<<>5>PageP01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+
+
+var module = getModule();
+var table = gui.createTable(""selectTable"");
+table.beginHeader(""selectHeader"");
+table.header(""show"", ""Show"", ""40"");
+if (module.showUnit()) {
+	table.header(""sourceUnit"", ""Unit"", ""90"");
+}
+table.header(""id"", ""Id"", ""90"");
+table.header(""name"", ""Name"", ""250"");
+table.header(""unit"", ""SI Unit"", ""90"");
+table.endHeader();
+
+var head = table.beginBody(""tableBody"", ""418"", 1, ""tableClickHandler"");
+var foot = table.endBody();
+
+module._head = head;
+module._foot = foot;
+
+group.groupEnd();
+group.groupBegin(null, true);
+
+
+document.write(""<br>"");
+
+var legend = gui.createLegend(""timeSelect"");
+legend.fields = 2;
+legend.header(""Select Date"", ""180"", ""100%"", ""100"");
+
+ShowIdNameSI Unit√ANA501PIT 1 BatMan Fail Word 1Hex√ANA502PIT 2 BatMan Fail Word 1Hex√ANA503PIT 3 BatMan Fail Word 1Hex√ANA504PIT 1 BatMan Fail Word 2Hex√ANA505PIT 2 BatMan Fail Word 2Hex√ANA506PIT 3 BatMan Fail Word 2Hex√ANA507PIT 1 Motor D-CurrentA√ANA508PIT 2 Motor D-CurrentA√ANA509PIT 3 Motor D-CurrentA√ANA510PIT 1 Ultracap Estimator CapacityNumber√ANA511PIT 2 Ultracap Estimator CapacityNumber√ANA512PIT 3 Ultracap Estimator CapacityNumber√ANA513PIT 1 BatMan Control WordHex√ANA514PIT 2 BatMan Control WordHex√ANA515PIT 3 BatMan Control WordHex√ANA516PIT Ready to Moving After Safety Run StateNumber√ANA517FCIF AIS ice detection external icing intensityg/m/h√ANA518FCIF AIS ice detection external ice loadg/m√ANA519FCIF AIS ice detection external icing probability%√ANA520AIS ice detection CWE external timers√ANA521AIS ice detection CWE internal timers√ANA522AIS ice detection IDD RB timers√ANA523AIS ice detection nacelle timers√ANA524AIS ice detection WTG timers√ANA525PIT 1 Statusword 1Hex√ANA526PIT 2 Statusword 1Hex√ANA527PIT 3 Statusword 1Hex√ANA528PIT 1 Statusword 2Hex√ANA529PIT 2 Statusword 2Hex√ANA530PIT 3 Statusword 2Hex√ANA531PIT 1 Statusword 3Hex√ANA532PIT 2 Statusword 3Hex√ANA533PIT 3 Statusword 3Hex√ANA534PIT 1 Statusword 4Hex√ANA535PIT 2 Statusword 4Hex√ANA536PIT 3 Statusword 4Hex√ANA537OLTC voltage reference value limit stationary max%√ANA538OLTC voltage reference value limit stationary min%√ANA539OLTC voltage reference value%√ANA540OLTC voltage controller switching stages commandNumber√ANA541OLTC system stateNumber√ANA542OLTC operation stateNumber√ANA543OLTC Current Tap PositionNumber√ANA544OLTC Tap CountNumber√ANA545MVL TransfCoilTemp HotSpotºC√ANA546PIT 1 Warnword 1Hex√ANA547PIT 2 Warnword 1Hex√ANA548PIT 3 Warnword 1Hex√ANA549PIT 1 Warnword 2Hex√ANA550PIT 2 Warnword 2Hex√ANA551PIT 3 Warnword 2Hex√ANA552PIT 1 Error groupHex√ANA553PIT 2 Error groupHex√ANA554PIT 3 Error groupHex√ANA555PIT 1 Error locationHex√ANA556PIT 2 Error locationHex√ANA557PIT 3 Error locationHex√ANA558PIT 1 Error location detailHex√ANA559PIT 2 Error location detailHex√ANA560PIT 3 Error location detailHex√ANA561PIT 1 Terminal mirror DOHex√ANA562PIT 2 Terminal mirror DOHex√ANA563PIT 3 Terminal mirror DOHex√ANA564PIT 1 Terminal mirror DIHex√ANA565PIT 2 Terminal mirror DIHex√ANA566PIT 3 Terminal mirror DIHex√ANA567OLM Rotor Current Maximum InstantaneousA√ANA568OLM Stator Current Maximum InstantaneousA√ANA569OLM Grid Current Maximum PermanentA√ANA570OLM Grid Current Maximum InstantaneousA√ANA571OLM Rotor Current Maximum PermanentA√ANA572OLM Stator Current Maximum PermanentA√ANA573OLM LSC Current Maximum PermanentA√ANA574OLM LSC Current Maximum InstantaneousA√ANA575OLM Current Limitation CauseNumber√ANA576OLM Grid Voltage at Maximum Reactive PowerV√ANA577OLM Grid Voltage at Minimum Reactive PowerV√ANA578AIS PwMg Priority GroupNumber√ANA579AIS Heating Time in percent%√ANA580AIS Remaining Cooling Phases√ANA581AIS system stateNumber√ANA582AIS operating stateNumber√ANA583Internal_ANA583Number√ANA584CTRL Wind Speed Direction Corrected Low-pass Filteredm/s√ANA585RBL blade 1 sensor 1 wavelength without base offsetpm√ANA586RBL blade 1 sensor 2 wavelength without base offsetpm√ANA587RBL blade 1 sensor 3 wavelength without base offsetpm√ANA588RBL blade 1 sensor 4 wavelength without base offsetpm√ANA589RBL blade 2 sensor 1 wavelength without base offsetpm√ANA590RBL blade 2 sensor 2 wavelength without base offsetpm√ANA591RBL blade 2 sensor 3 wavelength without base offsetpm√ANA592RBL blade 2 sensor 4 wavelength without base offsetpm√ANA593RBL blade 3 sensor 1 wavelength without base offsetpm√ANA594RBL blade 3 sensor 2 wavelength without base offsetpm√ANA595RBL blade 3 sensor 3 wavelength without base offsetpm√ANA596RBL blade 3 sensor 4 wavelength without base offsetpm√ANA597RBL bending moment blade 1 (flapwise) gravity componentkNm√ANA598RBL bending moment blade 1 (edgewise) gravity componentkNm√ANA599RBL bending moment blade 2 (flapwise) gravity componentkNm√ANA600RBL bending moment blade 2 (edgewise) gravity componentkNm",Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767),Show,Id,Name,SI Unit,√,ANA501,PIT 1 BatMan Fail Word 1,Hex,√,ANA502,PIT 2 BatMan Fail Word 1,Hex,√,ANA503,PIT 3 BatMan Fail Word 1,Hex,√,ANA504,PIT 1 BatMan Fail Word 2,Hex,√,ANA505,PIT 2 BatMan Fail Word 2,Hex,√,ANA506,PIT 3 BatMan Fail Word 2,Hex,√,ANA507,PIT 1 Motor D-Current,A,√,ANA508,PIT 2 Motor D-Current,A,√,ANA509,PIT 3 Motor D-Current,A,√,ANA510,PIT 1 Ultracap Estimator Capacity,Number,√,ANA511,PIT 2 Ultracap Estimator Capacity,Number,√,ANA512,PIT 3 Ultracap Estimator Capacity,Number,√,ANA513,PIT 1 BatMan Control Word,Hex,√,ANA514,PIT 2 BatMan Control Word,Hex,√,ANA515,PIT 3 BatMan Control Word,Hex,√,ANA516,PIT Ready to Moving After Safety Run State,Number,√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h,√,ANA518,FCIF AIS ice detection external ice load,g/m,√,ANA519,FCIF AIS ice detection external icing probability,%,√,ANA520,AIS ice detection CWE external timer,s,√,ANA521,AIS ice detection CWE internal timer,s,√,ANA522,AIS ice detection IDD RB timer,s,√,ANA523,AIS ice detection nacelle timer,s,√,ANA524,AIS ice detection WTG timer,s,√,ANA525,PIT 1 Statusword 1,Hex,√,ANA526,PIT 2 Statusword 1,Hex,√,ANA527,PIT 3 Statusword 1,Hex,√,ANA528,PIT 1 Statusword 2,Hex,√,ANA529,PIT 2 Statusword 2,Hex,√,ANA530,PIT 3 Statusword 2,Hex,√,ANA531,PIT 1 Statusword 3,Hex,√,ANA532,PIT 2 Statusword 3,Hex,√,ANA533,PIT 3 Statusword 3,Hex,√,ANA534,PIT 1 Statusword 4,Hex,√,ANA535,PIT 2 Statusword 4,Hex,√,ANA536,PIT 3 Statusword 4,Hex,√,ANA537,OLTC voltage reference value limit stationary max,%,√,ANA538,OLTC voltage reference value limit stationary min,%,√,ANA539,OLTC voltage reference value,%,√,ANA540,OLTC voltage controller switching stages command,Number,√,ANA541,OLTC system state,Number,√,ANA542,OLTC operation state,Number,√,ANA543,OLTC Current Tap Position,Number,√,ANA544,OLTC Tap Count,Number,√,ANA545,MVL TransfCoilTemp HotSpot,ºC,√,ANA546,PIT 1 Warnword 1,Hex,√,ANA547,PIT 2 Warnword 1,Hex,√,ANA548,PIT 3 Warnword 1,Hex,√,ANA549,PIT 1 Warnword 2,Hex,√,ANA550,PIT 2 Warnword 2,Hex,√,ANA551,PIT 3 Warnword 2,Hex,√,ANA552,PIT 1 Error group,Hex,√,ANA553,PIT 2 Error group,Hex,√,ANA554,PIT 3 Error group,Hex,√,ANA555,PIT 1 Error location,Hex,√,ANA556,PIT 2 Error location,Hex,√,ANA557,PIT 3 Error location,Hex,√,ANA558,PIT 1 Error location detail,Hex,√,ANA559,PIT 2 Error location detail,Hex,√,ANA560,PIT 3 Error location detail,Hex,√,ANA561,PIT 1 Terminal mirror DO,Hex,√,ANA562,PIT 2 Terminal mirror DO,Hex,√,ANA563,PIT 3 Terminal mirror DO,Hex,√,ANA564,PIT 1 Terminal mirror DI,Hex,√,ANA565,PIT 2 Terminal mirror DI,Hex,√,ANA566,PIT 3 Terminal mirror DI,Hex,√,ANA567,OLM Rotor Current Maximum Instantaneous,A,√,ANA568,OLM Stator Current Maximum Instantaneous,A,√,ANA569,OLM Grid Current Maximum Permanent,A,√,ANA570,OLM Grid Current Maximum Instantaneous,A,√,ANA571,OLM Rotor Current Maximum Permanent,A,√,ANA572,OLM Stator Current Maximum Permanent,A,√,ANA573,OLM LSC Current Maximum Permanent,A,√,ANA574,OLM LSC Current Maximum Instantaneous,A,√,ANA575,OLM Current Limitation Cause,Number,√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V,√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V,√,ANA578,AIS PwMg Priority Group,Number,√,ANA579,AIS Heating Time in percent,%,√,ANA580,AIS Remaining Cooling Phase,s,√,ANA581,AIS system state,Number,√,ANA582,AIS operating state,Number,√,ANA583,Internal_ANA583,Number,√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s,√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm,√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm,√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm,√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm,√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm,√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm,√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm,√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm,√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm,√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm,√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm,√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm,√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm,√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm,√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm,√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm,,"Select Date
+
+Date From
+
+
+document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+
+Date To 
+
+
+document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+	
+legend.footer();
+
+document.write(""<br>"");
+
+var valueTypeLegend = gui.createBoxGroupLegend(""valueType"");
+with (valueTypeLegend) {
+    header(""Value Type"", ""180"", ""100%"");
+    radioBox(""mav"", true, ""Mean"");
+    radioBox(""mmin"", false, ""Min"");
+    radioBox(""mmax"", false, ""Max"");
+    radioBox(""mdev"", false, ""Std. Dev"");
+    footer();
+}
+
+document.write('<br><div id=""favorites"">');
+
+var legend = gui.createLegend(""favoritesLegend"");
+legend.header(""Favorites"", ""180"");
+Value Type Mean Min Max Std. DevFavorites
+
+
+    
+        
+	
+	
+	  Add
+	
+
+      
+
+	
+	  User
+	
+	
+	  Delete
+	
+
+
+legend.footer();
+document.write(""<br></div>"");
+
+var legend = gui.createLegend(""selectedLegend"");
+legend.header(""Selected"", ""180"");
+Selected
+
+    MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+    
+  
+Clear List
+
+legend.footer();
+
+
+group.groupEnd();
+
+group.end();
+
+tabSheet.tabEnd();
+tabSheet.tabBegin();
+
+document.write(top.pageHeader());",Select Date,Date From,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Date To,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Value Type,,Mean,,Min,,Max,,Std. Dev,Favorites,,Add,User,Delete,Selected,MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power,Clear List
+Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+Show,Id,Name,SI Unit
+√,ANA501,PIT 1 BatMan Fail Word 1,Hex
+√,ANA502,PIT 2 BatMan Fail Word 1,Hex
+√,ANA503,PIT 3 BatMan Fail Word 1,Hex
+√,ANA504,PIT 1 BatMan Fail Word 2,Hex
+√,ANA505,PIT 2 BatMan Fail Word 2,Hex
+√,ANA506,PIT 3 BatMan Fail Word 2,Hex
+√,ANA507,PIT 1 Motor D-Current,A
+√,ANA508,PIT 2 Motor D-Current,A
+√,ANA509,PIT 3 Motor D-Current,A
+√,ANA510,PIT 1 Ultracap Estimator Capacity,Number
+√,ANA511,PIT 2 Ultracap Estimator Capacity,Number
+√,ANA512,PIT 3 Ultracap Estimator Capacity,Number
+√,ANA513,PIT 1 BatMan Control Word,Hex
+√,ANA514,PIT 2 BatMan Control Word,Hex
+√,ANA515,PIT 3 BatMan Control Word,Hex
+√,ANA516,PIT Ready to Moving After Safety Run State,Number
+√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+√,ANA518,FCIF AIS ice detection external ice load,g/m
+√,ANA519,FCIF AIS ice detection external icing probability,%
+√,ANA520,AIS ice detection CWE external timer,s
+√,ANA521,AIS ice detection CWE internal timer,s
+√,ANA522,AIS ice detection IDD RB timer,s
+√,ANA523,AIS ice detection nacelle timer,s
+√,ANA524,AIS ice detection WTG timer,s
+√,ANA525,PIT 1 Statusword 1,Hex
+√,ANA526,PIT 2 Statusword 1,Hex
+√,ANA527,PIT 3 Statusword 1,Hex
+√,ANA528,PIT 1 Statusword 2,Hex
+√,ANA529,PIT 2 Statusword 2,Hex
+√,ANA530,PIT 3 Statusword 2,Hex
+√,ANA531,PIT 1 Statusword 3,Hex
+√,ANA532,PIT 2 Statusword 3,Hex
+√,ANA533,PIT 3 Statusword 3,Hex
+√,ANA534,PIT 1 Statusword 4,Hex
+√,ANA535,PIT 2 Statusword 4,Hex
+√,ANA536,PIT 3 Statusword 4,Hex
+√,ANA537,OLTC voltage reference value limit stationary max,%
+√,ANA538,OLTC voltage reference value limit stationary min,%
+√,ANA539,OLTC voltage reference value,%
+√,ANA540,OLTC voltage controller switching stages command,Number
+√,ANA541,OLTC system state,Number
+√,ANA542,OLTC operation state,Number
+√,ANA543,OLTC Current Tap Position,Number
+√,ANA544,OLTC Tap Count,Number
+√,ANA545,MVL TransfCoilTemp HotSpot,ºC
+√,ANA546,PIT 1 Warnword 1,Hex
+√,ANA547,PIT 2 Warnword 1,Hex
+√,ANA548,PIT 3 Warnword 1,Hex
+√,ANA549,PIT 1 Warnword 2,Hex
+√,ANA550,PIT 2 Warnword 2,Hex
+√,ANA551,PIT 3 Warnword 2,Hex
+√,ANA552,PIT 1 Error group,Hex
+√,ANA553,PIT 2 Error group,Hex
+√,ANA554,PIT 3 Error group,Hex
+√,ANA555,PIT 1 Error location,Hex
+√,ANA556,PIT 2 Error location,Hex
+√,ANA557,PIT 3 Error location,Hex
+√,ANA558,PIT 1 Error location detail,Hex
+√,ANA559,PIT 2 Error location detail,Hex
+√,ANA560,PIT 3 Error location detail,Hex
+√,ANA561,PIT 1 Terminal mirror DO,Hex
+√,ANA562,PIT 2 Terminal mirror DO,Hex
+√,ANA563,PIT 3 Terminal mirror DO,Hex
+√,ANA564,PIT 1 Terminal mirror DI,Hex
+√,ANA565,PIT 2 Terminal mirror DI,Hex
+√,ANA566,PIT 3 Terminal mirror DI,Hex
+√,ANA567,OLM Rotor Current Maximum Instantaneous,A
+√,ANA568,OLM Stator Current Maximum Instantaneous,A
+√,ANA569,OLM Grid Current Maximum Permanent,A
+√,ANA570,OLM Grid Current Maximum Instantaneous,A
+√,ANA571,OLM Rotor Current Maximum Permanent,A
+√,ANA572,OLM Stator Current Maximum Permanent,A
+√,ANA573,OLM LSC Current Maximum Permanent,A
+√,ANA574,OLM LSC Current Maximum Instantaneous,A
+√,ANA575,OLM Current Limitation Cause,Number
+√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+√,ANA578,AIS PwMg Priority Group,Number
+√,ANA579,AIS Heating Time in percent,%
+√,ANA580,AIS Remaining Cooling Phase,s
+√,ANA581,AIS system state,Number
+√,ANA582,AIS operating state,Number
+√,ANA583,Internal_ANA583,Number
+√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm
+√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm
+√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm
+√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm
+Select Date
+Date From,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Date To,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Value Type
+,Mean
+,Min
+,Max
+,Std. Dev
+Favorites
+,Add
+User,Delete
+Selected
+MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+Clear List
+"document.write(top.pagerStr(100, false))Page Size5<<>5>PageP01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+
+
+var module = getModule();
+var table = gui.createTable(""selectTable"");
+table.beginHeader(""selectHeader"");
+table.header(""show"", ""Show"", ""40"");
+if (module.showUnit()) {
+	table.header(""sourceUnit"", ""Unit"", ""90"");
+}
+table.header(""id"", ""Id"", ""90"");
+table.header(""name"", ""Name"", ""250"");
+table.header(""unit"", ""SI Unit"", ""90"");
+table.endHeader();
+
+var head = table.beginBody(""tableBody"", ""418"", 1, ""tableClickHandler"");
+var foot = table.endBody();
+
+module._head = head;
+module._foot = foot;
+
+group.groupEnd();
+group.groupBegin(null, true);
+
+
+document.write(""<br>"");
+
+var legend = gui.createLegend(""timeSelect"");
+legend.fields = 2;
+legend.header(""Select Date"", ""180"", ""100%"", ""100"");
+
+ShowIdNameSI Unit√ANA501PIT 1 BatMan Fail Word 1Hex√ANA502PIT 2 BatMan Fail Word 1Hex√ANA503PIT 3 BatMan Fail Word 1Hex√ANA504PIT 1 BatMan Fail Word 2Hex√ANA505PIT 2 BatMan Fail Word 2Hex√ANA506PIT 3 BatMan Fail Word 2Hex√ANA507PIT 1 Motor D-CurrentA√ANA508PIT 2 Motor D-CurrentA√ANA509PIT 3 Motor D-CurrentA√ANA510PIT 1 Ultracap Estimator CapacityNumber√ANA511PIT 2 Ultracap Estimator CapacityNumber√ANA512PIT 3 Ultracap Estimator CapacityNumber√ANA513PIT 1 BatMan Control WordHex√ANA514PIT 2 BatMan Control WordHex√ANA515PIT 3 BatMan Control WordHex√ANA516PIT Ready to Moving After Safety Run StateNumber√ANA517FCIF AIS ice detection external icing intensityg/m/h√ANA518FCIF AIS ice detection external ice loadg/m√ANA519FCIF AIS ice detection external icing probability%√ANA520AIS ice detection CWE external timers√ANA521AIS ice detection CWE internal timers√ANA522AIS ice detection IDD RB timers√ANA523AIS ice detection nacelle timers√ANA524AIS ice detection WTG timers√ANA525PIT 1 Statusword 1Hex√ANA526PIT 2 Statusword 1Hex√ANA527PIT 3 Statusword 1Hex√ANA528PIT 1 Statusword 2Hex√ANA529PIT 2 Statusword 2Hex√ANA530PIT 3 Statusword 2Hex√ANA531PIT 1 Statusword 3Hex√ANA532PIT 2 Statusword 3Hex√ANA533PIT 3 Statusword 3Hex√ANA534PIT 1 Statusword 4Hex√ANA535PIT 2 Statusword 4Hex√ANA536PIT 3 Statusword 4Hex√ANA537OLTC voltage reference value limit stationary max%√ANA538OLTC voltage reference value limit stationary min%√ANA539OLTC voltage reference value%√ANA540OLTC voltage controller switching stages commandNumber√ANA541OLTC system stateNumber√ANA542OLTC operation stateNumber√ANA543OLTC Current Tap PositionNumber√ANA544OLTC Tap CountNumber√ANA545MVL TransfCoilTemp HotSpotºC√ANA546PIT 1 Warnword 1Hex√ANA547PIT 2 Warnword 1Hex√ANA548PIT 3 Warnword 1Hex√ANA549PIT 1 Warnword 2Hex√ANA550PIT 2 Warnword 2Hex√ANA551PIT 3 Warnword 2Hex√ANA552PIT 1 Error groupHex√ANA553PIT 2 Error groupHex√ANA554PIT 3 Error groupHex√ANA555PIT 1 Error locationHex√ANA556PIT 2 Error locationHex√ANA557PIT 3 Error locationHex√ANA558PIT 1 Error location detailHex√ANA559PIT 2 Error location detailHex√ANA560PIT 3 Error location detailHex√ANA561PIT 1 Terminal mirror DOHex√ANA562PIT 2 Terminal mirror DOHex√ANA563PIT 3 Terminal mirror DOHex√ANA564PIT 1 Terminal mirror DIHex√ANA565PIT 2 Terminal mirror DIHex√ANA566PIT 3 Terminal mirror DIHex√ANA567OLM Rotor Current Maximum InstantaneousA√ANA568OLM Stator Current Maximum InstantaneousA√ANA569OLM Grid Current Maximum PermanentA√ANA570OLM Grid Current Maximum InstantaneousA√ANA571OLM Rotor Current Maximum PermanentA√ANA572OLM Stator Current Maximum PermanentA√ANA573OLM LSC Current Maximum PermanentA√ANA574OLM LSC Current Maximum InstantaneousA√ANA575OLM Current Limitation CauseNumber√ANA576OLM Grid Voltage at Maximum Reactive PowerV√ANA577OLM Grid Voltage at Minimum Reactive PowerV√ANA578AIS PwMg Priority GroupNumber√ANA579AIS Heating Time in percent%√ANA580AIS Remaining Cooling Phases√ANA581AIS system stateNumber√ANA582AIS operating stateNumber√ANA583Internal_ANA583Number√ANA584CTRL Wind Speed Direction Corrected Low-pass Filteredm/s√ANA585RBL blade 1 sensor 1 wavelength without base offsetpm√ANA586RBL blade 1 sensor 2 wavelength without base offsetpm√ANA587RBL blade 1 sensor 3 wavelength without base offsetpm√ANA588RBL blade 1 sensor 4 wavelength without base offsetpm√ANA589RBL blade 2 sensor 1 wavelength without base offsetpm√ANA590RBL blade 2 sensor 2 wavelength without base offsetpm√ANA591RBL blade 2 sensor 3 wavelength without base offsetpm√ANA592RBL blade 2 sensor 4 wavelength without base offsetpm√ANA593RBL blade 3 sensor 1 wavelength without base offsetpm√ANA594RBL blade 3 sensor 2 wavelength without base offsetpm√ANA595RBL blade 3 sensor 3 wavelength without base offsetpm√ANA596RBL blade 3 sensor 4 wavelength without base offsetpm√ANA597RBL bending moment blade 1 (flapwise) gravity componentkNm√ANA598RBL bending moment blade 1 (edgewise) gravity componentkNm√ANA599RBL bending moment blade 2 (flapwise) gravity componentkNm√ANA600RBL bending moment blade 2 (edgewise) gravity componentkNm",Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767),Show,Id,Name,SI Unit,√,ANA501,PIT 1 BatMan Fail Word 1,Hex,√,ANA502,PIT 2 BatMan Fail Word 1,Hex,√,ANA503,PIT 3 BatMan Fail Word 1,Hex,√,ANA504,PIT 1 BatMan Fail Word 2,Hex,√,ANA505,PIT 2 BatMan Fail Word 2,Hex,√,ANA506,PIT 3 BatMan Fail Word 2,Hex,√,ANA507,PIT 1 Motor D-Current,A,√,ANA508,PIT 2 Motor D-Current,A,√,ANA509,PIT 3 Motor D-Current,A,√,ANA510,PIT 1 Ultracap Estimator Capacity,Number,√,ANA511,PIT 2 Ultracap Estimator Capacity,Number,√,ANA512,PIT 3 Ultracap Estimator Capacity,Number,√,ANA513,PIT 1 BatMan Control Word,Hex,√,ANA514,PIT 2 BatMan Control Word,Hex,√,ANA515,PIT 3 BatMan Control Word,Hex,√,ANA516,PIT Ready to Moving After Safety Run State,Number,√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h,√,ANA518,FCIF AIS ice detection external ice load,g/m,√,ANA519,FCIF AIS ice detection external icing probability,%,√,ANA520,AIS ice detection CWE external timer,s,√,ANA521,AIS ice detection CWE internal timer,s,√,ANA522,AIS ice detection IDD RB timer,s,√,ANA523,AIS ice detection nacelle timer,s,√,ANA524,AIS ice detection WTG timer,s,√,ANA525,PIT 1 Statusword 1,Hex,√,ANA526,PIT 2 Statusword 1,Hex,√,ANA527,PIT 3 Statusword 1,Hex,√,ANA528,PIT 1 Statusword 2,Hex,√,ANA529,PIT 2 Statusword 2,Hex,√,ANA530,PIT 3 Statusword 2,Hex,√,ANA531,PIT 1 Statusword 3,Hex,√,ANA532,PIT 2 Statusword 3,Hex,√,ANA533,PIT 3 Statusword 3,Hex,√,ANA534,PIT 1 Statusword 4,Hex,√,ANA535,PIT 2 Statusword 4,Hex,√,ANA536,PIT 3 Statusword 4,Hex,√,ANA537,OLTC voltage reference value limit stationary max,%,√,ANA538,OLTC voltage reference value limit stationary min,%,√,ANA539,OLTC voltage reference value,%,√,ANA540,OLTC voltage controller switching stages command,Number,√,ANA541,OLTC system state,Number,√,ANA542,OLTC operation state,Number,√,ANA543,OLTC Current Tap Position,Number,√,ANA544,OLTC Tap Count,Number,√,ANA545,MVL TransfCoilTemp HotSpot,ºC,√,ANA546,PIT 1 Warnword 1,Hex,√,ANA547,PIT 2 Warnword 1,Hex,√,ANA548,PIT 3 Warnword 1,Hex,√,ANA549,PIT 1 Warnword 2,Hex,√,ANA550,PIT 2 Warnword 2,Hex,√,ANA551,PIT 3 Warnword 2,Hex,√,ANA552,PIT 1 Error group,Hex,√,ANA553,PIT 2 Error group,Hex,√,ANA554,PIT 3 Error group,Hex,√,ANA555,PIT 1 Error location,Hex,√,ANA556,PIT 2 Error location,Hex,√,ANA557,PIT 3 Error location,Hex,√,ANA558,PIT 1 Error location detail,Hex,√,ANA559,PIT 2 Error location detail,Hex,√,ANA560,PIT 3 Error location detail,Hex,√,ANA561,PIT 1 Terminal mirror DO,Hex,√,ANA562,PIT 2 Terminal mirror DO,Hex,√,ANA563,PIT 3 Terminal mirror DO,Hex,√,ANA564,PIT 1 Terminal mirror DI,Hex,√,ANA565,PIT 2 Terminal mirror DI,Hex,√,ANA566,PIT 3 Terminal mirror DI,Hex,√,ANA567,OLM Rotor Current Maximum Instantaneous,A,√,ANA568,OLM Stator Current Maximum Instantaneous,A,√,ANA569,OLM Grid Current Maximum Permanent,A,√,ANA570,OLM Grid Current Maximum Instantaneous,A,√,ANA571,OLM Rotor Current Maximum Permanent,A,√,ANA572,OLM Stator Current Maximum Permanent,A,√,ANA573,OLM LSC Current Maximum Permanent,A,√,ANA574,OLM LSC Current Maximum Instantaneous,A,√,ANA575,OLM Current Limitation Cause,Number,√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V,√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V,√,ANA578,AIS PwMg Priority Group,Number,√,ANA579,AIS Heating Time in percent,%,√,ANA580,AIS Remaining Cooling Phase,s,√,ANA581,AIS system state,Number,√,ANA582,AIS operating state,Number,√,ANA583,Internal_ANA583,Number,√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s,√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm,√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm,√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm,√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm,√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm,√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm,√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm,√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm,√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm,√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm,√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm,√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm,√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm,√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm,√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm,√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm,,"Select Date
+
+Date From
+
+
+document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+
+Date To 
+
+
+document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026
+
+
+
+
+	
+legend.footer();
+
+document.write(""<br>"");
+
+var valueTypeLegend = gui.createBoxGroupLegend(""valueType"");
+with (valueTypeLegend) {
+    header(""Value Type"", ""180"", ""100%"");
+    radioBox(""mav"", true, ""Mean"");
+    radioBox(""mmin"", false, ""Min"");
+    radioBox(""mmax"", false, ""Max"");
+    radioBox(""mdev"", false, ""Std. Dev"");
+    footer();
+}
+
+document.write('<br><div id=""favorites"">');
+
+var legend = gui.createLegend(""favoritesLegend"");
+legend.header(""Favorites"", ""180"");
+Value Type Mean Min Max Std. DevFavorites
+
+
+    
+        
+	
+	
+	  Add
+	
+
+      
+
+	
+	  User
+	
+	
+	  Delete
+	
+
+
+legend.footer();
+document.write(""<br></div>"");
+
+var legend = gui.createLegend(""selectedLegend"");
+legend.header(""Selected"", ""180"");
+Selected
+
+    MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+    
+  
+Clear List
+
+legend.footer();
+
+
+group.groupEnd();
+
+group.end();
+
+tabSheet.tabEnd();
+tabSheet.tabBegin();
+
+document.write(top.pageHeader());",Select Date,Date From,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Date To,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026",Value Type,,Mean,,Min,,Max,,Std. Dev,Favorites,,Add,User,Delete,Selected,MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power,Clear List
+Page Size,,5<<>5>,Page,P01 (0-99)P02 (100-199)P03 (200-299)P04 (300-399)P05 (400-499)P06 (500-599)P07 (600-699)P08 (700-767)
+Show,Id,Name,SI Unit
+√,ANA501,PIT 1 BatMan Fail Word 1,Hex
+√,ANA502,PIT 2 BatMan Fail Word 1,Hex
+√,ANA503,PIT 3 BatMan Fail Word 1,Hex
+√,ANA504,PIT 1 BatMan Fail Word 2,Hex
+√,ANA505,PIT 2 BatMan Fail Word 2,Hex
+√,ANA506,PIT 3 BatMan Fail Word 2,Hex
+√,ANA507,PIT 1 Motor D-Current,A
+√,ANA508,PIT 2 Motor D-Current,A
+√,ANA509,PIT 3 Motor D-Current,A
+√,ANA510,PIT 1 Ultracap Estimator Capacity,Number
+√,ANA511,PIT 2 Ultracap Estimator Capacity,Number
+√,ANA512,PIT 3 Ultracap Estimator Capacity,Number
+√,ANA513,PIT 1 BatMan Control Word,Hex
+√,ANA514,PIT 2 BatMan Control Word,Hex
+√,ANA515,PIT 3 BatMan Control Word,Hex
+√,ANA516,PIT Ready to Moving After Safety Run State,Number
+√,ANA517,FCIF AIS ice detection external icing intensity,g/m/h
+√,ANA518,FCIF AIS ice detection external ice load,g/m
+√,ANA519,FCIF AIS ice detection external icing probability,%
+√,ANA520,AIS ice detection CWE external timer,s
+√,ANA521,AIS ice detection CWE internal timer,s
+√,ANA522,AIS ice detection IDD RB timer,s
+√,ANA523,AIS ice detection nacelle timer,s
+√,ANA524,AIS ice detection WTG timer,s
+√,ANA525,PIT 1 Statusword 1,Hex
+√,ANA526,PIT 2 Statusword 1,Hex
+√,ANA527,PIT 3 Statusword 1,Hex
+√,ANA528,PIT 1 Statusword 2,Hex
+√,ANA529,PIT 2 Statusword 2,Hex
+√,ANA530,PIT 3 Statusword 2,Hex
+√,ANA531,PIT 1 Statusword 3,Hex
+√,ANA532,PIT 2 Statusword 3,Hex
+√,ANA533,PIT 3 Statusword 3,Hex
+√,ANA534,PIT 1 Statusword 4,Hex
+√,ANA535,PIT 2 Statusword 4,Hex
+√,ANA536,PIT 3 Statusword 4,Hex
+√,ANA537,OLTC voltage reference value limit stationary max,%
+√,ANA538,OLTC voltage reference value limit stationary min,%
+√,ANA539,OLTC voltage reference value,%
+√,ANA540,OLTC voltage controller switching stages command,Number
+√,ANA541,OLTC system state,Number
+√,ANA542,OLTC operation state,Number
+√,ANA543,OLTC Current Tap Position,Number
+√,ANA544,OLTC Tap Count,Number
+√,ANA545,MVL TransfCoilTemp HotSpot,ºC
+√,ANA546,PIT 1 Warnword 1,Hex
+√,ANA547,PIT 2 Warnword 1,Hex
+√,ANA548,PIT 3 Warnword 1,Hex
+√,ANA549,PIT 1 Warnword 2,Hex
+√,ANA550,PIT 2 Warnword 2,Hex
+√,ANA551,PIT 3 Warnword 2,Hex
+√,ANA552,PIT 1 Error group,Hex
+√,ANA553,PIT 2 Error group,Hex
+√,ANA554,PIT 3 Error group,Hex
+√,ANA555,PIT 1 Error location,Hex
+√,ANA556,PIT 2 Error location,Hex
+√,ANA557,PIT 3 Error location,Hex
+√,ANA558,PIT 1 Error location detail,Hex
+√,ANA559,PIT 2 Error location detail,Hex
+√,ANA560,PIT 3 Error location detail,Hex
+√,ANA561,PIT 1 Terminal mirror DO,Hex
+√,ANA562,PIT 2 Terminal mirror DO,Hex
+√,ANA563,PIT 3 Terminal mirror DO,Hex
+√,ANA564,PIT 1 Terminal mirror DI,Hex
+√,ANA565,PIT 2 Terminal mirror DI,Hex
+√,ANA566,PIT 3 Terminal mirror DI,Hex
+√,ANA567,OLM Rotor Current Maximum Instantaneous,A
+√,ANA568,OLM Stator Current Maximum Instantaneous,A
+√,ANA569,OLM Grid Current Maximum Permanent,A
+√,ANA570,OLM Grid Current Maximum Instantaneous,A
+√,ANA571,OLM Rotor Current Maximum Permanent,A
+√,ANA572,OLM Stator Current Maximum Permanent,A
+√,ANA573,OLM LSC Current Maximum Permanent,A
+√,ANA574,OLM LSC Current Maximum Instantaneous,A
+√,ANA575,OLM Current Limitation Cause,Number
+√,ANA576,OLM Grid Voltage at Maximum Reactive Power,V
+√,ANA577,OLM Grid Voltage at Minimum Reactive Power,V
+√,ANA578,AIS PwMg Priority Group,Number
+√,ANA579,AIS Heating Time in percent,%
+√,ANA580,AIS Remaining Cooling Phase,s
+√,ANA581,AIS system state,Number
+√,ANA582,AIS operating state,Number
+√,ANA583,Internal_ANA583,Number
+√,ANA584,CTRL Wind Speed Direction Corrected Low-pass Filtered,m/s
+√,ANA585,RBL blade 1 sensor 1 wavelength without base offset,pm
+√,ANA586,RBL blade 1 sensor 2 wavelength without base offset,pm
+√,ANA587,RBL blade 1 sensor 3 wavelength without base offset,pm
+√,ANA588,RBL blade 1 sensor 4 wavelength without base offset,pm
+√,ANA589,RBL blade 2 sensor 1 wavelength without base offset,pm
+√,ANA590,RBL blade 2 sensor 2 wavelength without base offset,pm
+√,ANA591,RBL blade 2 sensor 3 wavelength without base offset,pm
+√,ANA592,RBL blade 2 sensor 4 wavelength without base offset,pm
+√,ANA593,RBL blade 3 sensor 1 wavelength without base offset,pm
+√,ANA594,RBL blade 3 sensor 2 wavelength without base offset,pm
+√,ANA595,RBL blade 3 sensor 3 wavelength without base offset,pm
+√,ANA596,RBL blade 3 sensor 4 wavelength without base offset,pm
+√,ANA597,RBL bending moment blade 1 (flapwise) gravity component,kNm
+√,ANA598,RBL bending moment blade 1 (edgewise) gravity component,kNm
+√,ANA599,RBL bending moment blade 2 (flapwise) gravity component,kNm
+√,ANA600,RBL bending moment blade 2 (edgewise) gravity component,kNm
+Select Date
+Date From,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Date To,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Value Type
+,Mean
+,Min
+,Max
+,Std. Dev
+Favorites
+,Add
+User,Delete
+Selected
+MET Air Temp Outside Ch1MET Wind SpeedGRD ActivePowerMET Nacelle Ice Sensor Ice LevelAIS Heater Current Blade 1AIS Heater Current Blade 3AIS Heater Current Blade 2AIS Heating Power
+Clear List

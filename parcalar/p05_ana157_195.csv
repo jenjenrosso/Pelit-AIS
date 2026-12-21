@@ -1,0 +1,40 @@
+unit,id,name,si_unit
+01WEA94976,ANA157,"PIT 2 Pitchspeed Setpoint",°/s
+01WEA94976,ANA158,"PIT 3 Pitchspeed Setpoint",°/s
+01WEA94976,ANA159,"PIT 1 Pitchspeed Motor Encoder",°/s
+01WEA94976,ANA160,"PIT 2 Pitchspeed Motor Encoder",°/s
+01WEA94976,ANA161,"PIT 3 Pitchspeed Motor Encoder",°/s
+01WEA94976,ANA162,"PIT 1 Motor Torque",Nm
+01WEA94976,ANA163,"PIT 2 Motor Torque",Nm
+01WEA94976,ANA164,"PIT 3 Motor Torque",Nm
+01WEA94976,ANA165,"PIT 1 DC Link Current",A
+01WEA94976,ANA166,"PIT 2 DC Link Current",A
+01WEA94976,ANA167,"PIT 3 DC Link Current",A
+01WEA94976,ANA168,"PIT 1 PwrSupply Voltage",V
+01WEA94976,ANA169,"PIT 2 PwrSupply Voltage",V
+01WEA94976,ANA170,"PIT 3 PwrSupply Voltage",V
+01WEA94976,ANA171,"PIT 1 PwrSupply Current",A
+01WEA94976,ANA172,"PIT 2 PwrSupply Current",A
+01WEA94976,ANA173,"PIT 3 PwrSupply Current",A
+01WEA94976,ANA174,"PIT 1 Motor I2t",%
+01WEA94976,ANA175,"PIT 2 Motor I2t",%
+01WEA94976,ANA176,"PIT 3 Motor I2t",%
+01WEA94976,ANA177,"PIT 1 Conv I2t",%
+01WEA94976,ANA178,"PIT 2 Conv I2t",%
+01WEA94976,ANA179,"PIT 3 Conv I2t",%
+01WEA94976,ANA180,"PIT Pitch acc Setpoint",°/s²
+01WEA94976,ANA181,"PIT Pitch dec Setpoint",°/s²
+01WEA94976,ANA182,"PIT Time since Accu Test FT",s
+01WEA94976,ANA183,"PIT I2t Sum",%
+01WEA94976,ANA184,"PIT Accu Test state",Number
+01WEA94976,ANA185,"PIT Temp Slipring Stator",°C
+01WEA94976,ANA186,"Internal_ANA186",Number
+01WEA94976,ANA187,"Internal_ANA187",Number
+01WEA94976,ANA188,"QCTL QCTL Reactive power strategy target LSC",kvar
+01WEA94976,ANA189,"QCTL Reactive power setpoint LSC",kvar
+01WEA94976,ANA190,"Internal_ANA190",Number
+01WEA94976,ANA191,"Internal_ANA191",Number
+01WEA94976,ANA192,"PIT Time since Accu Test HT",s
+01WEA94976,ANA193,"Internal_ANA193",Number
+01WEA94976,ANA194,"LVL SIS OvervoltProt Test Remaining Time",minutes
+01WEA94976,ANA195,"CTRL Test Signal 10",kNm

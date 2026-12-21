@@ -1,0 +1,25 @@
+unit,id,name,si_unit
+02WEA94977,ANA208,"YAW 1 Last Warning",Hex
+02WEA94977,ANA209,"YAW 1 Last Fault",Hex
+02WEA94977,ANA210,"YAW Motion Run Gear Interval Time Actual",Number
+02WEA94977,ANA211,"YAW Motion Run Gear Distance CW Actual",°
+02WEA94977,ANA212,"YAW Motion Run Gear Distance CCW Actual",°
+02WEA94977,ANA213,"YAW 2 Speed Actual",rpm
+02WEA94977,ANA214,"YAW 2 Torque Actual",Nm
+02WEA94977,ANA215,"YAW 2 Motor Current Actual",A
+02WEA94977,ANA216,"Internal_ANA216",Number
+02WEA94977,ANA217,"YAW 2 Torque SP",Nm
+02WEA94977,ANA218,"YAW 7 Torque Actual",Nm
+02WEA94977,ANA219,"YAW 7 Torque SP",Nm
+02WEA94977,ANA220,"YAW 7 Speed Actual",rpm
+02WEA94977,ANA221,"YAW 7 Speed SP",rpm
+02WEA94977,ANA222,"YAW 7 Motor Current Actual",A
+02WEA94977,ANA223,"YAW 7 Motor Temp Actual",°C
+02WEA94977,ANA224,"Internal_ANA224",Number
+02WEA94977,ANA225,"YAW 3 Speed Actual",rpm
+02WEA94977,ANA226,"YAW 3 Torque Actual",Nm
+02WEA94977,ANA227,"YAW 3 Motor Current Actual",A
+02WEA94977,ANA228,"Internal_ANA228",Number
+02WEA94977,ANA229,"YAW 3 Torque SP",Nm
+02WEA94977,ANA230,"YAW 8 Torque Actual",Nm
+02WEA94977,ANA231,"YAW 8 Torque SP",Nm

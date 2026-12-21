@@ -1,0 +1,92 @@
+﻿Selection,Visualisation,
+"Select Report
+
+
+  
+    
+      DS
+      Name
+    
+  
+  Turbine Performance ReportActive Power Statistics (production)Reactive Power StatisticsAvailability StatisticsP-V DiagramWind Energy Rose10 min. TurbineAIS Performance Report
+
+
+
+group.groupEnd();
+
+group.groupBegin();
+
+document.write('<div id=""showPeriodLength"">');
+var legend = gui.createBoxGroupLegend(""dateInterval"");
+legend.header(""Period"", ""280"", ""100%"");
+legend.radioBox(""dateIntervalDaily"", true, ""1 month (day values)"");
+legend.radioBox(""dateIntervalMonthly"", false, ""1 year (month values)"");
+legend.radioBox(""dateIntervalYearly"", false, ""Life time (year values)"");
+legend.footer();
+document.write(""<br>"");
+document.write(""</div>"");
+
+document.write('<div id=""showAllOrInterval"">');
+var legend = gui.createBoxGroupLegend(""allOrInterval"");
+legend.header(""Period"", ""280"", ""100%"");
+legend.radioBox(""periodAllData"", true, ""All Data"");
+legend.radioBox(""periodDateInterval"", false, ""Date Interval"");
+legend.footer();
+document.write(""<br>"");
+document.write(""</div>"");
+
+document.write('<div id=""showDate"">');
+
+var legend = gui.createLegend();
+legend.fields = 2;
+legend.header(""Select Date"", ""280"", ""100%"", ""100"");",Select Report,DS
+DS,Name
+Date from,"document.write(std.strUtil.getDayOptions());010203040506070809101112131415161718192021222324252627282930
+
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+Hour,"document.write(std.strUtil.getHourOptions());000102030405060708091011121314151617181920212223
+
+    
+:
+document.write(std.strUtil.getMinuteOptions());001020304050"
+Date to,"document.write(std.strUtil.getDayOptions());01020304050607080910111213141516171819202122232425262728293031
+
+
+
+document.write(std.strUtil.getMonthOptions());janfebmaraprmayjunjulaugsepoctnovdec
+
+
+document.write(std.strUtil.getYearOptions());20012002200320042005200620072008200920102011201220132014201520162017201820192020202120222023202420252026"
+All,
+Sector,0  (0° - 22.5°)1  (22.5° - 45°)2  (45° - 67.5°)3  (67.5° - 90°)4  (90° - 112.5°)5  (112.5° - 135°)6  (135° - 157.5°)7  (157.5° - 180°)8  (180° - 202.5°)9  (202.5° - 225°)10  (225° - 247.5°)11  (247.5° - 270°)12  (270° - 292.5°)13  (292.5° - 315°)14  (315° - 337.5°)15  (337.5° - 0°)All
+Windspeed,All
+Wind Direction,All
+Description,Subtotal,Total
+AIS Performance Report,
+From,26.11.2026,01.10.2025
+To,21.12.2026,21.12.2026
+Availability of AIS Data,100.00 %,99.55 %
+Operation,
+$AIS_PERFORMANCE_REPORT_SYSTEM_OK,590.49 h,9594.67 h
+Released to operation (Heating enabled ON),510.22 h,2425.47 h
+Not Released to operation,89.78 h,8036.03 h
+Anti-icing operation,306.07 h,1241.45 h
+Consumption AIS,
+Consumption,39441 kWh,160912 kWh
+Statistics,
+Availability (Status OK),98.42 %,91.71 %
+Capacity factor,51.01 %,11.87 %
+Time in ambient temperature limits,88.47 %,42.74 %
+Meteorology,
+$AIS_PERFORMANCE_REPORT_ICE_DETECTED,52.89 %,58.39 %
+Mean ambient temperature,-3.00 ºC,5.00 ºC
+Outages,
+Stops - commanded,0,0
+Outage Times,
+Stops - commanded,0.00 h,0.00 h
+Total Hours,
+Total hours,600.00 h,10461.49 h
