@@ -570,7 +570,7 @@ class NC2Client:
             ais_status = "OTHER"
             ais_label = f"{MODE_MAP.get(ais_mode_i, ais_mode_i)}"
 
-        ice_detected = (ice_lvl is not None and ice_lvl < 95.0) or nac_t > 0 or wtg_t > 0
+        ice_detected = ice_lvl is not None and ice_lvl < 95.0
 
         # Performance ratio vs Possible Power (when producing & wind >= 4.5 m/s & not derated)
         perf_ratio = None
