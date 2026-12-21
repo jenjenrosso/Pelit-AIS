@@ -118,10 +118,8 @@
     const aisIssues = c.ais_error + c.ais_off;
     $("tabBadgeAis").textContent = aisIssues;
     $("tabBadgeAis").style.display = aisIssues > 0 ? "inline-flex" : "none";
-    $("tabBadgeDerate").textContent = c.derated;
-    $("tabBadgeDerate").style.display = c.derated > 0 ? "inline-flex" : "none";
-    $("tabBadgeAlarms").textContent = snap.alarms.length;
-    $("tabBadgeAlarms").style.display = snap.alarms.length > 0 ? "inline-flex" : "none";
+    if ($("tabBadgeDerate")) { $("tabBadgeDerate").textContent = c.derated; $("tabBadgeDerate").style.display = c.derated > 0 ? "inline-flex" : "none"; }
+    if ($("tabBadgeAlarms")) { $("tabBadgeAlarms").textContent = snap.alarms.length; $("tabBadgeAlarms").style.display = snap.alarms.length > 0 ? "inline-flex" : "none"; }
 
     renderTurbineGrid();
     renderAisTable();
