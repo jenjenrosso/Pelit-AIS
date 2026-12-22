@@ -205,7 +205,9 @@ class TeamsNotifier:
         for t in snap["turbines"]:
             ais_st = t["ais"]["status"]
             ais_col = "Attention" if ais_st == "ERROR" else ("Warning" if ais_st == "OFF" else ("Accent" if ais_st == "HEATING" else "Default"))
+            ais_icon = "🔴 " if ais_st == "ERROR" else ("⚪ " if ais_st == "OFF" else ("🔵 " if ais_st == "HEATING" else "🟡 "))
             st_col = "Attention" if t["status"] == "FAULT" else ("Warning" if t["status"] == "DERATED" else "Good")
+            st_icon = "🔴 " if t["status"] == "FAULT" else ("🟡 " if t["status"] == "DERATED" else ("🟢 " if t["status"] == "PRODUCING" else "⚪ "))
             alm = f" [{t['alarm_primary']}]" if t.get("alarm_primary") else ""
             body.append(
                 {
@@ -215,8 +217,8 @@ class TeamsNotifier:
                         {"type": "Column", "width": "55px", "items": [{"type": "TextBlock", "text": f"**{t['code'].replace('WTG', 'T')}**", "size": "Small"}]},
                         {"type": "Column", "width": "105px", "items": [{"type": "TextBlock", "text": f"{t['active_power_kw']:.0f} / {t['possible_power_kw']:.0f}", "size": "Small"}]},
                         {"type": "Column", "width": "65px", "items": [{"type": "TextBlock", "text": f"{t['wind_ms']:.1f} m/s", "size": "Small"}]},
-                        {"type": "Column", "width": "stretch", "items": [{"type": "TextBlock", "text": f"{t['status_label']}{alm}", "size": "Small", "color": st_col, "weight": "Bolder" if t["status"] == "FAULT" else "Default"}]},
-                        {"type": "Column", "width": "115px", "items": [{"type": "TextBlock", "text": t["ais"]["label"], "size": "Small", "color": ais_col, "weight": "Bolder" if ais_st in ("ERROR", "OFF", "HEATING") else "Default"}]},
+                        {"type": "Column", "width": "stretch", "items": [{"type": "TextBlock", "text": f"{st_icon}{t['status_label']}{alm}", "size": "Small", "color": st_col, "weight": "Bolder" if t["status"] == "FAULT" else "Default"}]},
+                        {"type": "Column", "width": "125px", "items": [{"type": "TextBlock", "text": f"{ais_icon}{t['ais']['label']}", "size": "Small", "color": ais_col, "weight": "Bolder" if ais_st in ("ERROR", "OFF", "HEATING") else "Default"}]},
                     ],
                 }
             )
