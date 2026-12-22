@@ -97,12 +97,9 @@ class TeamsNotifier:
         con.close()
         return [dict(r) for r in rows]
 
-    def _send_card(self, title: str, lines: List[str]) -> bool:
+    def _send_adaptive_body(self, card_body: List[Dict[str, Any]]) -> bool:
         if not self.webhook_url:
             return False
-        card_body = [{"type": "TextBlock", "text": title, "weight": "Bolder", "size": "Medium", "wrap": True}]
-        for ln in lines:
-            card_body.append({"type": "TextBlock", "text": ln, "wrap": True, "spacing": "Small"})
         payload = {
             "type": "message",
             "attachments": [
@@ -112,6 +109,7 @@ class TeamsNotifier:
                         "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
                         "type": "AdaptiveCard",
                         "version": "1.4",
+                        "msteams": {"width": "Full"},
                         "body": card_body,
                     },
                 }
@@ -127,54 +125,115 @@ class TeamsNotifier:
         with urllib.request.urlopen(req, context=ctx, timeout=20) as r:
             return r.status in (200, 202)
 
-    def _dispatch(self, category: str, turbine: str, title: str, lines: List[str]) -> bool:
-        msg = " | ".join(lines)
+    def _banner(self, title: str, subtitle: str, style: str = "accent") -> Dict[str, Any]:
+        return {
+            "type": "Container",
+            "style": style,
+            "bleed": True,
+            "items": [
+                {"type": "TextBlock", "text": title, "weight": "Bolder", "size": "Large", "wrap": True},
+                {"type": "TextBlock", "text": subtitle, "size": "Small", "isSubtle": True, "spacing": "None", "wrap": True},
+            ],
+        }
+
+    def _dispatch_card(self, category: str, turbine: str, title: str, card_body: List[Dict[str, Any]], summary_text: str) -> bool:
         if not self.enabled:
-            self._log_db(category, turbine, title, msg, False, "Susturulmuş (UI)")
+            self._log_db(category, turbine, title, summary_text, False, "Susturulmuş (UI)")
             return False
         if not is_notification_window():
-            self._log_db(category, turbine, title, msg, False, "Sessiz saatler (20:00-08:00)")
+            self._log_db(category, turbine, title, summary_text, False, "Sessiz saatler (20:00-08:00)")
             return False
         if not self.webhook_url:
-            self._log_db(category, turbine, title, msg, False, "Webhook URL eksik")
+            self._log_db(category, turbine, title, summary_text, False, "Webhook URL eksik")
             return False
         try:
-            ok = self._send_card(title, lines)
-            self._log_db(category, turbine, title, msg, ok, "" if ok else "HTTP Hatası")
+            ok = self._send_adaptive_body(card_body)
+            self._log_db(category, turbine, title, summary_text, ok, "" if ok else "HTTP Hatası")
             return ok
         except Exception as e:
-            self._log_db(category, turbine, title, msg, False, f"{type(e).__name__}: {e}")
+            self._log_db(category, turbine, title, summary_text, False, f"{type(e).__name__}: {e}")
             return False
 
+    def _build_summary_card(self, snap: Dict[str, Any], title: str) -> List[Dict[str, Any]]:
+        f = snap["farm"]
+        c = f["counts"]
+
+        def kpi(lbl: str, val: str, col: str = "Default") -> Dict[str, Any]:
+            return {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                    {"type": "TextBlock", "text": lbl, "size": "Small", "isSubtle": True, "spacing": "None"},
+                    {"type": "TextBlock", "text": val, "size": "Large", "weight": "Bolder", "color": col, "spacing": "None"},
+                ],
+            }
+
+        body: List[Dict[str, Any]] = [
+            self._banner(title, f"Borusan EnBW • Nordex NC2 • PC25 (0,975 kg/m³) • {snap['timestamp']}", "emphasis"),
+            {
+                "type": "ColumnSet",
+                "spacing": "Medium",
+                "separator": True,
+                "columns": [
+                    kpi("ÜRETİM", f"{f['active_mw']:.2f} MW", "Good"),
+                    kpi("POSSIBLE", f"{f['possible_mw']:.2f} MW", "Accent"),
+                    kpi("KF / PR", f"%{f['capacity_factor_pct']:.1f} / %{f['perf_ratio_pct']:.0f}", "Default"),
+                    kpi("RÜZGAR / T", f"{f['mean_wind_ms']:.1f} m/s • {f['mean_temp_c']:.1f}°C", "Default"),
+                ],
+            },
+            {
+                "type": "TextBlock",
+                "text": f"Üretim: **{c['producing']}** • Kısıtlı: **{c['derated']}** • Arıza: **{c['fault']}**   |   AIS: **{c['ais_heating']}** Isıtıyor • **{c['ais_error']}** Arıza • **{c['ais_off']}** Off",
+                "size": "Small",
+                "wrap": True,
+                "spacing": "Small",
+            },
+            {
+                "type": "ColumnSet",
+                "spacing": "Medium",
+                "separator": True,
+                "columns": [
+                    {"type": "Column", "width": "55px", "items": [{"type": "TextBlock", "text": "WTG", "weight": "Bolder", "size": "Small"}]},
+                    {"type": "Column", "width": "105px", "items": [{"type": "TextBlock", "text": "Üretim / Poss", "weight": "Bolder", "size": "Small"}]},
+                    {"type": "Column", "width": "65px", "items": [{"type": "TextBlock", "text": "Rüzgar", "weight": "Bolder", "size": "Small"}]},
+                    {"type": "Column", "width": "stretch", "items": [{"type": "TextBlock", "text": "Durum", "weight": "Bolder", "size": "Small"}]},
+                    {"type": "Column", "width": "115px", "items": [{"type": "TextBlock", "text": "AIS", "weight": "Bolder", "size": "Small"}]},
+                ],
+            },
+        ]
+
+        for t in snap["turbines"]:
+            ais_st = t["ais"]["status"]
+            ais_col = "Attention" if ais_st == "ERROR" else ("Warning" if ais_st == "OFF" else ("Accent" if ais_st == "HEATING" else "Default"))
+            st_col = "Attention" if t["status"] == "FAULT" else ("Warning" if t["status"] == "DERATED" else "Good")
+            alm = f" [{t['alarm_primary']}]" if t.get("alarm_primary") else ""
+            body.append(
+                {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                        {"type": "Column", "width": "55px", "items": [{"type": "TextBlock", "text": f"**{t['code'].replace('WTG', 'T')}**", "size": "Small"}]},
+                        {"type": "Column", "width": "105px", "items": [{"type": "TextBlock", "text": f"{t['active_power_kw']:.0f} / {t['possible_power_kw']:.0f}", "size": "Small"}]},
+                        {"type": "Column", "width": "65px", "items": [{"type": "TextBlock", "text": f"{t['wind_ms']:.1f} m/s", "size": "Small"}]},
+                        {"type": "Column", "width": "stretch", "items": [{"type": "TextBlock", "text": f"{t['status_label']}{alm}", "size": "Small", "color": st_col, "weight": "Bolder" if t["status"] == "FAULT" else "Default"}]},
+                        {"type": "Column", "width": "115px", "items": [{"type": "TextBlock", "text": t["ais"]["label"], "size": "Small", "color": ais_col, "weight": "Bolder" if ais_st in ("ERROR", "OFF", "HEATING") else "Default"}]},
+                    ],
+                }
+            )
+        return body
+
     def send_manual_summary(self, snap: Dict[str, Any]) -> bool:
-        """Manually triggered summary from UI (ignores quiet hours if explicitly requested)."""
         if not self.webhook_url:
             return False
-        lines = self._build_summary_lines(snap)
-        title = f"📊 Pelit RES — 14 Türbin Canlı Özet ({snap['timestamp']})"
+        title = "PELİT RES — Canlı AIS & Üretim Özeti"
+        body = self._build_summary_card(snap, title)
         try:
-            ok = self._send_card(title, lines)
-            self._log_db("OZET_MANUEL", "FARM", title, " | ".join(lines[:3]) + " ...", ok, "")
+            ok = self._send_adaptive_body(body)
+            self._log_db("OZET_MANUEL", "FARM", title, "14 türbin özet kartı", ok, "")
             return ok
         except Exception as e:
             self._log_db("OZET_MANUEL", "FARM", title, "", False, str(e))
             return False
-
-    def _build_summary_lines(self, snap: Dict[str, Any]) -> List[str]:
-        f = snap["farm"]
-        c = f["counts"]
-        lines = [
-            f"**Üretim:** {f['active_mw']:.2f} MW | **Possible (PC25):** {f['possible_mw']:.2f} MW | **KF:** %{f['capacity_factor_pct']:.1f} | **PR:** %{f['perf_ratio_pct']:.1f}",
-            f"**Ort. Rüzgar:** {f['mean_wind_ms']:.2f} m/s | **Ort. T:** {f['mean_temp_c']:.1f} °C | **ρ:** {f['mean_air_density']:.3f} kg/m³",
-            f"**Durum:** {c['producing']} Üretim • {c['derated']} Kısıtlı • {c['fault']} Arıza • AIS: {c['ais_heating']} Isıtıyor / {c['ais_error']} Arıza / {c['ais_off']} Off",
-        ]
-        for t in snap["turbines"]:
-            ais_s = t["ais"]["label"]
-            alm = f" [{t['alarm_primary']}]" if t.get("alarm_primary") else ""
-            lines.append(
-                f"• **{t['code']}**: {t['active_power_kw']:.0f}/{t['possible_power_kw']:.0f} kW | {t['wind_ms']:.1f} m/s | {t['status_label']}{alm} | AIS: {ais_s}"
-            )
-        return lines
 
     def process_snapshot(self, snap: Dict[str, Any]) -> None:
         now_ep = time.time()
@@ -253,15 +312,25 @@ class TeamsNotifier:
                     )
             self.prev_ais_status[code] = ais_st
 
-        # Dispatch batched cards cleanly
+        # Dispatch rich, colored Adaptive Cards cleanly
         if fault_msgs:
-            self._dispatch("TURBIN_ARIZA", "MULTI", f"🛑 Pelit RES — Türbin Arıza Bildirimi (≥15 dk) • {ts}", fault_msgs)
+            f_body = [self._banner("PELİT RES — Türbin Arıza Bildirimi (≥15 dk)", f"Otomatik İzleme • {ts}", "attention")]
+            for m in fault_msgs:
+                f_body.append({"type": "TextBlock", "text": m, "wrap": True, "spacing": "Small", "separator": True})
+            self._dispatch_card("TURBIN_ARIZA", "MULTI", "PELİT RES — Türbin Arıza Bildirimi (≥15 dk)", f_body, " | ".join(fault_msgs))
         if underperf_msgs:
-            self._dispatch("POSSIBLE_SAPMA", "MULTI", f"⚠️ Pelit RES — Possible Power >%10 Sapma • {ts}", underperf_msgs)
+            u_body = [self._banner("PELİT RES — Possible Power >%10 Sapma", f"Arızasız Türbin Performans Uyarısı • {ts}", "warning")]
+            for m in underperf_msgs:
+                u_body.append({"type": "TextBlock", "text": m, "wrap": True, "spacing": "Small", "separator": True})
+            self._dispatch_card("POSSIBLE_SAPMA", "MULTI", "PELİT RES — Possible Power >%10 Sapma", u_body, " | ".join(underperf_msgs))
         if ais_msgs:
-            self._dispatch("AIS_DURUM", "MULTI", f"❄️ Pelit RES — Anlık AIS Durum Uyarısı • {ts}", ais_msgs)
+            a_body = [self._banner("PELİT RES — Anlık AIS Durum Uyarısı", f"Buz Önleme Sistemi Geçişi • {ts}", "accent")]
+            for m in ais_msgs:
+                a_body.append({"type": "TextBlock", "text": m, "wrap": True, "spacing": "Small", "separator": True})
+            self._dispatch_card("AIS_DURUM", "MULTI", "PELİT RES — Anlık AIS Durum Uyarısı", a_body, " | ".join(ais_msgs))
 
         # --- 4) 60 DK PERİYODİK ÖZET (08:00 - 20:00) ---
         if in_window and self.enabled and (now_ep - self.last_summary_sent) >= SUMMARY_INTERVAL_SEC:
-            if self._dispatch("OZET_60DK", "FARM", f"📊 Pelit RES — Saatlik AIS & Üretim Özeti ({ts})", self._build_summary_lines(snap)):
+            s_title = "PELİT RES — Saatlik AIS & Üretim Özeti"
+            if self._dispatch_card("OZET_60DK", "FARM", s_title, self._build_summary_card(snap, s_title), "14 türbin saatlik özet"):
                 self.last_summary_sent = now_ep
